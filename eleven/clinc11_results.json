@@ -1,0 +1,7002 @@
+{
+  "version": "CharMargin-CLINC-11class",
+  "threshold": 0.02,
+  "snapshot_sha256": "b98c200ccd9054e0af85187a5e3f41999040734e10cab7a0e4767ae6e103d25a",
+  "manifest": {
+    "version": "CharMargin-CLINC-11class",
+    "source_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "selection_seed": 20261209,
+    "splits": {
+      "test": "f675216a4c516752a993fe3b1325994b8d3058f78ef77f3a89ecf16aece4ed63",
+      "val": "16e76d8cc64e9e4c1a5c140b4955c0604e56a8ad1badee931a0b0a81ff9d20a7",
+      "train": "59a0d240a71cc78651d17e7155d6036875096418b946c36fa86f7afffa6f85a1"
+    },
+    "labels": [
+      "credit_limit",
+      "credit_limit_change",
+      "insurance",
+      "insurance_change",
+      "shopping_list",
+      "shopping_list_update",
+      "pto_request",
+      "pto_request_status",
+      "meeting_schedule",
+      "schedule_meeting",
+      "NONE"
+    ],
+    "selection_rule": "Five predefined related intent pairs: credit limit query/change, insurance query/change, shopping list query/update, PTO request/status, meeting schedule/scheduling. None is half source OOS, half uniformly sampled other supported intents. No model scores used. Earlier 3-class splits and candidate review texts excluded by normalized exact match from all splits. Original splits retained; test selected before validation and train.",
+    "excluded_prior_sha256": "89da56e2b294344b6ae02245c8209206208c6a8d642cfff9176c70fd1520aff2",
+    "excluded_prior_count": 524,
+    "license": "CC BY 3.0 Unported (supplied file)",
+    "routing_budget": 0.25,
+    "threshold_grid_step": 0.01,
+    "selection_objective": "minimize number of errors plus false activations; ties by fewer neural calls then smaller threshold"
+  },
+  "results": {
+    "CHAR": {
+      "correct": 283,
+      "accuracy": 0.8575757575757575,
+      "macro_f1": 0.8577150722645474,
+      "false_activations": 1,
+      "none_count": 30,
+      "false_activation_rate": 0.03333333333333333,
+      "mean_ms": 2.9612210868490916,
+      "median_ms": 2.9516153736039996,
+      "p95_ms": 4.551960853859782,
+      "embedding_calls": 0,
+      "per_class": {
+        "credit_limit": {
+          "support": 30,
+          "precision": 0.9354838709677419,
+          "recall": 0.9666666666666667,
+          "f1": 0.9508196721311476
+        },
+        "credit_limit_change": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.983050847457627
+        },
+        "insurance": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286
+        },
+        "insurance_change": {
+          "support": 30,
+          "precision": 0.875,
+          "recall": 0.9333333333333333,
+          "f1": 0.9032258064516129
+        },
+        "shopping_list": {
+          "support": 30,
+          "precision": 0.8888888888888888,
+          "recall": 0.5333333333333333,
+          "f1": 0.6666666666666667
+        },
+        "shopping_list_update": {
+          "support": 30,
+          "precision": 0.7333333333333333,
+          "recall": 0.7333333333333333,
+          "f1": 0.7333333333333333
+        },
+        "pto_request": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.6333333333333333,
+          "f1": 0.7755102040816326
+        },
+        "pto_request_status": {
+          "support": 30,
+          "precision": 0.8055555555555556,
+          "recall": 0.9666666666666667,
+          "f1": 0.8787878787878789
+        },
+        "meeting_schedule": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "schedule_meeting": {
+          "support": 30,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 0.5686274509803921,
+          "recall": 0.9666666666666667,
+          "f1": 0.7160493827160493
+        }
+      },
+      "confusion_matrix": {
+        "credit_limit": {
+          "credit_limit": 29,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "credit_limit_change": {
+          "credit_limit": 1,
+          "credit_limit_change": 29,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "insurance": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 26,
+          "insurance_change": 4,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "insurance_change": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 28,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 2
+        },
+        "shopping_list": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 16,
+          "shopping_list_update": 8,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 6
+        },
+        "shopping_list_update": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 2,
+          "shopping_list_update": 22,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 6
+        },
+        "pto_request": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 19,
+          "pto_request_status": 7,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 4
+        },
+        "pto_request_status": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 29,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "meeting_schedule": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 28,
+          "schedule_meeting": 2,
+          "NONE": 0
+        },
+        "schedule_meeting": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 28,
+          "NONE": 2
+        },
+        "NONE": {
+          "credit_limit": 1,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 29
+        }
+      }
+    },
+    "LFM": {
+      "correct": 255,
+      "accuracy": 0.7727272727272727,
+      "macro_f1": 0.7673356617032506,
+      "false_activations": 3,
+      "none_count": 30,
+      "false_activation_rate": 0.1,
+      "mean_ms": 181.47968472842354,
+      "median_ms": 157.92990406043828,
+      "p95_ms": 263.83423106744885,
+      "embedding_calls": 330,
+      "per_class": {
+        "credit_limit": {
+          "support": 30,
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428572
+        },
+        "credit_limit_change": {
+          "support": 30,
+          "precision": 0.96,
+          "recall": 0.8,
+          "f1": 0.8727272727272728
+        },
+        "insurance": {
+          "support": 30,
+          "precision": 0.96,
+          "recall": 0.8,
+          "f1": 0.8727272727272728
+        },
+        "insurance_change": {
+          "support": 30,
+          "precision": 0.8484848484848485,
+          "recall": 0.9333333333333333,
+          "f1": 0.888888888888889
+        },
+        "shopping_list": {
+          "support": 30,
+          "precision": 0.7692307692307693,
+          "recall": 0.6666666666666666,
+          "f1": 0.7142857142857142
+        },
+        "shopping_list_update": {
+          "support": 30,
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1": 0.7692307692307692
+        },
+        "pto_request": {
+          "support": 30,
+          "precision": 0.8888888888888888,
+          "recall": 0.5333333333333333,
+          "f1": 0.6666666666666667
+        },
+        "pto_request_status": {
+          "support": 30,
+          "precision": 0.6388888888888888,
+          "recall": 0.7666666666666667,
+          "f1": 0.696969696969697
+        },
+        "meeting_schedule": {
+          "support": 30,
+          "precision": 0.7222222222222222,
+          "recall": 0.43333333333333335,
+          "f1": 0.5416666666666666
+        },
+        "schedule_meeting": {
+          "support": 30,
+          "precision": 0.6666666666666666,
+          "recall": 0.9333333333333333,
+          "f1": 0.7777777777777778
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 0.6923076923076923,
+          "recall": 0.9,
+          "f1": 0.7826086956521738
+        }
+      },
+      "confusion_matrix": {
+        "credit_limit": {
+          "credit_limit": 27,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 1,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 2
+        },
+        "credit_limit_change": {
+          "credit_limit": 6,
+          "credit_limit_change": 24,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "insurance": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 24,
+          "insurance_change": 5,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "insurance_change": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 1,
+          "insurance_change": 28,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "shopping_list": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 20,
+          "shopping_list_update": 9,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 1,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "shopping_list_update": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 5,
+          "shopping_list_update": 25,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "pto_request": {
+          "credit_limit": 0,
+          "credit_limit_change": 1,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 1,
+          "shopping_list_update": 0,
+          "pto_request": 16,
+          "pto_request_status": 11,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "pto_request_status": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 2,
+          "pto_request_status": 23,
+          "meeting_schedule": 1,
+          "schedule_meeting": 0,
+          "NONE": 4
+        },
+        "meeting_schedule": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 1,
+          "meeting_schedule": 13,
+          "schedule_meeting": 13,
+          "NONE": 3
+        },
+        "schedule_meeting": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 2,
+          "schedule_meeting": 28,
+          "NONE": 0
+        },
+        "NONE": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 1,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 1,
+          "schedule_meeting": 1,
+          "NONE": 27
+        }
+      }
+    },
+    "CharMargin": {
+      "correct": 285,
+      "accuracy": 0.8636363636363636,
+      "macro_f1": 0.8622978441037181,
+      "false_activations": 1,
+      "none_count": 30,
+      "false_activation_rate": 0.03333333333333333,
+      "mean_ms": 12.89926075701122,
+      "median_ms": 3.276712028309703,
+      "p95_ms": 125.81738410517573,
+      "embedding_calls": 20,
+      "per_class": {
+        "credit_limit": {
+          "support": 30,
+          "precision": 0.9354838709677419,
+          "recall": 0.9666666666666667,
+          "f1": 0.9508196721311476
+        },
+        "credit_limit_change": {
+          "support": 30,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667
+        },
+        "insurance": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286
+        },
+        "insurance_change": {
+          "support": 30,
+          "precision": 0.875,
+          "recall": 0.9333333333333333,
+          "f1": 0.9032258064516129
+        },
+        "shopping_list": {
+          "support": 30,
+          "precision": 0.8947368421052632,
+          "recall": 0.5666666666666667,
+          "f1": 0.6938775510204083
+        },
+        "shopping_list_update": {
+          "support": 30,
+          "precision": 0.7741935483870968,
+          "recall": 0.8,
+          "f1": 0.7868852459016393
+        },
+        "pto_request": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.7499999999999999
+        },
+        "pto_request_status": {
+          "support": 30,
+          "precision": 0.8055555555555556,
+          "recall": 0.9666666666666667,
+          "f1": 0.8787878787878789
+        },
+        "meeting_schedule": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316
+        },
+        "schedule_meeting": {
+          "support": 30,
+          "precision": 0.90625,
+          "recall": 0.9666666666666667,
+          "f1": 0.9354838709677419
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 0.6041666666666666,
+          "recall": 0.9666666666666667,
+          "f1": 0.7435897435897435
+        }
+      },
+      "confusion_matrix": {
+        "credit_limit": {
+          "credit_limit": 29,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "credit_limit_change": {
+          "credit_limit": 1,
+          "credit_limit_change": 29,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "insurance": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 26,
+          "insurance_change": 4,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 0
+        },
+        "insurance_change": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 28,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 2
+        },
+        "shopping_list": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 17,
+          "shopping_list_update": 7,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 6
+        },
+        "shopping_list_update": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 1,
+          "shopping_list_update": 24,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 5
+        },
+        "pto_request": {
+          "credit_limit": 0,
+          "credit_limit_change": 1,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 1,
+          "shopping_list_update": 0,
+          "pto_request": 18,
+          "pto_request_status": 7,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 3
+        },
+        "pto_request_status": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 29,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 1
+        },
+        "meeting_schedule": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 27,
+          "schedule_meeting": 3,
+          "NONE": 0
+        },
+        "schedule_meeting": {
+          "credit_limit": 0,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 29,
+          "NONE": 1
+        },
+        "NONE": {
+          "credit_limit": 1,
+          "credit_limit_change": 0,
+          "insurance": 0,
+          "insurance_change": 0,
+          "shopping_list": 0,
+          "shopping_list_update": 0,
+          "pto_request": 0,
+          "pto_request_status": 0,
+          "meeting_schedule": 0,
+          "schedule_meeting": 0,
+          "NONE": 29
+        }
+      }
+    }
+  },
+  "paired": {
+    "CHAR": {
+      "charmargin_only_correct": 8,
+      "baseline_only_correct": 6,
+      "mcnemar_exact_p": 0.79052734375
+    },
+    "LFM": {
+      "charmargin_only_correct": 55,
+      "baseline_only_correct": 25,
+      "mcnemar_exact_p": 0.0010527348573533444
+    }
+  },
+  "test": [
+    {
+      "text": "how to i change the policy on my insurace",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.8831540364772081,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 193.54434590786695,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.420538967475295,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do you know how i can change my insurance policy",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 170.93976913020015,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.011229982599616,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.8784620333462954,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is there a meeting with sam today",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 1.3603840488940477,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 1.3094621244817972,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 129.04949998483062,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is there a way to alter my insurance policy",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.561462042853236,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 151.79530787281692,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.3779230434447527,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "take paper towels off of my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 263.83423106744885,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.980845980346203,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.180038882419467,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is there any meetings from 5 to 6 pm",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.1347309704869986,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.7808460872620344,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 182.62380780652165,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "need to increase credit limit for chase card",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.1173848547041416,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 146.83130686171353,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.3700389321893454,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me the full name of my health plan",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 155.83711490035057,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.175038145855069,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.6110769249498844,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me a dog joke",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.2871150393038988,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.2960389722138643,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 162.83342288807034,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what specific health plan do i have",
+      "expected": "insurance",
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.0272691510617733,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 126.60115398466587,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.02603910677135,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do you know which insurance plan i have",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 151.2624218594283,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.3437300007790327,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.9427309054881334,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how much of a credit limit does visa allow",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.352230880409479,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.8006918728351593,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 150.17723105847836,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i get more credit",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 1.985729904845357,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 124.59588516503572,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 1.0354230180382729,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "could you schedule a meeting room for 4:00 on thursday",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 316.74161506816745,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.323077155277133,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.3096540030092,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "iterate over the items on my grocery list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.380846930667758,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.8450381942093372,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 176.40788480639458,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i put in a pto request for january 4th to january 9th",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 4.20261500403285,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 287.82688407227397,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 2.1009230986237526,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how does one go about putting in a vacation request",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 193.37173108942807,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 4.00988501496613,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.8738069124519825,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you tell me britain's timezone",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.675460884347558,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.599345985800028,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 189.76446194574237,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need to add flour to my list for shopping if i haven't already",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.544499933719635,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 195.27815305627882,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.5582308880984783,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when will my vacation time be confirmed",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 125.52511505782604,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.4233080223202705,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.588307950645685,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how much credit do i have on my discover card",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.319114912301302,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.529422916471958,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 174.32134598493576,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is it possible i have a meeting with kim today",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.5192298237234354,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 181.26873089931905,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.6893459036946297,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's the name of my health insurance plan",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 168.03984600119293,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.4620771184563637,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.39534692466259,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "have i already got eggs down on the shopping list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 164.50596204958856,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.0383851155638695,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 159.5633840188384,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i increase the credit limit on my capital one card",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.129808163270354,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 173.20853797718883,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.276731051504612,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the limit on my visa",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 142.70361489616334,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.4594999849796295,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.003077184781432,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are the benefits of having this insurance",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.504191990941763,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.0410001054406166,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 135.46926900744438,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what's my discover credit limit",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.6475389022380114,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 131.54234597459435,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.7723070234060287,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "did carrots get on my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 252.5287689641118,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 129.5505000744015,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.7904610615223646,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "throw eggs on my shopping list, please",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 150.79657710157335,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.1577309127897024,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 139.0943459700793,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is there a way to get a new insurance plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.048038110136986,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 226.72253800556064,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.5557691007852554,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how high is my credit limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 162.8761540632695,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.101500052958727,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.085191896185279,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me how to increase credit limit for chase card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.440577071160078,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.3471540082246065,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 655.7528839912266,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i ask for a limit increase on my discover card",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.339922918006778,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 3739.0443820040673,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.305038135498762,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "reserve a meeting room for friday, 5pm",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 319.6898850146681,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.8966148383915424,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.788346027955413,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to schedule meeting room for monday at 2:30 pm, please",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.3561928905546665,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.286384908482432,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 360.85776914842427,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is my visa credit limit",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.247999956831336,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 122.96861479990184,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.2045768089592457,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is it ok if i use some of my pto on may 24th to may 29th",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 747.258807066828,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.854691982269287,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.8837690372020006,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "any new info on my vacation",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.223231131210923,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.0226920023560524,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 611.804076936096,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what do i currently have on my shopping list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.6494231317192316,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 171.13526887260377,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.643730888143182,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when is my meeting with infrastructure",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 121.53726909309626,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.2659999560564756,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.669153967872262,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are my health insurance benefits",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.850193064659834,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.5579610373824835,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 122.39219201728702,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what's the most i can charge on my card",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.3142690770328045,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 187.79015401378274,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.5852309297770262,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me what health plan coverage i have",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 172.7848849259317,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.4474229905754328,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.8840380255132914,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want to know the status of my vacation request",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.6673080176115036,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.4950771369040012,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 191.32926897145808,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is my vacation approved",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.1635759621858597,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 90.37853893823922,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.0959228966385126,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the protocol for getting new insurance",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 617.8253840189427,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.9454998914152384,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.3899620175361633,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what health coverage do i have",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.3779619950801134,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 1.9566151313483715,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 116.70653894543648,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i get help with a vacation itinerary",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.4722310956567526,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 194.47369291447103,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 251.28342281095684,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you let me know if my vacation was approved",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 167.34530800022185,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.433191915974021,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.417577128857374,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are the benefits associated with my insurance",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.525884123519063,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 4.138115094974637,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 199.5018848683685,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the day off request status as of now",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.2508079893887043,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 209.84126906841993,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.7200769875198603,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i'd like to request a vacation",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 142.19992305152118,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 2.6329229585826397,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.3230379447340965,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what do i do to set up a vacation",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 2.4727690033614635,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.0939609967172146,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 152.69519202411175,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want to change to a new allstate insurance plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 4.101499915122986,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 171.97449994273484,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.887884085997939,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "vacation request information",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 138.4424609132111,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.3533080238848925,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.7039228696376085,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check the start time of the meeting scheduled for today",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.8371537812054157,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.809885121881962,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 158.69784611277282,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please let me know the status of my vacation request",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.401538986712694,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 167.8562310989946,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.351539071649313,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's the spending limit on my lloyds card",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 167.73757711052895,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.6610770039260387,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.128268988803029,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the current time in dallas",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.489539096131921,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.0483077969402075,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 162.92569204233587,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need to change the credit limit i have",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.9179228004068136,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 160.9508078545332,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.1826540362089872,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please put chips on my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 169.52426894567907,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.0986538622528315,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.676461124792695,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the best product for removing soap scum",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.624154021963477,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.2381920609623194,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 162.75073098950088,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "who teaches english near me",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.442076802253723,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 120.50426984205842,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.3706541396677494,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what insurance plan am i enrolled in",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 126.77665404044092,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 111.12749995663762,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 1.7202310264110565,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "are there meetings scheduled for today",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.5801920089870691,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.747769070789218,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 103.1224608886987,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do a job search on monstercom for jobs in the tech field in arlington, va",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.6563461869955063,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 278.3979610539973,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 5.338768940418959,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "could i perhaps increase by credit limit by 500 dollars",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 173.47215418703854,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.32546203956008,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.7716920487582684,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what time is today's meeting",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.277693012729287,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.7129229381680489,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 120.67934591323137,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the day off request status",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.0514239333570004,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 204.585500061512,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.017731010913849,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is there a substantial credit limit on my visa",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 176.18611478246748,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.6382689140737057,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.3384610433131456,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how much will my monthly bill be",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.5275000371038914,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.1954618860036135,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 140.02661500126123,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "check meeting room availability between one and three pm",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.584230948239565,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 162.109691882506,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.604115150868893,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you book a meeting room for friday at 9:00 am",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 216.35788399726152,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.6920378915965557,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.543769009411335,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when can i change my credit limit",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.6453081518411636,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.1622690837830305,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 144.99942306429148,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "the list should also have 2 loaves of bread",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.8675769679248333,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 166.66857711970806,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.6065001040697098,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what do i need to do to get new insurance",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 157.70046203397214,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.6501150093972683,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.4311540871858597,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is on the shopping list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.1506150476634502,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 0.815653009340167,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 114.01853803545237,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need to use pto on october 5th to october 10th",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.474615979939699,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 262.7793080173433,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 295.29353813268244,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want to hear my name",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 127.08672997541726,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.010192023590207,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.5565389767289162,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "take soda from my shopping list, and while you're at it add tea",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.5316931791603565,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.864039132371545,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 242.69892205484211,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "does the shopping list have apples on it",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.3542688470333815,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 135.5250000488013,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 263.09676887467504,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is vacation a go",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 88.49657699465752,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.7520389519631863,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.0861919727176428,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how do i sign up for a new allstatedplan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.230770118534565,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.7723461389541626,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 192.0666149817407,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i adjust my credit limit",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.6363078504800797,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 128.79365403205156,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.7030380442738533,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "which insurance plan am i enrolled in",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 124.07642300240695,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.0239620245993137,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.579615917056799,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "friday 5pm schedule a room for meeting",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.074384992942214,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.9573459178209305,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 159.85015290789306,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is milk one of the things i need to buy",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.073269035667181,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 200.71753906086087,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.7792691253125668,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "could you please inform me what health plan i am currently on",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 178.8683459162712,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 5.000884877517819,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 4.3474230915308,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is there a status update on my vacation approval",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.545499872416258,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.88472992926836,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 153.04569178260863,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "are meeting rooms free between 8-3",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.668192144483328,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 153.05526880547404,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.9439229983836412,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me my hsbc card credit limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 177.02600010670722,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.7121538296341896,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.176115056499839,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do i have to buy milk",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.7824620008468628,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.3639621902257204,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 112.0678458828479,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "open meeting rooms from one to three pm",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.2719620503485203,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 136.94334588944912,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.413076978176832,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "did my vacation get approval",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 101.02657694369555,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.5061150081455708,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.7866920679807663,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how do i switch insurance plans",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.5396919809281826,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.229423029348254,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 114.9055000860244,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "inform me on what my credit card's apr is",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.3606148790568113,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 180.5033078417182,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.3373080659657717,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "does my vacation have approval",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 126.01461494341493,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.610847121104598,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.141230972483754,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how do my health benefits work",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.4254999589174986,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.1482310257852077,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 113.24619315564632,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is garlic on my grocery list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.50292313285172,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 112.2496158350259,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.420000033453107,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "one and three pm are there meeting rooms open",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 174.88330812193453,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.617038019001484,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.258615033701062,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when will i hear back about my days off",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.1663458794355392,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.76765413582325,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 149.12180695682764,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please put in a vacation request",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.7951919473707676,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 124.01596107520163,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 127.13473103940487,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can the nsa crack the encryption on my iphone",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 159.3862702138722,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.653269959613681,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.0879618134349585,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want to sign up for a new allstate insurance plan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.9885391015559435,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.932076971977949,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 202.31942203827202,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "let me know the process for new insurance",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.4533850848674774,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 137.43215310387313,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.1791541259735823,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what meeting rooms are available for meeting 5pm friday",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 188.2721921429038,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.011654062196612,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.320384072139859,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "display the song lyrics for me",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.2773081436753273,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.054306911304593,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 112.85888403654099,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how much can i use on my visa",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.3518850319087505,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 135.1135380100459,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.5495379231870174,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how is a vacation request done",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 114.63476903736591,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.6922300457954407,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.1343461703509092,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want a new insurance plan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.0341540221124887,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.2907310631126165,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 126.86211499385536,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tell me when today's meeting is supposed to happen",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.9572687819600105,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 175.81107607111335,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.8894228637218475,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please reserve a meeting room for 1:00 pm on tuesday",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 224.38888507895172,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.2014229111373425,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.8534230552613735,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "take toilet paper off my shopping list and add paper towels",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.3347300961613655,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.8342310581356287,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 182.25950002670288,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need to know how to schedule a meeting",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.28192301094532,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 150.29088500887156,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.3122310414910316,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "milk should be added to my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 156.72111487947404,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.3430769108235836,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.969230990856886,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "put milk on my shopping list",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 117.78880702331662,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 5.328731145709753,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 119.53042284585536,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do you know if meeting rooms are open to use 1-2",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.042729968205094,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 251.1511540506035,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.873000154271722,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me my credit limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 110.74634594842792,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.065231092274189,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.5359229873865843,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "meeting rooms open between one and three pm",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.257961943745613,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.4084611106663942,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 151.10761509276927,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what does my shopping list contain",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.663923194631934,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 136.30530703812838,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.9959999956190586,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are my benefits on the insurance",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 122.96261498704553,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.1107699032872915,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.943039173260331,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me what's is on my shopping list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.0712690204381943,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.433154033496976,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 159.41592305898666,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the day off request status if you would tell me",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.274962142109871,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 204.19219182804227,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.1728459764271975,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "if i want to make a vacation request, how do i do it",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 228.09203783981502,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 3.9283079095184803,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.4958079922944307,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "list meetings on calendar for today",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.8033459093421698,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.4117310531437397,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 116.01346079260111,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "did you put carrots on the shopping list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.586960956454277,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 143.12846097163856,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.443116020411253,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are the details on my health care plan",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 155.05065396428108,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.2408079132437706,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.3076920080929995,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's the best price on a gray xl ll bean men's parka",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 4.348769085481763,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 4.001307999715209,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 242.81526892445982,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "are there meetings from 1 to 5 pm",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.8468079399317503,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 156.56973095610738,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 177.47115390375257,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is milk on my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 125.45619183219969,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.435192000120878,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.8140000756829977,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to know if i have meetings from 3 to 6 pm",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.7136541213840246,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.2022700179368258,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 221.21119196526706,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what sort of health benefits do i have",
+      "expected": "insurance",
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.177539212629199,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 136.1789999064058,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.2545379363000393,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "help me find a new insurance plan",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 123.4270769637078,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.7796158101409674,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.3380389902740717,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "am i supposed to buy milk",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.0647309720516205,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.5513079706579447,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 130.74057712219656,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "when for i meet jane for our meeting",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.758114831522107,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 135.51469193771482,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 138.34023079834878,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "when is my meeting with jack for",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 124.58961503580213,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.904730848968029,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.275307895615697,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i really would like to get a new insurance plan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.6430389154702425,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.098077140748501,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 171.25919205136597,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the day off request status please",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.505307948216796,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 138.3984610438347,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.37072997353971,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "calculate the limit i have available for spending on my natwest card",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 203.26923113316298,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 5.433038808405399,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 4.673460964113474,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "for what time is my meeting with marketing scheduled",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.4775391686707735,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 4.014307865872979,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 171.21661501005292,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tell me my current health plan",
+      "expected": "insurance",
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.7068068739026785,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 124.13673102855682,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.721961820498109,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "am i connected to wifi",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 114.03561499901116,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.0843069069087505,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.5171919949352741,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what kind of glue is used for gluing pipes together",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.8225390017032623,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.34753911010921,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 224.1120000835508,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "show me how to contact a paranormal spirit",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.526923945173621,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 193.6499618459493,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.486884059384465,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's the name of the day today",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 195.31503785401583,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.79273116029799,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.204192103818059,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what was the point of the crusades",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.599539002403617,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.3459619842469692,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 147.84238510765135,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how would one make a vacation request",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.1730378977954388,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 133.69688508100808,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 3.08042299002409,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are my benefits with this insurance",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 125.94357714988291,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.349076956510544,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.9629229102283716,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check my schedule for meetings today",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.8025000356137753,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.412729896605015,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 119.54430700279772,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do you know how i get new insurance",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.974460832774639,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 152.33315411023796,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.9298081062734127,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what if i want to switch insurance plans",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 163.68746105581522,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.3379998058080673,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.90092290379107,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when is my meeting with invoicing scheduled",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.280346980318427,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.157614963129163,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 139.03861492872238,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the day off request status if you could tell me",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.541884874925017,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 180.83080695942044,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.36988496221602,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i don't need toilet paper anymore; take it off my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 214.2525769304484,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 5.115885054692626,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.618345992639661,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "would you please schedule a meeting room for 4:00 on thursday",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.338693106546998,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.0463080145418644,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 235.90576881542802,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i am interested in a new insurance plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.2868459820747375,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 124.32242301292717,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.6793080139905214,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to know status of my day off request",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 169.01503899134696,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.9475380908697844,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.3559619914740324,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need assistance scheduling a meeting",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.903769025579095,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.4664229713380337,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 116.15173006430268,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i dont want to listen to this song",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.5319229569286108,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 120.78719306737185,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.3969619758427143,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i'd like to get soda while i'm out; add it to my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 249.25734591670334,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.822347080335021,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.37250011600554,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i increase the credit limit on my travel rewards card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.247038858011365,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.087923094630241,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 188.62569192424417,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tell me about my health benefits",
+      "expected": "insurance",
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.8002311009913683,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 140.0651920121163,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.639499958604574,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "as my visa got a high enough limit on it",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 159.77449994534254,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.234653966501355,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.101346082985401,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you tell me if there are meeting rooms available between 1 and 4",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 5.491769872605801,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.947922891005874,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 227.41146082989872,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i get my credit limit increased to $1000",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.5868471022695303,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 184.05788391828537,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.8954229094088078,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you add eggs to my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 146.31130802445114,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.2465390395373106,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.697577001526952,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's my spending limit on my discover",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.1478460878133774,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.1732700299471617,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 147.41107705049217,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i get my limit increased on my discover card",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.895038040354848,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 166.43419209867716,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 1.8563841003924608,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the process of making a vacation request",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 154.58557684905827,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.9834610652178526,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.480577142909169,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to request a vacation",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 1.9728851038962603,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.083077095448971,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 127.17784591950476,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "let me know what's on my shopping list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.2693841494619846,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 146.1115770507604,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.2730770763009787,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me if i have a meeting with liz today",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 204.12750006653368,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.4477689769119024,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.0856928788125515,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "give me a summary of today's meetings",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.8473851270973682,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.3912701290100813,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 163.37815416045487,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i put in a pto request for december 25th to january 1st",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.5363850872963667,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 309.5752310473472,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 2.29861494153738,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i put in a pto request for december 3rd to december 10th",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 353.5101539455354,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 4.309192067012191,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.7874619010835886,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you help me change my insurance policy",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.252423135563731,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.9542308766394854,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 137.73219310678542,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what's on my purchase list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.2292311768978834,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 146.73719205893576,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.392729977145791,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "am i supposed to attend any meetings today",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 134.7019609529525,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.3943469170480967,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.7962690219283104,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need bananas on the list too",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 147.31926913373172,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.5554231833666563,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 125.5843851249665,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what's on my to-buy list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.00492306612432,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 144.26900004036725,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.297000028192997,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you reserve a meeting space for 4:00 on thursday",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 209.384883986786,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.283346002921462,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.9039619732648134,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do i have twinkies on the grocery list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.0148071236908436,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.565960865467787,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 188.66607686504722,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i put in a vacation request",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.000922966748476,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 151.91584592685103,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 3.1555381137877703,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "add eggs to my shopping list if it's not already there",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 187.36288393847644,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.490192048251629,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.203577060252428,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i increase the credit limit on my visa card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.5348068922758102,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.0786539427936077,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 149.80107685551047,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tell me the items in my shopping list",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.672153826802969,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 132.1078077889979,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.6963849775493145,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "may i increase my credit limit by 500 dollars",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 173.88961487449706,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.4325390588492155,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.416692139580846,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is my request going to be approved for vacation",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.7959229666739702,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.3226150553673506,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 161.322807893157,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "check meeting rooms available between one and three pm",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.729538129642606,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 144.69734695740044,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.308539209887385,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please read my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 150.33188415691257,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 119.93400007486343,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.2113078739494085,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "will i get my time off approved",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.2642700243741274,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.394616138190031,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 129.73692291416228,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do i have a meeting with paul today",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.9411539435386658,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 136.57165388576686,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.548693049699068,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is there a spending limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 98.4877310693264,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.248808043077588,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.9591159652918577,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check on my health care plan",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.3644999600946903,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 1.78799987770617,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 124.96311613358557,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need hot dogs added to my shopping list please",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.839460900053382,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 158.76580798067153,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.8484609685838223,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can my credit limit be increased by 500 dollars",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 179.94503816589713,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.7656158674508333,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.091461956501007,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check today's calendar for meetings",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.78700003400445,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.781385090202093,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 99.17811513878405,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what time is my package getting here",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.557538053020835,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 111.46484687924385,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.5889620408415794,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what time is my meeting with design team scheduled for",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 154.18630791828036,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 4.112154012545943,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 4.296730970963836,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i put in a pto request for september 1st to september 8th",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 4.071616102010012,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 4.192537860944867,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 271.5627308934927,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the procedure for signing up for a new allstate plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 4.656769102439284,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 197.88811495527625,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 4.682230995967984,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "add laundry detergent to the list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 172.1571539528668,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.803885145112872,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.2948840633034706,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i am in the market for a new insurance plan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.363268915563822,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.547923941165209,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 161.83257708325982,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i purchase a vacation using this",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.0226148664951324,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 123.86769196018577,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 135.20211610011756,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "if soda isn't on my shopping list, go ahead and add it for me",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 222.75250009261072,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.800460999831557,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.2712700087577105,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when is my meeting with jim scheduled for",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.29192285425961,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.0003071296960115,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 159.96349998749793,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "my visa has what limit",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 0.9678460191935301,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 101.03496094234288,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.9460772164165974,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's the limit on my discover card",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 134.74253797903657,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.091885009780526,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.521037822589278,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "who do i need to contact to ask for a credit limit increase on my discover card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 5.537654040381312,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 5.3839231841266155,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 245.94873003661633,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do i have any meetings between 1 and 8 pm",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.1785001046955585,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 192.77157704345882,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.9045380651950836,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "go ahead and hold a conference room for friday at 11 am, please",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 238.6301150545478,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 4.599537933245301,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 4.759037867188454,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do you know if vacation got approved",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.9638458508998156,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.5451150722801685,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 136.92907616496086,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you notify me when my vacation days have approved",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.253769060596824,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 156.22726897709072,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 4.19996096752584,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how do i request a vacation",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 116.02861597202718,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 2.3728078231215477,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 1.9345388282090425,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please tell me how to increase credit limit for the chase card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.411846864968538,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.016808001324534,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 188.67769301868975,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need to sign up for a new allstate plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.4302689600735903,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 167.8924998268485,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.7561540007591248,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "google find out what health plan i am under",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 162.17861487530172,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.5732309333980083,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 3.1529609113931656,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i change my credit limit",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.1756920032203197,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 1.7380770295858383,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 132.48203787952662,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "so, hang out around this house often",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.4732310082763433,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 124.05003909952939,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.5475000254809856,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can my credit limit be increased to $1000",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 169.92665408179164,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.228577086701989,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.7304620016366243,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's up with my american airline flight will it be on time",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 4.426693078130484,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 4.431154113262892,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 191.30065385252237,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "include asparagus on the list",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.5788070634007454,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 140.48257702961564,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.606153953820467,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "any news on my vacation",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 105.66072980873287,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.1317699681967497,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 0.9383840952068567,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want to know my credit limit",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.2521161697804928,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.1694999411702156,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 156.6567299887538,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is my state bank of india card credit limit",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.7681530229747295,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 199.1164619103074,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.7908079102635384,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "remove milk and add eggs to my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 154.1560001205653,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.749461844563484,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.18738492205739,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "phone number to state farm to change insurance",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.502539126202464,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.7961920239031315,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 135.371922980994,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "vacation request please",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.136077033355832,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 106.23973002657294,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.1394608300179243,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i put in a pto request for august 1st to august 10th",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 259.2362689319998,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 4.056808073073626,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.5681540612131357,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how can i change to new insurance plan",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.814499894157052,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.0241149943321943,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 149.42680695094168,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want to switch to a new insurance plan",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.615538029000163,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 194.18703811243176,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.6454618889838457,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "add milk to my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 116.44184705801308,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.4861148558557034,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 1.9440380856394768,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "which health plan am i currently enrolled in",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.4302310086786747,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.9854229651391506,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 135.26899996213615,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "does my shopping list have pop tarts",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.1114232260733843,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 136.57261501066387,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.11211496591568,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what kind of insurance plan am i in",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 137.04050006344914,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.994116162881255,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.274730009958148,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need eggs; add them to my shopping list",
+      "expected": "shopping_list_update",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.120576962828636,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.962731057778001,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 172.0297308638692,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is the polar vortex of 2019 apart of global warming",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.938770154491067,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 202.61861593462527,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.871654160320759,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please let me know what is on my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 167.21215401776135,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.9776540361344814,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.4301159903407097,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is my health insurance",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.339345868676901,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 1.9081539940088987,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 104.71969190984964,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i would like to increase my credit limit, can i do so by 500 dollars",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.907807102426887,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 257.60419201105833,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 5.1034241914749146,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i'd like to add pancake mix to my shopping list if it's not already there",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 256.17542304098606,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 5.824306979775429,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 5.358499940484762,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how much do i have available on my visa card",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.7620379589498043,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.311537904664874,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 157.65273105353117,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "on my shopping list, remove eggs",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.8319230768829584,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 125.41242293082178,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 139.48476896621287,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you share something funny about traveling",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 128.830729983747,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.7545000668615103,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.885308116674423,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i update my insurance policy",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.5706931483000517,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.2018079180270433,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 112.11680807173252,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need milk on my shopping list",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.747192047536373,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 124.07973106019199,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.4481539838016033,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "which health plan do i have, again",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 138.05503817275167,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.860422944650054,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.278462052345276,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is my credit max",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.8289610743522644,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.2996930163353682,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 105.1614610478282,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "walk me through the process of scheduling a meeting",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.229000071063638,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 156.85526886954904,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.130884073674679,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "are carrots added to the grocery list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 138.50492285564542,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 125.81738410517573,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.0495000537484884,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "was there any progress on my vacation request",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.7345769815146923,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.9853838495910168,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 136.97850005701184,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tack on a gallon of milk to the grocery list",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.606384852901101,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 181.70188390649855,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.7305380683392286,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is my credit card spending limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 137.99834600649774,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.171500051394105,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.6610391214489937,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are the steps to change my insurance policy",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.639884991571307,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.175846068188548,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 158.816731069237,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "reserve a meeting room for 5pm on friday",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.3022300340235233,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 169.12353783845901,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 1.724116038531065,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when is my meeting with ann",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 99.0992309525609,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.2416159734129906,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 1.419000094756484,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want to know what health plan i'm currently on",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 1.9947688560932875,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 1.7907689325511456,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 166.82388517074287,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is milk one of my shopping list items",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 1.6835390124469995,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 140.92672988772392,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 143.16457719542086,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please book a meeting room for thusday at 4:00",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 201.4375391881913,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.749577095732093,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.3783840481191874,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "explain my health benefits",
+      "expected": "insurance",
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 1.9816539715975523,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.2943459916859865,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 179.071884136647,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "which actors have played more than 1 comic book character",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.190653933212161,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 179.18976908549666,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.2224229760468006,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you increase my credit limit to $1000",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 160.07803799584508,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.2806918025016785,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 2.765231067314744,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "recite the items i'm planning to purchase",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.2392689026892185,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.666153945028782,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 150.6794618908316,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you reserve a room for a friday meeting at 5pm",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 5.443231202661991,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 249.58011601120234,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.034807810559869,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "take toilet paper off my shopping list",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 131.26146094873548,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.049269085749984,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.125807037577033,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how many voicemail messages do i have",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.1653849873691797,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.4913079105317593,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 158.82819215767086,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "any update on my vacation",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.2902688942849636,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 107.2454231325537,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.2470769472420216,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me status of my day off request",
+      "expected": "pto_request_status",
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 148.5452689230442,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.139883978292346,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.755960915237665,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you check if meeting rooms are available between 4 and 5",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.772384883835912,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.495000001043081,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 203.6255388520658,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i increase the credit limit on my discover card",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.594845999032259,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 186.4661539439112,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.1067698039114475,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you tell me what health plan i am on",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 171.37146089226007,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 3.3235379960387945,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.9168850742280483,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "did the manager approve my vacation yet",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.1121920328587294,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.839423017576337,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 130.1638470031321,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "could steak be used instead of chicken",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.8880389872938395,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 146.48273005150259,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.08346189558506,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to know what's on my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 158.4651148878038,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.519000019878149,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.056691959500313,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need a meeting room between 3-7, are any available",
+      "expected": "schedule_meeting",
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.8013458251953125,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 3.5831539425998926,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 226.32015403360128,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how is a vacation request made",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.681230893358588,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 295.6105759367347,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.56030703894794,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is the meeting with lisa today",
+      "expected": "meeting_schedule",
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 202.5088460650295,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.3543841671198606,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.4208459071815014,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how can i increase the credit limit on my discover card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.101346014067531,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.9311149157583714,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 272.6629991084337,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "my meeting with alice is scheduled for when",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.5224228631705046,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 158.1593460869044,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.473191987723112,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how much is my maximum to spend on credit cards",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 187.72149900905788,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.9327298291027546,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.907114965841174,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you help me plan a vacation",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 143.72573094442487,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.681385027244687,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 123.82461503148079,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "turn on the microwave for 3 minutes",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.018114948645234,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 137.69996096380055,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.062730887904763,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i take pto from the end of the month to the 5th of the next month",
+      "expected": "pto_request",
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 266.2865000311285,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 4.822154063731432,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 4.242576891556382,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how can i get a limit increase on my discover card",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.7856928538531065,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.4793082159012556,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 214.59803800098598,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you get my credit limit increased to $1000",
+      "expected": "credit_limit_change",
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 1.8149609677493572,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 181.25757691450417,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.6128840874880552,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to change my insurance policy, do you know how",
+      "expected": "insurance_change",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 192.4748078454286,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 4.197731148451567,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.9428079035133123,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is my credit limit on my discover",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 3.057268913835287,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.461576834321022,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 140.77126909978688,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how is my vacation looking",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.353923162445426,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 101.84815409593284,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.3849999997764826,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is milk in my shopping list if not, add it",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 176.09534598886967,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.471923992037773,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.010423155501485,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "did i remember to put oatmeal on my list",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.8693461790680885,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.948999870568514,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 179.67111500911415,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "tell me my visa limit",
+      "expected": "credit_limit",
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.9524230156093836,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 113.86507609859109,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 1.95092405192554,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "you need to tell me how to increase credit limit for my chase card",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 215.9589610528201,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.969191970303655,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.345922963693738,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's my daily spending limit",
+      "expected": "credit_limit",
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.35872995108366,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.3106159642338753,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 116.56584613956511,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can i put in a pto request for monday to wednesday",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.944922937080264,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 214.31849990040064,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 3.923614975064993,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "when is my new card expected to arrive",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 133.4988852031529,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.1708460301160812,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.1765769235789776,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me if my vacation was approved yet",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.169884905219078,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.662807935848832,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 147.76899991557002,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please help me figure out how to set up a meeting",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.807385055348277,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 184.7745378036052,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 5.38803800009191,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "which insurance plan to i have",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 118.77407715655863,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.6671539526432753,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.1303461398929358,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "are there any meetings between 2 and 5 pm",
+      "expected": "meeting_schedule",
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.123731119558215,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.792577026411891,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 170.85776920430362,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you check to see if my shopping list already has milk",
+      "expected": "shopping_list",
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.636114928871393,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 192.56988493725657,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 2.346038119867444,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how can i get my credit limit to be increased to $1000",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 212.84450008533895,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.319692030549049,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.969806944951415,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i would like to do some things in phoenix",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.4211149904876947,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.9434619937092066,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 176.40223097987473,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "help me set up a meeting please",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 2.5681150145828724,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 145.57223091833293,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 1.55807682313025,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need water on my shopping list and beer off of it",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 183.28623101115227,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 4.101962083950639,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 3.496769117191434,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what things are on my shopping list today",
+      "expected": "shopping_list",
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.8906918596476316,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.6991150807589293,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 139.0321149956435,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how do i plan a vacation",
+      "expected": "pto_request",
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 2.3096150252968073,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 100.55561503395438,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 1.1116540990769863,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to increase credit limit for my chase card",
+      "expected": "credit_limit_change",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 156.24369191937149,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.7934998981654644,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.2614609226584435,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "walk me through on how to make a vacation request",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request",
+        "latency_ms": 3.675077110528946,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request",
+        "latency_ms": 3.7566530518233776,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 160.68600001744926,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "make sure to put eggs on the grocery list",
+      "expected": "shopping_list_update",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.8983078189194202,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 147.86323090083897,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 149.6809609234333,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need you to tell me the credit limit for my republic bank card",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 211.00280713289976,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 5.167691968381405,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 4.687038017436862,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "it it possible to take pto from the 8th to the 11th",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.4701931290328503,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.0548081267625093,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 244.01296209543943,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "do i have any meetings scheduled today",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.200615057721734,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 141.64999988861382,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 3.1011539977043867,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i would like you to reserve a conference room for noon tomorrow",
+      "expected": "schedule_meeting",
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 176.72426882199943,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 241.97619198821485,
+        "embedding_calls": 1
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 5.096961045637727,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please help me set up a vacation request",
+      "expected": "pto_request",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.2925379928201437,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.061500145122409,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 147.94046198949218,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "will you schedule a conference room for thursday at 4:00",
+      "expected": "schedule_meeting",
+      "CHAR": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.551960853859782,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 200.96226898021996,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 4.5097297988832,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's my health insurance plan",
+      "expected": "insurance",
+      "LFM": {
+        "prediction": "insurance",
+        "latency_ms": 110.94500008039176,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance",
+        "latency_ms": 2.7494230307638645,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance",
+        "latency_ms": 2.178500173613429,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i increase the credit limit on my mastercard",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.5695391707122326,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 3.140999935567379,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 191.84961495921016,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i would like to change my insurance policy",
+      "expected": "insurance_change",
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.450961783528328,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 150.24384600110352,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.666500000283122,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me what i have on my shopping list",
+      "expected": "shopping_list",
+      "LFM": {
+        "prediction": "shopping_list",
+        "latency_ms": 154.88673094660044,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "shopping_list",
+        "latency_ms": 3.2886918634176254,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "shopping_list",
+        "latency_ms": 2.670076908543706,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "who do i contact about updating my insurance",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.112384118139744,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 3.421884961426258,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 152.0997688639909,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "am i okay to take those vacation days",
+      "expected": "pto_request_status",
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 3.116500098258257,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request",
+        "latency_ms": 133.42773099429905,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 1.5398459509015083,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do i have a monthly spending limit",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 198.17915395833552,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.8612310998141766,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.2876542061567307,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can i edit my insurance policy",
+      "expected": "insurance_change",
+      "CharMargin": {
+        "prediction": "insurance_change",
+        "latency_ms": 2.3339998442679644,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "insurance_change",
+        "latency_ms": 1.939884852617979,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "insurance_change",
+        "latency_ms": 133.0963079817593,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "zip the back of the brides maid dress",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.632885007187724,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 167.02788486145437,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.8347689658403397,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i don't need eggs anymore, but i do need milk",
+      "expected": "shopping_list_update",
+      "LFM": {
+        "prediction": "shopping_list_update",
+        "latency_ms": 202.41257711313665,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 3.3128848299384117,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 3.0008070170879364,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "is it possible for me to increase my credit limit by 500 dollars",
+      "expected": "credit_limit_change",
+      "CharMargin": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.856846062466502,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 4.60542319342494,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "credit_limit_change",
+        "latency_ms": 203.75365391373634,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "exactly what time is my meeting with robin scheduled for on",
+      "expected": "meeting_schedule",
+      "CHAR": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 2.4429617915302515,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "schedule_meeting",
+        "latency_ms": 200.5846539977938,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "meeting_schedule",
+        "latency_ms": 4.603191977366805,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "look up how high my visa limit is",
+      "expected": "credit_limit",
+      "LFM": {
+        "prediction": "credit_limit",
+        "latency_ms": 135.8305390458554,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.727614948526025,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "credit_limit",
+        "latency_ms": 2.5430379901081324,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "has my vacation time been approved",
+      "expected": "pto_request_status",
+      "CharMargin": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.6618840638548136,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "pto_request_status",
+        "latency_ms": 2.2786539047956467,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "pto_request_status",
+        "latency_ms": 115.0854229927063,
+        "embedding_calls": 1
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.14.10",
+    "platform": "Android-16-aarch64-64bit",
+    "embedding_url": "http://127.0.0.1:8081/v1/embeddings"
+  },
+  "notes": "No test tuning or retraining. Client latency includes local HTTP. One run. Server model identity must be recorded separately."
+}

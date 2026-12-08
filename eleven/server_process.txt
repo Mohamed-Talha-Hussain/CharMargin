@@ -1,0 +1,2 @@
+u0_a419   6233 25949  2  2022 pts/3    02:42:31 llama-server -m lfm.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 4 -ngl 0
+u0_a419   9710 18116  4  2022 pts/0    00:55:12 llama-server -m /data/data/com.termux/files/home/models/lfm.gguf --host 127.0.0.1 --port 8081 --embedding --pooling last -c 512

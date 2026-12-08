@@ -1,0 +1,1101 @@
+text,label,source_label,source_split,source_index
+write apples on my shopping list,shopping_list_update,shopping_list_update,train,2034
+"how can i obtain new insurance, please",insurance_change,insurance_change,train,511
+add oranges to my to do shopping list,shopping_list_update,shopping_list_update,train,2035
+aaa insurance start new plan,insurance_change,insurance_change,train,502
+can you add carrots to my shopping list and delete potatoes,shopping_list_update,shopping_list_update,train,2007
+do you know if my vacation request has been approved,pto_request_status,pto_request_status,train,3953
+could you submit a pto request for me for dates june 11 to 14,pto_request,pto_request,train,880
+book me a meeting room for 12pm on february 28th,schedule_meeting,schedule_meeting,train,8380
+do i have any meeting to go to today,meeting_schedule,meeting_schedule,train,10147
+"i need to know what my health benefits cover, please",insurance,insurance,train,4853
+about how many meetings am i attending between 12 and 3 today,meeting_schedule,meeting_schedule,train,10107
+what do my benefits look like,insurance,insurance,train,4890
+what do i do to change my credit limit,credit_limit_change,credit_limit_change,train,12337
+what benefits are associated with my insurance,insurance,insurance,train,4825
+has my request for vacation days been signed by my supervisor yet,pto_request_status,pto_request_status,train,3923
+can we put sunscreen on my list for shopping,shopping_list_update,shopping_list_update,train,2059
+credit limit,credit_limit,credit_limit,train,9111
+can i raise the limit to 500 dollars,credit_limit_change,credit_limit_change,train,12348
+go over my shopping list with me,shopping_list,shopping_list,train,12624
+read my shopping list to me,shopping_list,shopping_list,train,12660
+i want to know if my vacation request has been approved,pto_request_status,pto_request_status,train,3951
+please look up the name of my insurance plan,insurance,insurance,train,4898
+on march 1-2 i want a pto request made for me,pto_request,pto_request,train,805
+help me schedule a meeting,schedule_meeting,schedule_meeting,train,8339
+how high is my credit limit for my target card,credit_limit,credit_limit,train,9101
+put a meeting on my schedule with pam for 3:00pm on february 11th,schedule_meeting,schedule_meeting,train,8347
+do i have tomato on the shopping list,shopping_list,shopping_list,train,12647
+credit limit change,credit_limit_change,credit_limit_change,train,12317
+please provide the name of the insurance plan that i'm enrolled in,insurance,insurance,train,4842
+does my shopping list consist of chips,shopping_list,shopping_list,train,12691
+how much am i allowed to spend on my discover card,credit_limit,credit_limit,train,9127
+would it be possible to increase my chase card's limit,credit_limit_change,credit_limit_change,train,12345
+what is my limit on my visa card,credit_limit,credit_limit,train,9193
+the credit limit on my account is how much,credit_limit,credit_limit,train,9144
+update me on my vacation request,pto_request_status,pto_request_status,train,3932
+i'd like to increase my credit spending limit to 500 dollars,credit_limit_change,credit_limit_change,train,12309
+would you be able to tell me how to make a vacation request,pto_request,pto_request,train,838
+put film on my shopping list,shopping_list_update,shopping_list_update,train,2032
+take carrots off my list for shopping,shopping_list_update,shopping_list_update,train,2070
+can you help me get on a new united healthcare insurance plan,insurance_change,insurance_change,train,557
+has my request for vacation time been okayed,pto_request_status,pto_request_status,train,3942
+is it possible to increase my credit limit to $1000,credit_limit_change,credit_limit_change,train,12397
+can you schedule a meeting for me,schedule_meeting,schedule_meeting,train,8326
+add a meeting with tom at 6pm,schedule_meeting,schedule_meeting,train,8330
+what is my health plan,insurance,insurance,train,4806
+what rental insurance policy do you recommend,insurance_change,insurance_change,train,523
+see if you can schedule a meeting with don southerland tomorrow at noon,schedule_meeting,schedule_meeting,train,8361
+can i increase my credit limit from 1000 to 2000 please,credit_limit_change,credit_limit_change,train,12313
+remove carrots from my shopping list and add soda,shopping_list_update,shopping_list_update,train,2072
+i need to know the items on my shopping list,shopping_list,shopping_list,train,12607
+is a toothbrush on my shopping list,shopping_list,shopping_list,train,12693
+report my credit limit,credit_limit,credit_limit,train,9171
+"is bacon on my shopping list, add if it's not",shopping_list_update,shopping_list_update,train,2017
+"i need to get new insurance, how do i do it",insurance_change,insurance_change,train,575
+make sure bread gets added to my shopping list,shopping_list_update,shopping_list_update,train,2028
+take off fries from the shopping list,shopping_list_update,shopping_list_update,train,2001
+where can i go to find out my credit limit,credit_limit,credit_limit,train,9135
+show everything on my to buy list,shopping_list,shopping_list,train,12696
+what year was saxaphone first played,NONE,oos,oos_train,46
+do i have many health benefits,insurance,insurance,train,4811
+tell me the name of my insurance plan,insurance,insurance,train,4839
+list everything on my shopping list,shopping_list,shopping_list,train,12649
+do you want peanut butter for your lunches this week,shopping_list,shopping_list,train,12604
+display shopping list,shopping_list,shopping_list,train,12651
+show me what's on the shopping list,shopping_list,shopping_list,train,12633
+who is the current captain of this ship,NONE,oos,oos_train,87
+how high is my balance on my discovery card,credit_limit,credit_limit,train,9161
+please list my meetings for today from 8:00 am to 2:00 pm,meeting_schedule,meeting_schedule,train,10185
+get my credit limit changed,credit_limit_change,credit_limit_change,train,12338
+"i need meeting rooms between 9:00 am and 11:00 am, are there any available",schedule_meeting,schedule_meeting,train,8362
+how is new insurance gotten,insurance_change,insurance_change,train,507
+is it possible to increase the limit on my visa,credit_limit_change,credit_limit_change,train,12314
+i am in need of a switch to my insurance plan,insurance_change,insurance_change,train,592
+what times are my meetings,meeting_schedule,meeting_schedule,train,10152
+give me a run down of my meeting schedules for the day,meeting_schedule,meeting_schedule,train,10169
+can you list my shopping list for me,shopping_list,shopping_list,train,12628
+are there any meetings i have today,meeting_schedule,meeting_schedule,train,10155
+how much can i charge on my visa,credit_limit,credit_limit,train,9195
+i'd like to make a vacation request,pto_request,pto_request,train,851
+i must change your name to amanda,NONE,change_ai_name,train,13949
+what meetings do i have on my agenda today,meeting_schedule,meeting_schedule,train,10175
+can you take carrots off my shopping list and add soda,shopping_list_update,shopping_list_update,train,2077
+take bread off my shopping list and add milk,shopping_list_update,shopping_list_update,train,2013
+what is the aid i get from these health benefits,insurance,insurance,train,4866
+tell me the limit for credit on my mastercard,credit_limit,credit_limit,train,9130
+may i suggest we put paper towels on my list for shopping,shopping_list_update,shopping_list_update,train,2057
+help me figure out getting new insurance,insurance_change,insurance_change,train,533
+i would like to know the credit limit for my citibank card,credit_limit,credit_limit,train,9199
+know any jokes,NONE,tell_joke,train,13823
+"if i want to schedule a meeting, how do i do it",schedule_meeting,schedule_meeting,train,8398
+create for me a pto request for march 16-21,pto_request,pto_request,train,891
+what about my vacation request,pto_request_status,pto_request_status,train,3933
+help make changes to my insurance policy,insurance_change,insurance_change,train,561
+"i need to set up a vacation request, what do i need to give you",pto_request,pto_request,train,858
+go ahead and switch to the female voice,NONE,change_accent,train,7527
+set a meeting with tom for 5:30 tomorrow,schedule_meeting,schedule_meeting,train,8345
+"could you submit a pto request for me from dates mar 3 to 9, please",pto_request,pto_request,train,877
+can i obtain health benefits,insurance,insurance,train,4867
+how do i know my insurance benefits,insurance,insurance,train,4880
+how would i go about raising my gold card limit,credit_limit_change,credit_limit_change,train,12354
+is it possible to increase my visa card limit,credit_limit_change,credit_limit_change,train,12326
+is there a way to increase the credit limit on my american express card,credit_limit_change,credit_limit_change,train,12343
+"i need new insurance, how do i get it",insurance_change,insurance_change,train,554
+what is the protocol for requesting a vacation,pto_request,pto_request,train,898
+please call me johnny,NONE,change_user_name,train,1846
+my shopping list should have carrots on it,shopping_list_update,shopping_list_update,train,2071
+i want to know what the latest is on my vacation request i submitted,pto_request_status,pto_request_status,train,3993
+what's the runtime of all the lord of the rings movies combined,NONE,oos,oos_train,56
+what do i have on my shopping list,shopping_list,shopping_list,train,12625
+where do i go the transfer my 401k,NONE,rollover_401k,train,2801
+please put milk on my list i just used the last of it,shopping_list_update,shopping_list_update,train,2098
+status of my request for vacation,pto_request_status,pto_request_status,train,3964
+is tomato on my shopping list,shopping_list,shopping_list,train,12648
+my list for shopping has what on it,shopping_list,shopping_list,train,12661
+what is the credit limit for my bank of the west card,credit_limit,credit_limit,train,9105
+can you tell me the name of my insurance plan,insurance,insurance,train,4899
+"is it possible for me to take a pto for two days, starting february 7",pto_request,pto_request,train,839
+can you tell me what time i am meeting with sarah today,meeting_schedule,meeting_schedule,train,10109
+i need to add cherrios to the grocery list,shopping_list_update,shopping_list_update,train,2090
+what are the benefits i get for my health,insurance,insurance,train,4865
+can you take frozen food of my shopping list,shopping_list_update,shopping_list_update,train,2076
+can i increase the credit limit for my bank of the west card,credit_limit_change,credit_limit_change,train,12370
+let me hear all meetings for today,meeting_schedule,meeting_schedule,train,10188
+"i would like to hear a list of my insurance benefits, please",insurance,insurance,train,4854
+schedule a meeting room for friday at 3pm,schedule_meeting,schedule_meeting,train,8374
+i want to put in a pto request for march 1-8,pto_request,pto_request,train,886
+i would like to request a pto on february 7 and 8,pto_request,pto_request,train,836
+i'd like for their to be a pto request for me made for the dates june 4th to june 8th,pto_request,pto_request,train,813
+any meetings on the schedule today,meeting_schedule,meeting_schedule,train,10141
+can i request pto from march 9-16,pto_request,pto_request,train,897
+add eggs to my shopping list and remove cheese,shopping_list_update,shopping_list_update,train,2010
+can you tell me what benefits i receive with my insurance,insurance,insurance,train,4862
+i need a pto request put in for the weekend of june 1st to june 2nd,pto_request,pto_request,train,819
+tell me the things on my shopping list,shopping_list,shopping_list,train,12640
+are there meetings schedules today between noon and one,meeting_schedule,meeting_schedule,train,10161
+am i able to place a pto request for february 20-25,pto_request,pto_request,train,896
+list my insurance benefits,insurance,insurance,train,4834
+i want to know if there are meeting rooms available between 9:00 am and 11:00 am,schedule_meeting,schedule_meeting,train,8355
+are any meetings booked for today,meeting_schedule,meeting_schedule,train,10165
+has my vacation request been updated,pto_request_status,pto_request_status,train,3935
+is it possible to raise the credit limit for my discover card,credit_limit_change,credit_limit_change,train,12391
+how much it the credit limit on my visa card,credit_limit,credit_limit,train,9191
+can i switch in almond butter for peanut butter,NONE,ingredient_substitution,train,7178
+how many meetings do i have today between noon and one,meeting_schedule,meeting_schedule,train,10159
+what's the credit limit on my account,credit_limit,credit_limit,train,9112
+can i put in a vacation request with you,pto_request,pto_request,train,857
+is there a way to get a larger limit on my bank of america card,credit_limit_change,credit_limit_change,train,12304
+do i have any meetings planned for today,meeting_schedule,meeting_schedule,train,10162
+what is the current status of my vacation request,pto_request_status,pto_request_status,train,3914
+"my luggage did not arrive, please investigate",NONE,lost_luggage,train,4284
+how do i make my insurance policy different,insurance_change,insurance_change,train,513
+i need to make changes to my insurance policy,insurance_change,insurance_change,train,569
+will i be able to increase my credit limit to $1000,credit_limit_change,credit_limit_change,train,12394
+how is miami time zone like,NONE,timezone,train,3226
+when is my meeting with roger,meeting_schedule,meeting_schedule,train,10124
+show shopping list,shopping_list,shopping_list,train,12697
+how is the approval of my day off progressing,pto_request_status,pto_request_status,train,3969
+do i have any meetings with mark today,meeting_schedule,meeting_schedule,train,10115
+help me find a new auto insurance policy,insurance_change,insurance_change,train,524
+i want you to schedule a meeting with carrie and lisa,schedule_meeting,schedule_meeting,train,8335
+put in a pto request for march 4 to march 6,pto_request,pto_request,train,821
+how do i put in for vacation,pto_request,pto_request,train,824
+insurance benefits,insurance,insurance,train,4824
+my mpg is how much,NONE,mpg,train,4492
+what do i do to get new insurance,insurance_change,insurance_change,train,505
+what's the point of everything,NONE,meaning_of_life,train,467
+who is the coach of the chicago bulls,NONE,oos,oos_train,36
+can my credit limit be increased to one thousand dollars,credit_limit_change,credit_limit_change,train,12381
+who pay your salary,NONE,who_do_you_work_for,train,9053
+create a pto request for march 21st to march 26th,pto_request,pto_request,train,815
+could you share what my current credit limit is,credit_limit,credit_limit,train,9113
+lower your voice box,NONE,change_volume,train,8967
+can you change the limit on my credit please,credit_limit_change,credit_limit_change,train,12333
+what is my visa card limit,credit_limit,credit_limit,train,9182
+i requested some vacation time; has it been approved,pto_request_status,pto_request_status,train,3961
+am i able to increase the limit on my visa card,credit_limit_change,credit_limit_change,train,12329
+did you get confirmation my vacation is a go,pto_request_status,pto_request_status,train,3946
+"is it possible to get a new credit limit of $10,000",credit_limit_change,credit_limit_change,train,12357
+is there overtime in college football,NONE,oos,oos_train,66
+can you tell me what i have on my shopping list,shopping_list,shopping_list,train,12657
+remind me in (x) hours,NONE,timer,train,212
+i'd like to schedule some pto from 2/22 to 2/25,pto_request,pto_request,train,872
+do i have meetings scheduled today,meeting_schedule,meeting_schedule,train,10136
+read my entire shopping list to me,shopping_list,shopping_list,train,12650
+can i get a higher limit on my visa card,credit_limit_change,credit_limit_change,train,12322
+what is the credit limit for my bank of america card,credit_limit,credit_limit,train,9109
+i want to put in a request for pto from may 5 to may 12,pto_request,pto_request,train,840
+can you change my credit limit,credit_limit_change,credit_limit_change,train,12332
+what does my shopping list involve,shopping_list,shopping_list,train,12620
+how is the approval of my day off going,pto_request_status,pto_request_status,train,3970
+help me switch to a new insurance plan,insurance_change,insurance_change,train,578
+how is that credit limit,credit_limit,credit_limit,train,9173
+can i increase the credit limit on my walmart card,credit_limit_change,credit_limit_change,train,12379
+i want to shop for new insurance plans,insurance_change,insurance_change,train,581
+i need to delete tomatoes from my shopping list and add onions instead,shopping_list_update,shopping_list_update,train,2006
+what is my spending limit on my chase sapphire card,credit_limit,credit_limit,train,9124
+what's my vacation status,pto_request_status,pto_request_status,train,3937
+what is the credit limit on my discover card,credit_limit,credit_limit,train,9138
+has my vacation been approved,pto_request_status,pto_request_status,train,3938
+what's on the shopping list,shopping_list,shopping_list,train,12698
+tell me how to request vacation,pto_request,pto_request,train,893
+can you explain my benefits,insurance,insurance,train,4887
+"i need to take some time off, can i have the next week off",pto_request,pto_request,train,859
+help me change my insurance,insurance_change,insurance_change,train,598
+"can you submit a pto request for me from dates nov 2 to 10, please",pto_request,pto_request,train,879
+can i increase my credit limit to 500 dollars,credit_limit_change,credit_limit_change,train,12368
+i would like to change my insurance from a ppo to an hmo plan,insurance_change,insurance_change,train,532
+is ice cream currently on my shopping list,shopping_list,shopping_list,train,12612
+can you read my shopping list to me,shopping_list,shopping_list,train,12653
+i would like to know all of the covered benefits that are given by my health care plan,insurance,insurance,train,4861
+do you know if my vacation request went through,pto_request_status,pto_request_status,train,3948
+can i book a meeting room from 2:00 pm to 3:00 pm,schedule_meeting,schedule_meeting,train,8320
+what is the news on my vacation request,pto_request_status,pto_request_status,train,3927
+remove corn from my shopping list,shopping_list_update,shopping_list_update,train,2064
+what health benefits can i use,insurance,insurance,train,4802
+i need to know if i have any meetings scheduled for today,meeting_schedule,meeting_schedule,train,10184
+"please add milk on my shopping list, if it is not already on it",shopping_list_update,shopping_list_update,train,2050
+delete fries from shopping list,shopping_list_update,shopping_list_update,train,2000
+get me a meeting with bill for 5:30pm tomorrow,schedule_meeting,schedule_meeting,train,8343
+did they say yes to my day off request,pto_request_status,pto_request_status,train,3910
+tell me the credit on my mastercard,credit_limit,credit_limit,train,9129
+can you schedule a meeting with john for 12,schedule_meeting,schedule_meeting,train,8367
+how many miles can i drive before i need to change my tires,NONE,tire_change,train,8670
+i'm going to need a meeting room on 9am on tuesday,schedule_meeting,schedule_meeting,train,8385
+how do i update my insurance,insurance_change,insurance_change,train,571
+what is on my schedule between 10:00 am and 11:00 am,meeting_schedule,meeting_schedule,train,10199
+do you want me to shop for peanut butter,shopping_list,shopping_list,train,12603
+please change credit,credit_limit_change,credit_limit_change,train,12318
+schedule a pto request for me on march 1-2,pto_request,pto_request,train,806
+order a large uber for 5 people to the zoo,NONE,uber,train,5716
+can i raise the credit limit for my discover card,credit_limit_change,credit_limit_change,train,12392
+tell me about my health insurance,insurance,insurance,train,4812
+what do i need to get when i go shopping,shopping_list,shopping_list,train,12664
+make a pto request from dates may 3 to 9,pto_request,pto_request,train,885
+whats the max i can spend on my visa,credit_limit,credit_limit,train,9119
+is there a time i can put in a pto request for dec 2 to new years,pto_request,pto_request,train,802
+is my day off request still pending,pto_request_status,pto_request_status,train,3974
+how can i schedule a meeting,schedule_meeting,schedule_meeting,train,8315
+i have to meet with sam at 9:00am in two days,schedule_meeting,schedule_meeting,train,8344
+can i see my health benefits,insurance,insurance,train,4864
+how do i replace my insurance,insurance_change,insurance_change,train,599
+can you tell me my insurance benefits,insurance,insurance,train,4826
+how do i create a meeting,schedule_meeting,schedule_meeting,train,8313
+help me modify my insurance policy,insurance_change,insurance_change,train,547
+do i have any meetings with ben today,meeting_schedule,meeting_schedule,train,10121
+i want to hear a fun fact about american presidents,NONE,fun_fact,train,1054
+when do i have meetings today,meeting_schedule,meeting_schedule,train,10150
+can you put in a pto request for march 7th to the 9th,pto_request,pto_request,train,870
+do i have to meet the dev squad to day,meeting_schedule,meeting_schedule,train,10168
+is there an insurance plan for my health,insurance,insurance,train,4863
+how can i obtain new insurance,insurance_change,insurance_change,train,510
+add bread to my list of groceries,shopping_list_update,shopping_list_update,train,2025
+has my vacation request been approved,pto_request_status,pto_request_status,train,3954
+can you schedule a meeting with steve at the office,schedule_meeting,schedule_meeting,train,8310
+i want help making a pto request for february 22-27,pto_request,pto_request,train,899
+do i have any meetings today between 4 and 5,meeting_schedule,meeting_schedule,train,10128
+has my manager at mcdonald's confirmed i can take vacation,pto_request_status,pto_request_status,train,3949
+where do i go to get new insurance,insurance_change,insurance_change,train,553
+can you find out if my vacation time off request has been approved or not,pto_request_status,pto_request_status,train,3997
+i'd like to roll over my 401k,NONE,rollover_401k,train,2850
+how do i change my insurance policy,insurance_change,insurance_change,train,514
+are there any meetings for today on my calendar,meeting_schedule,meeting_schedule,train,10191
+is it possible to increase the credit limit for my discover card,credit_limit_change,credit_limit_change,train,12390
+how is a meeting scheduled,schedule_meeting,schedule_meeting,train,8399
+"could you submit a pto request for me for dates april 21 to 30, please",pto_request,pto_request,train,878
+what is the credit limit for my chase card,credit_limit,credit_limit,train,9106
+any news for me regarding my day off request,pto_request_status,pto_request_status,train,3956
+what does my personality mean,NONE,oos,oos_train,44
+tell me my shopping list,shopping_list,shopping_list,train,12622
+i need oranges on my shopping list,shopping_list_update,shopping_list_update,train,2069
+make sure to put extra paint on the list,shopping_list_update,shopping_list_update,train,2060
+can i increase my credit limit to 1200 dollars,credit_limit_change,credit_limit_change,train,12375
+"can i raise my credit limit to $12,000",credit_limit_change,credit_limit_change,train,12360
+am i scheduled to meet with heather today,meeting_schedule,meeting_schedule,train,10174
+get rid of butter on my shopping list,shopping_list_update,shopping_list_update,train,2080
+i want to start a new aaa insurance plan,insurance_change,insurance_change,train,503
+i need for you to get bananas added to my shopping list; i'm out,shopping_list_update,shopping_list_update,train,2043
+website to start aaa new insurance plan,insurance_change,insurance_change,train,501
+"i no longer need milk, so forget that",shopping_list_update,shopping_list_update,train,2099
+i need to speak to customer service regarding my flight,NONE,oos,oos_train,23
+i want to find a new united healthcare plan to get on,insurance_change,insurance_change,train,558
+what's my visa card's limit,credit_limit,credit_limit,train,9148
+what is my credit limit at,credit_limit,credit_limit,train,9175
+"i want to schedule a vacation, can i request that through you",pto_request,pto_request,train,856
+how can i get involved in restaurant marketing,NONE,oos,oos_train,82
+help me get a meeting set up,schedule_meeting,schedule_meeting,train,8341
+what meetings do i have today from 3 to 4,meeting_schedule,meeting_schedule,train,10197
+meetings today,meeting_schedule,meeting_schedule,train,10143
+what is the current market trend,NONE,oos,oos_train,8
+my shopping list contains what again,shopping_list,shopping_list,train,12618
+what healthcare plan do you have me on,insurance,insurance,train,4847
+who was the first capcom character,NONE,oos,oos_train,62
+can you schedule a meeting with george for 4,schedule_meeting,schedule_meeting,train,8369
+how do i get different terms on my insurance policy,insurance_change,insurance_change,train,517
+how can i acquire new insurance,insurance_change,insurance_change,train,540
+what is the meeting schedule today,meeting_schedule,meeting_schedule,train,10131
+what size wipers does this car take,NONE,oos,oos_train,2
+will you make sure that mopping is on my to do list,NONE,todo_list_update,train,4995
+can you schedule a meeting with damon for 1,schedule_meeting,schedule_meeting,train,8366
+i don't have checks so can i order some new ones,NONE,order_checks,train,14830
+has anyone approved my day off request,pto_request_status,pto_request_status,train,3976
+do i have to be at any meetings today,meeting_schedule,meeting_schedule,train,10140
+do i have any meetings with stan today,meeting_schedule,meeting_schedule,train,10103
+please tell me how to go about asking for a vacation,pto_request,pto_request,train,834
+are there meeting rooms available between 7-9,schedule_meeting,schedule_meeting,train,8349
+how can i check my credit card limit,credit_limit,credit_limit,train,9133
+"can you schedule a meeting with steve at the office, please",schedule_meeting,schedule_meeting,train,8316
+do i have any meetings today between 6 and 7,meeting_schedule,meeting_schedule,train,10129
+bring up any mettings for today,meeting_schedule,meeting_schedule,train,10156
+what is the credit limit for my usaa card,credit_limit,credit_limit,train,9102
+what animals have alpha males,NONE,oos,oos_train,97
+would you change your accent to the male british one,NONE,change_accent,train,7505
+what is my credit limit,credit_limit,credit_limit,train,9141
+is there a way to increase the limit on my visa card,credit_limit_change,credit_limit_change,train,12328
+can you put in a pto request for the 5th of june to june 8th,pto_request,pto_request,train,817
+what do i need to do if i want to ask for vacation time,pto_request,pto_request,train,847
+have i been approved for vacation yet,pto_request_status,pto_request_status,train,3906
+remove chips from my shopping list,shopping_list_update,shopping_list_update,train,2066
+whats on my shopping list at the moment,shopping_list,shopping_list,train,12688
+give me all contents of my shopping list,shopping_list,shopping_list,train,12675
+how is my vacation request looking,pto_request_status,pto_request_status,train,3916
+has my vacation request been acknowledged,pto_request_status,pto_request_status,train,3922
+i want you to add milk on my shopping list unless it is already on it,shopping_list_update,shopping_list_update,train,2052
+tell me if i can get a higher limit on my visa,credit_limit_change,credit_limit_change,train,12361
+any status update on my day off request,pto_request_status,pto_request_status,train,3972
+list out my shopping list for me,shopping_list,shopping_list,train,12627
+what is the limit on my credit,credit_limit,credit_limit,train,9117
+did i put bread on my shopping list,shopping_list,shopping_list,train,12606
+i need new health insurance,insurance_change,insurance_change,train,587
+what is the process for requesting a vacation,pto_request,pto_request,train,855
+what's my visa card's credit limit,credit_limit,credit_limit,train,9146
+am i scheduled for any meetings between noon and one,meeting_schedule,meeting_schedule,train,10158
+what meetings are scheduled for today,meeting_schedule,meeting_schedule,train,10144
+should i increase my credit limitfor cardx,credit_limit_change,credit_limit_change,train,12315
+does my shopping list include apples right now,shopping_list,shopping_list,train,12609
+are there any meeting rooms free from 10:00 am until 10:30 am,schedule_meeting,schedule_meeting,train,8321
+i need to know when i must pay my car bill,NONE,bill_due,train,7705
+are there meeting rooms available between 9-10,schedule_meeting,schedule_meeting,train,8348
+what location can i get a w2 from,NONE,w2,train,7618
+i want to know how do i schedule a meeting,schedule_meeting,schedule_meeting,train,8306
+when's the next movie starring thor set to come out,NONE,oos,oos_train,61
+what benefits does my insurance provide,insurance,insurance,train,4817
+is my day off request approved,pto_request_status,pto_request_status,train,3912
+i need to know my health benefits,insurance,insurance,train,4805
+how can i find out about new insurance,insurance_change,insurance_change,train,573
+can you please put toilet paper on the shopping list i'm out of it,shopping_list_update,shopping_list_update,train,2089
+can you help me with a new car insurance plan,insurance_change,insurance_change,train,550
+are there meeting rooms available between 11-12,schedule_meeting,schedule_meeting,train,8350
+i want to check on my vacation request,pto_request_status,pto_request_status,train,3903
+list out what is on my shopping list,shopping_list,shopping_list,train,12601
+can you hook me up with a meeting room on saturday morning at 10am,schedule_meeting,schedule_meeting,train,8383
+what time i have to meet mr accountant,meeting_schedule,meeting_schedule,train,10166
+please add sugar to my shopping list if it's not on it,shopping_list_update,shopping_list_update,train,2014
+what is the next football game,NONE,oos,oos_train,91
+is it possible to increase the credit limit on my mastercard,credit_limit_change,credit_limit_change,train,12358
+could you tell me what the status of my day off request is,pto_request_status,pto_request_status,train,3981
+i want a new motorcycle insurance plan,insurance_change,insurance_change,train,589
+what benefits are included in my package,insurance,insurance,train,4891
+how do i book a vacation,pto_request,pto_request,train,854
+how would you define my health benefits,insurance,insurance,train,4882
+can i increase the credit limit for my usaa card,credit_limit_change,credit_limit_change,train,12365
+is the gang getting together this afternoon,meeting_schedule,meeting_schedule,train,10181
+can you look up what my shopping list has on it,shopping_list,shopping_list,train,12610
+what health plan do i have,insurance,insurance,train,4870
+could you schedule a meeting with john smith at 1 pm tomorrow,schedule_meeting,schedule_meeting,train,8358
+delete ice cream from my shopping list,shopping_list_update,shopping_list_update,train,2081
+please freeze my bank account,NONE,freeze_account,train,2784
+let me know the credit limit for my credit card,credit_limit,credit_limit,train,9160
+how long do wire transfers take,NONE,oos,oos_train,24
+am i allowed to increase my credit limit to $1000,credit_limit_change,credit_limit_change,train,12396
+how high is my credit limit for my childrens place card,credit_limit,credit_limit,train,9103
+remove wine and add beer to my shopping list,shopping_list_update,shopping_list_update,train,2015
+what kind of insurance plan am i enrolled in,insurance,insurance,train,4875
+please put silverware on my list for shopping,shopping_list_update,shopping_list_update,train,2056
+what is saas marketing,NONE,oos,oos_train,83
+name the items on my shopping list,shopping_list,shopping_list,train,12614
+add a new meeting with tom for 6pm,schedule_meeting,schedule_meeting,train,8324
+put in a pto request for me i want it for the ninth and the tenth of august,pto_request,pto_request,train,848
+please help me schedule a meeting with john love at 9 am tomorrow,schedule_meeting,schedule_meeting,train,8356
+"for the shopping list, add ham as well",shopping_list_update,shopping_list_update,train,2095
+are any meetings scheduled for today,meeting_schedule,meeting_schedule,train,10163
+i'd like to get on a new united healthcare plan,insurance_change,insurance_change,train,559
+tell me my car's tires' air pressure,NONE,tire_pressure,train,5228
+am i approved for vacation yet,pto_request_status,pto_request_status,train,3907
+what's the possibility of getting a credit limit increase on my visa,credit_limit_change,credit_limit_change,train,12305
+add bread to my list of things to buy,shopping_list_update,shopping_list_update,train,2026
+do i have any meetings coming up today,meeting_schedule,meeting_schedule,train,10182
+i need help to make changes to my insurance policy,insurance_change,insurance_change,train,563
+on the shopping list did i put tomato,shopping_list,shopping_list,train,12646
+how many planets have we discovered,NONE,oos,oos_train,14
+when was toyota created,NONE,oos,oos_train,89
+is there an open meeting room between 2 and 4,schedule_meeting,schedule_meeting,train,8382
+have they approved my vacation request yet,pto_request_status,pto_request_status,train,3900
+are there any open meeting rooms between noon and 1,schedule_meeting,schedule_meeting,train,8379
+please take away the fries from the shopping list,shopping_list_update,shopping_list_update,train,2002
+how many points per game is lebron james averaging this season,NONE,oos,oos_train,52
+can you schedule a meeting room for interviews on thursday,schedule_meeting,schedule_meeting,train,8365
+has anyone looked over my request for a day off,pto_request_status,pto_request_status,train,3975
+can you put in a pto request for me from march 1-7,pto_request,pto_request,train,888
+how many players are on the chicago bulls,NONE,oos,oos_train,35
+can i increase my credit limit to 700 dollars,credit_limit_change,credit_limit_change,train,12371
+i want to schedule a meeting with tom for 6pm,schedule_meeting,schedule_meeting,train,8323
+what's my gas mileage like,NONE,mpg,train,4441
+what's the limit on my american express card,credit_limit,credit_limit,train,9139
+what's on my meeting schedule today,meeting_schedule,meeting_schedule,train,10151
+"are eggs on my list, if not add them",shopping_list_update,shopping_list_update,train,2096
+is mr ceo waiting me now,meeting_schedule,meeting_schedule,train,10167
+do i have any meetings scheduled for today,meeting_schedule,meeting_schedule,train,10164
+read me my shopping list,shopping_list,shopping_list,train,12670
+can i get more money on my discover card,credit_limit_change,credit_limit_change,train,12398
+what do i need to make a vacation request with you,pto_request,pto_request,train,860
+do me a favor and put sharpies on my list for shopping,shopping_list_update,shopping_list_update,train,2055
+please explain the catch rule to me,NONE,oos,oos_train,65
+i would like to take a paid time off for february 7 and 8,pto_request,pto_request,train,837
+i gotta switch to a new insurance plan,insurance_change,insurance_change,train,564
+please let me know the credit limit on my citibank card,credit_limit,credit_limit,train,9198
+what do my health benefits consist of,insurance,insurance,train,4800
+what time is my meeting with steve,meeting_schedule,meeting_schedule,train,10113
+i want to remove milk from my shopping list and add bread,shopping_list_update,shopping_list_update,train,2048
+what do i have on my list for shopping,shopping_list,shopping_list,train,12665
+can you tell me what is included in my health benefits,insurance,insurance,train,4851
+is it possible to have a higher limit on my visa,credit_limit_change,credit_limit_change,train,12307
+did my vacation get approved,pto_request_status,pto_request_status,train,3920
+will i be allowed to take vacation,pto_request_status,pto_request_status,train,3940
+check if meeting rooms are free from 6 to 7,schedule_meeting,schedule_meeting,train,8394
+would you tell me what the status of my day of request is,pto_request_status,pto_request_status,train,3982
+is my day off approved,pto_request_status,pto_request_status,train,3909
+what's the credit limit on my visa card,credit_limit,credit_limit,train,9149
+switch my insurance plan to a new one,insurance_change,insurance_change,train,579
+let's do a personal pto request for the dates may 12th to may 15th,pto_request,pto_request,train,811
+please tell my what insurance plan i registered for,insurance,insurance,train,4852
+"i need to increase my credit limit for my visa credit card, can you assist me",credit_limit_change,credit_limit_change,train,12341
+what insurance benefits am i getting,insurance,insurance,train,4881
+when did the mls start,NONE,oos,oos_train,67
+can you tell me my credit limit,credit_limit,credit_limit,train,9143
+i am interested in acquiring new insurance,insurance_change,insurance_change,train,539
+should i get a visa before going to cancun,NONE,international_visa,train,11357
+tell me what i put on the shopping list,shopping_list,shopping_list,train,12635
+what's the healthcare plan i'm on,insurance,insurance,train,4843
+does my shopping list include corn,shopping_list,shopping_list,train,12694
+am i allowed to increase the credit limit on my mastercard,credit_limit_change,credit_limit_change,train,12310
+look up the credit limit for my visa,credit_limit,credit_limit,train,9131
+is there a way to raise my mastercard credit,credit_limit_change,credit_limit_change,train,12353
+a meeting needs to be schedule and i need to know how,schedule_meeting,schedule_meeting,train,8371
+how long can i expect chicken breast to be good for before expiration,NONE,food_last,train,6779
+when are my meetings today between noon and one,meeting_schedule,meeting_schedule,train,10157
+i am hoping to switch insurance plans,insurance_change,insurance_change,train,536
+i need to increase my credit limit,credit_limit_change,credit_limit_change,train,12334
+can i get a higher credit limit on my amex card,credit_limit_change,credit_limit_change,train,12303
+"can you schedule a meeting with jessica at the office, please",schedule_meeting,schedule_meeting,train,8311
+what are the estimates for the car's highway mpg,NONE,mpg,train,4426
+how can you schedule a meeting for me,schedule_meeting,schedule_meeting,train,8325
+tell me how many meetings with pete i have for today,meeting_schedule,meeting_schedule,train,10106
+list insurance benefits,insurance,insurance,train,4835
+"how much can i spend, at most, on my chase freedom",credit_limit,credit_limit,train,9125
+has my vacation request been denied or approved yet,pto_request_status,pto_request_status,train,3967
+i'm famished so give me some places to eat!,NONE,restaurant_suggestion,train,3527
+i'd like to increase my credit limit up to four thousand,credit_limit_change,credit_limit_change,train,12312
+what are the benefits of completing college,NONE,oos,oos_train,49
+please inform me on my current vacation request status,pto_request_status,pto_request_status,train,3917
+what all do i have on my shopping list,shopping_list,shopping_list,train,12654
+please assist me by making a pto request for march 11-18,pto_request,pto_request,train,889
+"i want to increase my credit limit to $1000, if possible",credit_limit_change,credit_limit_change,train,12384
+can i get a credit increase for my visa,credit_limit_change,credit_limit_change,train,12321
+where is the list of my insurance benefits,insurance,insurance,train,4878
+list all of my health benefits,insurance,insurance,train,4814
+i need to know my spending limit on my visa,credit_limit,credit_limit,train,9118
+read me my shopping list please,shopping_list,shopping_list,train,12629
+how do i request vacation time,pto_request,pto_request,train,844
+please get milk removed from my shopping list and add bread,shopping_list_update,shopping_list_update,train,2046
+on what day is my meeting with dr lee,meeting_schedule,meeting_schedule,train,10105
+i want you to make me a pto request for me for april twenty through may two,pto_request,pto_request,train,841
+do i have milk on my shopping list please add it if it is not,shopping_list_update,shopping_list_update,train,2051
+insurance benefit information,insurance,insurance,train,4836
+what did i put on my shopping list,shopping_list,shopping_list,train,12667
+tell me about my insurance benefits,insurance,insurance,train,4833
+can you look into the status of my vacation request,pto_request_status,pto_request_status,train,3992
+how many total meetings will i have between 2 and 5,meeting_schedule,meeting_schedule,train,10108
+my insurance gives me what benefits,insurance,insurance,train,4815
+could you help me out with a new renters' insurance plan,insurance_change,insurance_change,train,548
+can i have my credit limit changed,credit_limit_change,credit_limit_change,train,12316
+i need to change my insurance to a plan with a lower deductible,insurance_change,insurance_change,train,530
+which insurance plan do i currently have,insurance,insurance,train,4857
+did i schedule any meetings for today,meeting_schedule,meeting_schedule,train,10186
+what are my shopping list's content,shopping_list,shopping_list,train,12621
+where is the dipstick,NONE,oos,oos_train,3
+are there any meetings on the calendar for today,meeting_schedule,meeting_schedule,train,10146
+"from december 22nd to the 25th, make me a pto request",pto_request,pto_request,train,818
+"are bananas already on the list, if not go ahead and add them",shopping_list_update,shopping_list_update,train,2022
+"cross out bananas from my shopping list and put papayas on it, please",shopping_list_update,shopping_list_update,train,2005
+i really need to switch to a new insurance plan,insurance_change,insurance_change,train,567
+can i get a higher credit limit on my american express,credit_limit_change,credit_limit_change,train,12364
+what benefits does my insurance have,insurance,insurance,train,4827
+what stuff did i put on my shopping list,shopping_list,shopping_list,train,12617
+how high is my credit limit for my chase card,credit_limit,credit_limit,train,9185
+how many rooms are available between 2 and 3,schedule_meeting,schedule_meeting,train,8393
+i dont like my current insurance plan and want a new one,insurance_change,insurance_change,train,543
+how can i make a vacation request,pto_request,pto_request,train,853
+i'm low on cherrios can you add that to the shopping list,shopping_list_update,shopping_list_update,train,2091
+what do i need to buy at the store,shopping_list,shopping_list,train,12663
+"go ahead and erase cashews from my list, and add walnuts to it, please",shopping_list_update,shopping_list_update,train,2009
+can you find my credit limit on my mastercard,credit_limit,credit_limit,train,9162
+add sprite to my shopping list,shopping_list_update,shopping_list_update,train,2033
+who is the scariest character in start trek,NONE,oos,oos_train,86
+what is available on the shopping list,shopping_list,shopping_list,train,12632
+how do i go about changing my insurance to a new low monthly premium plan,insurance_change,insurance_change,train,531
+please tell me if my vacation has been approved or not,pto_request_status,pto_request_status,train,3991
+what's my current spending limit,credit_limit,credit_limit,train,9110
+where do i make a vacation request,pto_request,pto_request,train,828
+can i take pto form march 4 to march 6,pto_request,pto_request,train,829
+what items are on my shopping list,shopping_list,shopping_list,train,12678
+how much can i spend on my visa card,credit_limit,credit_limit,train,9147
+how do i use my vacation days,pto_request,pto_request,train,823
+i want a new policy with long-term care insurance,insurance_change,insurance_change,train,588
+are any meeting rooms open between 9 and 10,schedule_meeting,schedule_meeting,train,8381
+"for today only, how many meetings are with jake",meeting_schedule,meeting_schedule,train,10114
+how high is my credit limit for my bank of america card,credit_limit,credit_limit,train,9189
+"how do i get new insurance, please",insurance_change,insurance_change,train,509
+submit a request for pto for the dates may 5th to the 12th,pto_request,pto_request,train,866
+i need to submit a request for pto for june 12th to june 14th,pto_request,pto_request,train,869
+i need you to schedule a meeting with bob brown at noon the day after tomorrow,schedule_meeting,schedule_meeting,train,8359
+i need to get a new motorcycle insurance plan,insurance_change,insurance_change,train,551
+what's the credit limit on my visa,credit_limit,credit_limit,train,9136
+can you put oranges on my shopping list,shopping_list_update,shopping_list_update,train,2073
+is it possible to book a meeting room between 10 and 11,schedule_meeting,schedule_meeting,train,8388
+can you increase my credit limit to one thousand dollars,credit_limit_change,credit_limit_change,train,12380
+what's my current limit on my mastercard,credit_limit,credit_limit,train,9163
+are they going to let me take vacation,pto_request_status,pto_request_status,train,3941
+new insurance is obtainable how,insurance_change,insurance_change,train,506
+can my limit be increased for my visa,credit_limit_change,credit_limit_change,train,12323
+how do i increase the limit on my visa card,credit_limit_change,credit_limit_change,train,12330
+i wish to know my credit limit for my credit card,credit_limit,credit_limit,train,9159
+can you remind me what i put on my shopping list,shopping_list,shopping_list,train,12672
+do i have any meetings with dave today,meeting_schedule,meeting_schedule,train,10127
+please list my meetings for today,meeting_schedule,meeting_schedule,train,10183
+put milk on my shopping list cause i'm out of it,shopping_list_update,shopping_list_update,train,2086
+maybe we can put blank cds on my list for shopping,shopping_list_update,shopping_list_update,train,2058
+has my time off request been approved yet,pto_request_status,pto_request_status,train,3986
+is the limit on my visa card able to be increased,credit_limit_change,credit_limit_change,train,12327
+how much is 1 share of aapl,NONE,oos,oos_train,4
+please check to see if my vacation has been approved,pto_request_status,pto_request_status,train,3995
+when am i gonna be meeting roger,meeting_schedule,meeting_schedule,train,10118
+please tell me if there are meeting rooms available between 9:00 am and 11:00 am,schedule_meeting,schedule_meeting,train,8364
+is the request for vacation i filed with my manager at intel approved yet,pto_request_status,pto_request_status,train,3947
+is it possible to increase my credit limit to 1000 dollars,credit_limit_change,credit_limit_change,train,12306
+can i increase the credit limit on my maurices card,credit_limit_change,credit_limit_change,train,12372
+please find out if rooms are free from 1 to 2,schedule_meeting,schedule_meeting,train,8395
+add apples to my to do shopping list,shopping_list_update,shopping_list_update,train,2038
+when is the meeting with homer scheduled for,meeting_schedule,meeting_schedule,train,10102
+can you tell me the limit i currently have on my barclay card,credit_limit,credit_limit,train,9123
+what is the status for what i requested for my vacation,pto_request_status,pto_request_status,train,3930
+how do i request a credit limit increase on my visa,credit_limit_change,credit_limit_change,train,12356
+add soda on my shopping list and remove carrots,shopping_list_update,shopping_list_update,train,2079
+help me make changes to my insurance policy,insurance_change,insurance_change,train,565
+would it be possible to make a pto request for january 15th and 16th,pto_request,pto_request,train,862
+put in for time off march 4 to march 6,pto_request,pto_request,train,827
+i am thinking of switching to a different insurance plan,insurance_change,insurance_change,train,546
+is walmart going to let me take the vacation time i asked for,pto_request_status,pto_request_status,train,3944
+i want to switch my insurance coverage,insurance_change,insurance_change,train,597
+what's my limit on my visa card,credit_limit,credit_limit,train,9145
+when is my meeting with john,meeting_schedule,meeting_schedule,train,10198
+i would like to compare insurance plan options,insurance_change,insurance_change,train,584
+"i would like to increase my bank of america credit limit, can you help me",credit_limit_change,credit_limit_change,train,12342
+i want to get a new car insurance plan,insurance_change,insurance_change,train,586
+has my vacation request been approved yet,pto_request_status,pto_request_status,train,3984
+why do males want to be alpha,NONE,oos,oos_train,98
+how to create a new aaa insurance plan,insurance_change,insurance_change,train,500
+what do i do to request a vacation,pto_request,pto_request,train,852
+what's my insurance benefits like,insurance,insurance,train,4879
+"do i have bananas on my list, if not please put them on the list",shopping_list_update,shopping_list_update,train,2021
+would you be able to help me with a meeting room on wednesday at 3pm,schedule_meeting,schedule_meeting,train,8389
+i need to find new insurance,insurance_change,insurance_change,train,574
+i'd like to go on vacation,pto_request,pto_request,train,814
+show me how do i schedule a meeting,schedule_meeting,schedule_meeting,train,8305
+i want to request pto from november 7 to 11,pto_request,pto_request,train,842
+connect me with some new insurance,insurance_change,insurance_change,train,520
+how high is my credit limit for my navy federal card,credit_limit,credit_limit,train,9107
+can i increase thencrdeit limit for my chase visa card,credit_limit_change,credit_limit_change,train,12385
+i want to schedule a pto request on march 1-2,pto_request,pto_request,train,808
+help me find new insurance providers,insurance_change,insurance_change,train,583
+add cherrios to the shopping list,shopping_list_update,shopping_list_update,train,2093
+has my day off request been approved or denied yet,pto_request_status,pto_request_status,train,3966
+has my vacation been approved yet,pto_request_status,pto_request_status,train,3985
+do you know the health plan i'm on,insurance,insurance,train,4831
+pull up my shopping list for me,shopping_list,shopping_list,train,12615
+are there meeting rooms available between 4-8,schedule_meeting,schedule_meeting,train,8351
+what is my amex credit limit,credit_limit,credit_limit,train,9128
+x on the shopping list please,shopping_list_update,shopping_list_update,train,2061
+can you schedule a meeting with james at the office,schedule_meeting,schedule_meeting,train,8317
+can you put in a meeting for the blue room on friday,schedule_meeting,schedule_meeting,train,8353
+has may supervisor approved the vacation days i asked for,pto_request_status,pto_request_status,train,3925
+i'd like to know what's on my shopping list,shopping_list,shopping_list,train,12659
+do you prefer peanut butter or cheese for your celery,shopping_list,shopping_list,train,12605
+please make a pto request for me from dates jan 21 to begininning of february,pto_request,pto_request,train,881
+is it possible to get a credit limit increase to 3000,credit_limit_change,credit_limit_change,train,12311
+i need a pto request for march 3rd and 4th,pto_request,pto_request,train,861
+i need a meeting room at 2pm on friday,schedule_meeting,schedule_meeting,train,8386
+show me my shopping list,shopping_list,shopping_list,train,12699
+how can i become an aerospace engineer,NONE,oos,oos_train,94
+i'm i okayed for vacation time,pto_request_status,pto_request_status,train,3945
+what's my credit limit on my visa,credit_limit,credit_limit,train,9166
+how does scheduling a meeting work,schedule_meeting,schedule_meeting,train,8340
+"can you tell me my shopping list items, please",shopping_list,shopping_list,train,12677
+how much can i max out on my visa,credit_limit,credit_limit,train,9120
+would you schedule a meeting with carrie and lisa please,schedule_meeting,schedule_meeting,train,8332
+what health benefits are available to me,insurance,insurance,train,4801
+would you let me know what is on my shopping list,shopping_list,shopping_list,train,12600
+are any rooms free from 12 to 1,schedule_meeting,schedule_meeting,train,8396
+i'd like to schedule a meeting room from 1:00 pm until 2:00 pm,schedule_meeting,schedule_meeting,train,8319
+what benefits are provided by my insurance,insurance,insurance,train,4818
+can you give me a good piece of trivia about the rainforest,NONE,fun_fact,train,1049
+i'd like to take a vacation day from 2/24 to 2/25,pto_request,pto_request,train,871
+set a pto request for april 1st and 2nd,pto_request,pto_request,train,864
+i need to know if my vacation was approved,pto_request_status,pto_request_status,train,3994
+i need a new house insurance plan,insurance_change,insurance_change,train,585
+i'd like to know about my health plan,insurance,insurance,train,4822
+what is the current credit limit i have on my wells fargo mastercard,credit_limit,credit_limit,train,9126
+tell me if my credit limit can be increased to one thousand dollars,credit_limit_change,credit_limit_change,train,12382
+where can i find the cruise control on my kia sportage 2010,NONE,oos,oos_train,19
+can you tell me the name of the insurance plan i'm a member of,insurance,insurance,train,4858
+i need to know more about my health plan,insurance,insurance,train,4808
+schedule a meeting with carrie and lisa,schedule_meeting,schedule_meeting,train,8334
+can you schedule a vacation for next week,pto_request,pto_request,train,850
+has my day off request been looked at yet,pto_request_status,pto_request_status,train,3978
+i need to know the things on my shopping list,shopping_list,shopping_list,train,12638
+make a pto request from april 2 to april 4,pto_request,pto_request,train,873
+make a pto request for dates november 11 to black friday,pto_request,pto_request,train,884
+what are my insurance advantages,insurance,insurance,train,4893
+can you tell me whats on my shopping list,shopping_list,shopping_list,train,12656
+what is the credit limit on my visa,credit_limit,credit_limit,train,9192
+whats included with my insurance,insurance,insurance,train,4888
+"the status of my day off request, please",pto_request_status,pto_request_status,train,3952
+are there any local stations covering the moral march in raleigh in februaryu,NONE,oos,oos_train,13
+i want help adjusting my insurance policy,insurance_change,insurance_change,train,535
+i want to find out how do i schedule a meeting,schedule_meeting,schedule_meeting,train,8308
+may i have a higher limit on my mastercard,credit_limit_change,credit_limit_change,train,12302
+can you set up a pto request for me for march 20th to april 12th,pto_request,pto_request,train,812
+i would like to put carrots on my list for shopping,shopping_list_update,shopping_list_update,train,2063
+can i get a credit limit raise on my credit card,credit_limit_change,credit_limit_change,train,12349
+has my request for the day off been approved yet,pto_request_status,pto_request_status,train,3968
+what is my credit limit looking like,credit_limit,credit_limit,train,9134
+has my vacation been ok'd,pto_request_status,pto_request_status,train,3939
+are there meeting rooms available between 10-11,schedule_meeting,schedule_meeting,train,8352
+what's your recommendation for dining out tonight,NONE,restaurant_suggestion,train,3581
+what's the most dominant scale in bluegrass,NONE,oos,oos_train,45
+give me information on my health plan,insurance,insurance,train,4821
+what is the protocol for modifying my insurance policy,insurance_change,insurance_change,train,542
+show me how to schedule a meeting,schedule_meeting,schedule_meeting,train,8372
+what was my health plan again,insurance,insurance,train,4869
+did i put milk on the shopping list,shopping_list,shopping_list,train,12682
+can you schedule a meeting with steve for 5,schedule_meeting,schedule_meeting,train,8368
+was my day off request approved,pto_request_status,pto_request_status,train,3963
+i need a pto request for the dates jan 15th to jan 20th,pto_request,pto_request,train,810
+check on the status of my vacation request please,pto_request_status,pto_request_status,train,3987
+do you know how do i schedule a meeting,schedule_meeting,schedule_meeting,train,8309
+can i increase the credit limit for my western union credit card,credit_limit_change,credit_limit_change,train,12387
+tell me about my vacation request,pto_request_status,pto_request_status,train,3931
+do you know if cheese cake factory does reservations,NONE,accept_reservations,train,9348
+what meetings are on my calendar,meeting_schedule,meeting_schedule,train,10149
+my insurance benefits are what,insurance,insurance,train,4819
+update on vacation request,pto_request_status,pto_request_status,train,3913
+have they authorized my vacation,pto_request_status,pto_request_status,train,3950
+"what kind of insurance plan am i enrolled in, please",insurance,insurance,train,4876
+please help me increase my mastercard credit card limit,credit_limit_change,credit_limit_change,train,12340
+add coke to my shopping cart,shopping_list_update,shopping_list_update,train,2037
+tell me the credit limit on my mastercard,credit_limit,credit_limit,train,9157
+remind me to buy bread next time i go shopping,shopping_list_update,shopping_list_update,train,2029
+dont allow any action on my account,NONE,freeze_account,train,2782
+tell me how to schedule a meeting,schedule_meeting,schedule_meeting,train,8373
+what products are on my shopping list,shopping_list,shopping_list,train,12666
+tell me today's scheduled conferences from noon on wards,meeting_schedule,meeting_schedule,train,10192
+could you let me know how old you are,NONE,how_old_are_you,train,14041
+how much to i have left on my visa card limit,credit_limit,credit_limit,train,9122
+remove fries from my shopping list,shopping_list_update,shopping_list_update,train,2003
+tell me the steps to getting my credit score,NONE,credit_score,train,4069
+when can i put a pto request in for feb 22 to march 1,pto_request,pto_request,train,803
+how would i raise my credit spending by 2500 dollars,credit_limit_change,credit_limit_change,train,12350
+what is the name of my health insurance,insurance,insurance,train,4813
+which purchases are on my shopping list,shopping_list,shopping_list,train,12669
+what things are on my shopping list,shopping_list,shopping_list,train,12626
+which marvel character has appeared in the most movies,NONE,oos,oos_train,60
+give me info on my health plan,insurance,insurance,train,4868
+please check my credit limit on my visa,credit_limit,credit_limit,train,9170
+i'm out of bananas; add to shopping list,shopping_list_update,shopping_list_update,train,2040
+what credit limit do i have,credit_limit,credit_limit,train,9172
+i'm curious what health plan i'm on,insurance,insurance,train,4828
+can i increase the credit limit for my chase card,credit_limit_change,credit_limit_change,train,12376
+take fresh carrots off my shopping list,shopping_list_update,shopping_list_update,train,2082
+what are my insurance assets,insurance,insurance,train,4892
+what meetings do i have today between noon and one,meeting_schedule,meeting_schedule,train,10160
+what's the average battery life of an android phone,NONE,oos,oos_train,99
+i need you to let me know what the status of my day off request is,pto_request_status,pto_request_status,train,3979
+do you know my credit limit for the visa card,credit_limit,credit_limit,train,9183
+add corn to my shopping list and remove wine,shopping_list_update,shopping_list_update,train,2011
+"between october 7th and october 10th, i'd like for there to be a pto request for me",pto_request,pto_request,train,809
+please change the credit limit,credit_limit_change,credit_limit_change,train,12319
+what kind of items are on my shopping list,shopping_list,shopping_list,train,12687
+what is the definition of my health benefits,insurance,insurance,train,4886
+would you add bananas to my shopping list as i am out,shopping_list_update,shopping_list_update,train,2044
+i need to know how to change my insurance,insurance_change,insurance_change,train,596
+add mountain dew to my list for shopping,shopping_list_update,shopping_list_update,train,2036
+put bread on my shopping list,shopping_list_update,shopping_list_update,train,2027
+what is my meeting schedule today,meeting_schedule,meeting_schedule,train,10133
+do you know what my health benefits are,insurance,insurance,train,4897
+what's my day off request's status,pto_request_status,pto_request_status,train,3965
+how do i put in a pto request for the first to the ninth,pto_request,pto_request,train,800
+can my credit limit on my discovery card go up,credit_limit_change,credit_limit_change,train,12301
+what's the meeting room availability between noon and 2,schedule_meeting,schedule_meeting,train,8377
+what health benefits do i have,insurance,insurance,train,4804
+can you tell me my spending limit,credit_limit,credit_limit,train,9153
+i'm in need of checks for bank of america,NONE,order_checks,train,14811
+read off shopping list,shopping_list,shopping_list,train,12641
+is new this a good insurance plan for me,insurance_change,insurance_change,train,504
+for march 1 to 2 make a pto request for me,pto_request,pto_request,train,807
+when is today's meeting with john,meeting_schedule,meeting_schedule,train,10100
+insurance benefit details,insurance,insurance,train,4837
+is there milk on my shopping list,shopping_list,shopping_list,train,12690
+i need to switch to a new insurance plan,insurance_change,insurance_change,train,566
+has the status of my vacation request changed,pto_request_status,pto_request_status,train,3934
+what is the most recent info for my request for vacation,pto_request_status,pto_request_status,train,3929
+am i allowed to put in a pto request for now to april,pto_request,pto_request,train,801
+would you tell me my spending limit,credit_limit,credit_limit,train,9152
+i want to know if there is meeting room available at 8,schedule_meeting,schedule_meeting,train,8300
+please tell me my spending limit,credit_limit,credit_limit,train,9156
+can you tell me if i have paper towels on my shopping list,shopping_list,shopping_list,train,12608
+"can you schedule a meeting with james at the office, please",schedule_meeting,schedule_meeting,train,8312
+please request pto for me from march 3rd to march 7th,pto_request,pto_request,train,875
+do i have any meetings scheduled between 3 and 5 pm today,meeting_schedule,meeting_schedule,train,10189
+walk me through on how to change my insurance,insurance_change,insurance_change,train,593
+what kind of meetings do i have today,meeting_schedule,meeting_schedule,train,10137
+would i be able to increase my available credit by 600 dollars,credit_limit_change,credit_limit_change,train,12351
+how do i adjust my insurance policy,insurance_change,insurance_change,train,590
+do we have good news in the form of vacation approval,pto_request_status,pto_request_status,train,3921
+what other nations were involved in the chinese trade war,NONE,oos,oos_train,38
+i need to know what is on my shopping list,shopping_list,shopping_list,train,12676
+i wanna know the limit on my credit card,credit_limit,credit_limit,train,9155
+could you submit a pto request for me from dates oct thirty to nov second,pto_request,pto_request,train,876
+how can i create a meeting,schedule_meeting,schedule_meeting,train,8314
+what is the credit limit for my navy federal card,credit_limit,credit_limit,train,9108
+i need a credit raise by 1000 dollars,credit_limit_change,credit_limit_change,train,12352
+what's my current health care plan,insurance,insurance,train,4845
+can i increase my credit limit to 1100 dollars,credit_limit_change,credit_limit_change,train,12378
+can i increase my credit limit to 800 dollars,credit_limit_change,credit_limit_change,train,12374
+"what type of insurance plan am i enrolled in, please",insurance,insurance,train,4874
+what is the status of my vacation request,pto_request_status,pto_request_status,train,3955
+what's the deal with my health care,insurance,insurance,train,4844
+how's my day off request looking,pto_request_status,pto_request_status,train,3977
+tell me what my health plan is called,insurance,insurance,train,4810
+"are bananas on the list, if not can you add them",shopping_list_update,shopping_list_update,train,2020
+what are my insurance perks,insurance,insurance,train,4894
+i want my credit limit changed,credit_limit_change,credit_limit_change,train,12320
+what is your availability for conference rooms between one and two today,schedule_meeting,schedule_meeting,train,8322
+will you include kleenex on my list for shopping please,shopping_list_update,shopping_list_update,train,2030
+what does my shopping list consist of,shopping_list,shopping_list,train,12668
+will you summarize my health benefits,insurance,insurance,train,4883
+can i increase the credit limit for my bank of america card,credit_limit_change,credit_limit_change,train,12377
+i'd like to know what's on the shopping list,shopping_list,shopping_list,train,12637
+how can i get new insurance,insurance_change,insurance_change,train,572
+how do i raise the limit on my visa card,credit_limit_change,credit_limit_change,train,12346
+how high is my credit limit for my walmart card,credit_limit,credit_limit,train,9104
+i sent in a request for vacation time off and am wondering if its been approved yet,pto_request_status,pto_request_status,train,3998
+tell me the status of my vacation request,pto_request_status,pto_request_status,train,3958
+what's my limit on my amex card,credit_limit,credit_limit,train,9169
+how would you describe my health benefits,insurance,insurance,train,4885
+what's my visa limit,credit_limit,credit_limit,train,9121
+what benefits do i get from insurance,insurance,insurance,train,4820
+how do i ask to have a vacation,pto_request,pto_request,train,849
+schedule a meeting with tom for 6pm,schedule_meeting,schedule_meeting,train,8327
+check if my shopping list has tomato,shopping_list,shopping_list,train,12644
+how is my credit limit,credit_limit,credit_limit,train,9174
+when is that meeting with kara,meeting_schedule,meeting_schedule,train,10110
+please find the benefits provided by my insurance,insurance,insurance,train,4849
+share my meeting schedule with me,meeting_schedule,meeting_schedule,train,10135
+can you increase how much i can spend on my visa,credit_limit_change,credit_limit_change,train,12324
+can i please know the credit limit for my citibank card,credit_limit,credit_limit,train,9197
+how many meetings do i have scheduled between 10 and 3,meeting_schedule,meeting_schedule,train,10104
+what does my shopping list say that i should get,shopping_list,shopping_list,train,12686
+i would like a new insurance plan,insurance_change,insurance_change,train,519
+how do i apply for new insurance,insurance_change,insurance_change,train,555
+during afternoon is there a meeting room to use,schedule_meeting,schedule_meeting,train,8390
+i need status on that vacation request,pto_request_status,pto_request_status,train,3915
+do i have any meetings today between 8 and 9,meeting_schedule,meeting_schedule,train,10123
+when is my meeting with dan scheduled for,meeting_schedule,meeting_schedule,train,10101
+tell me what my day looks like today in terms of meetings,meeting_schedule,meeting_schedule,train,10177
+what do i need when i go shopping,shopping_list,shopping_list,train,12685
+please make a pto request for dates tomorrow to the twentieth,pto_request,pto_request,train,882
+am i going to be able to get my vacation request,pto_request_status,pto_request_status,train,3902
+do i have a big shopping list,shopping_list,shopping_list,train,12695
+i need to set a meeting with tom at 6pm,schedule_meeting,schedule_meeting,train,8331
+do i have many meetings today between 2 and 4,meeting_schedule,meeting_schedule,train,10112
+what are all the things on the shopping list,shopping_list,shopping_list,train,12636
+what must i do if i want to adjust my insurance policy,insurance_change,insurance_change,train,541
+i'm wondering what health plan i'm on,insurance,insurance,train,4829
+what are my meetings today,meeting_schedule,meeting_schedule,train,10153
+i would love to know my spending limit,credit_limit,credit_limit,train,9158
+is a meeting with ruth on my schedule today,meeting_schedule,meeting_schedule,train,10193
+what do i need to go shopping for,shopping_list,shopping_list,train,12684
+tell me my health plan,insurance,insurance,train,4871
+i ran out of cherrios so add that to the list,shopping_list_update,shopping_list_update,train,2092
+have they recieved my vacation request and approved it,pto_request_status,pto_request_status,train,3918
+"at noon, schedule a meeting with saul",schedule_meeting,schedule_meeting,train,8375
+what will the date be 100 days from now,NONE,date,train,5967
+i need for you to tell me what is on my shopping list,shopping_list,shopping_list,train,12602
+can you let me know what my credit limit is for my visa card,credit_limit,credit_limit,train,9180
+what meetings are on my schedule today,meeting_schedule,meeting_schedule,train,10142
+has my vacation time been signed off on,pto_request_status,pto_request_status,train,3936
+how high is my credit limit for my citigroup card,credit_limit,credit_limit,train,9188
+will you let me know what my spending limit is,credit_limit,credit_limit,train,9151
+i need to put in a pto request for march 4 to march 6,pto_request,pto_request,train,822
+find the best life insurance for me,insurance_change,insurance_change,train,525
+i need soda added to my list and carrots removed,shopping_list_update,shopping_list_update,train,2068
+how do i schedule vacation days,pto_request,pto_request,train,820
+"change my credit limit, please",credit_limit_change,credit_limit_change,train,12335
+i'd like to know what is on my shopping list,shopping_list,shopping_list,train,12631
+tell me whats on my shopping list,shopping_list,shopping_list,train,12642
+i need you to tell me what benefits are included in my insurance,insurance,insurance,train,4848
+can i increase the credit limit for my wells fargo credit card,credit_limit_change,credit_limit_change,train,12388
+i want to check if there is any meeting room available between 8:00 and 10:00 am,schedule_meeting,schedule_meeting,train,8303
+put soda on the shopping list and add carrots,shopping_list_update,shopping_list_update,train,2075
+i need you to add creamer to my shopping list,shopping_list_update,shopping_list_update,train,2097
+do i need to get milk,shopping_list,shopping_list,train,12679
+set up a meeting with frank at 2pm,schedule_meeting,schedule_meeting,train,8378
+"on my shopping list, remove bread and add milk",shopping_list_update,shopping_list_update,train,2042
+are there rooms available between 5 and 530,schedule_meeting,schedule_meeting,train,8397
+what's the credit limit on my discovery card,credit_limit,credit_limit,train,9165
+can you increase my credit limit,credit_limit_change,credit_limit_change,train,12331
+tell me the visa card credit limit,credit_limit,credit_limit,train,9181
+i'm going to need to meet with scott at 1pm,schedule_meeting,schedule_meeting,train,8387
+do i meet with joan today,meeting_schedule,meeting_schedule,train,10195
+what benefits are available with my insurance,insurance,insurance,train,4816
+can you add cherrios to my shopping list,shopping_list_update,shopping_list_update,train,2094
+what's my health plan,insurance,insurance,train,4872
+what benefits do i have with my insurance,insurance,insurance,train,4850
+is there a meeting room available between one and two,schedule_meeting,schedule_meeting,train,8391
+have i got any meetings today with sara,meeting_schedule,meeting_schedule,train,10176
+will you tell me my spending limit,credit_limit,credit_limit,train,9150
+i need to know the status of my day off request,pto_request_status,pto_request_status,train,3983
+what all is on my shopping list,shopping_list,shopping_list,train,12673
+what is my spending limit on my mastercard,credit_limit,credit_limit,train,9190
+please switch $s checking to mortage,NONE,transfer,train,169
+hey do you know how to jump start a car battery,NONE,jump_start,train,14215
+i'm intereted in requesting pto from april 1-5,pto_request,pto_request,train,894
+can you tell me how to make a vacation request,pto_request,pto_request,train,835
+i need new health care coverage,insurance_change,insurance_change,train,527
+i need you to schedule a meeting with carrie and lisa,schedule_meeting,schedule_meeting,train,8333
+"can i get my credit limit increased to $15,000",credit_limit_change,credit_limit_change,train,12362
+what does my shopping list entail,shopping_list,shopping_list,train,12619
+are there any meetings room available between 8:00 and 9:00 am,schedule_meeting,schedule_meeting,train,8302
+define my health benefits,insurance,insurance,train,4884
+could you tell me the status of my vacation request,pto_request_status,pto_request_status,train,3960
+what steps should i take if i want to request vacation,pto_request,pto_request,train,892
+what's on my shopping list,shopping_list,shopping_list,train,12643
+can you sign me up for a meeting in the blue room on friday,schedule_meeting,schedule_meeting,train,8354
+tell me the status of my day off request,pto_request_status,pto_request_status,train,3959
+put on my shopping list i need carots,shopping_list_update,shopping_list_update,train,2065
+can you share the status of my day off request,pto_request_status,pto_request_status,train,3962
+how much is my credit limit,credit_limit,credit_limit,train,9142
+delete soda from my shopping list and add water to it,shopping_list_update,shopping_list_update,train,2018
+what is the insurance plan that i'm signed up for,insurance,insurance,train,4855
+does today's schedule include any meetings,meeting_schedule,meeting_schedule,train,10145
+can you switch me to a new insurance plan,insurance_change,insurance_change,train,576
+i need new home owners insurance,insurance_change,insurance_change,train,526
+"might be true, might be false",NONE,maybe,train,2224
+give me the status of my vacation request,pto_request_status,pto_request_status,train,3901
+what meetings are on my schedule today between 1:00 pm and 4:00 pm,meeting_schedule,meeting_schedule,train,10190
+when's my meeting with richard,meeting_schedule,meeting_schedule,train,10196
+i need to schedule a meeting with mae at 5pm,schedule_meeting,schedule_meeting,train,8384
+how can i request a vacation from work,pto_request,pto_request,train,843
+what do i need to do to request vacation time off,pto_request,pto_request,train,845
+"my vacation, has it been approved yet",pto_request_status,pto_request_status,train,3905
+i would like to know how to make a vacation request,pto_request,pto_request,train,833
+i want you to remove shampoo from my shopping list,shopping_list_update,shopping_list_update,train,2083
+i would like you to help me get on another united healthcare insurance plan,insurance_change,insurance_change,train,556
+what insurance benefits do i have,insurance,insurance,train,4889
+how high is my credit limit for my american express card,credit_limit,credit_limit,train,9187
+i would like you put in a pto request for the dates july 4th to the 8th,pto_request,pto_request,train,868
+do you know if i have any meetings set up with travis today,meeting_schedule,meeting_schedule,train,10171
+meeting room availability from 8:00 please,schedule_meeting,schedule_meeting,train,8301
+can you let me know what health plan i'm on,insurance,insurance,train,4830
+add flour to my shopping list if it's not already on it,shopping_list_update,shopping_list_update,train,2012
+my shopping list contains what,shopping_list,shopping_list,train,12662
+i would like to make a pto request for july 17th and 18th,pto_request,pto_request,train,865
+"can you increase my credit limit to $7,500",credit_limit_change,credit_limit_change,train,12359
+credit limit info,credit_limit,credit_limit,train,9176
+i need for you to remove milk from my shopping list and add bread,shopping_list_update,shopping_list_update,train,2041
+tell me the limit on my discover card,credit_limit,credit_limit,train,9137
+how many students attend ucsb,NONE,oos,oos_train,92
+what's the title of this,NONE,what_song,train,9819
+put rice and pudding on my shopping list cause i need them,shopping_list_update,shopping_list_update,train,2088
+can i up my credit limit to $1000,credit_limit_change,credit_limit_change,train,12395
+please find out the status of my vacation request,pto_request_status,pto_request_status,train,3989
+how do i modify my insurance policy,insurance_change,insurance_change,train,515
+please check to see if my vacation request has been updated,pto_request_status,pto_request_status,train,3988
+"between 9:00 am and 11:00 am, are there meeting rooms available",schedule_meeting,schedule_meeting,train,8357
+i'd like a new life insurance plan,insurance_change,insurance_change,train,549
+"which insurance plan am i enrolled in, please",insurance,insurance,train,4873
+can i increase the credit limit on my kohls card,credit_limit_change,credit_limit_change,train,12366
+meeting room availability at 8:00 please,schedule_meeting,schedule_meeting,train,8307
+tell me something amusing,NONE,tell_joke,train,13836
+do you see any meetings with john on my schedule today,meeting_schedule,meeting_schedule,train,10172
+how high of a credit limit do i have on my amex card,credit_limit,credit_limit,train,9167
+which character is the most famous from titanic,NONE,oos,oos_train,57
+what are the health benefits i have,insurance,insurance,train,4803
+i need to get on a new united healthcare insurance plan,insurance_change,insurance_change,train,560
+"update my shopping list, delete canned olives",shopping_list_update,shopping_list_update,train,2084
+do i have meetings from 1 to 4 today,meeting_schedule,meeting_schedule,train,10111
+can you explain to me why my bank account might be frozen,NONE,account_blocked,train,9754
+what's my current credit limit,credit_limit,credit_limit,train,9114
+can i increase the credit limit on my old navy card,credit_limit_change,credit_limit_change,train,12373
+can see you see if there are meeting rooms available between 9:00 am and 11:00 am,schedule_meeting,schedule_meeting,train,8360
+tell me how do i schedule a meeting,schedule_meeting,schedule_meeting,train,8304
+can you put in a pto request for march 4 to march 6 for me,pto_request,pto_request,train,826
+what time does my flight get in,NONE,flight_status,train,1672
+i would like to make changes to my insurance policy,insurance_change,insurance_change,train,568
+how high is my credit limit for my wells fargo card,credit_limit,credit_limit,train,9186
+i need know my credit limit on my american express card,credit_limit,credit_limit,train,9132
+make sure walnuts is on my shopping list,shopping_list_update,shopping_list_update,train,2031
+will my vacation be approved soon,pto_request_status,pto_request_status,train,3919
+i would like to switch to a different insurance plan,insurance_change,insurance_change,train,577
+do i need milk at the store,shopping_list,shopping_list,train,12680
+what's my current limit on my visa,credit_limit,credit_limit,train,9164
+will they let me up my credit limit to $1000,credit_limit_change,credit_limit_change,train,12393
+what is the max on my credit limit,credit_limit,credit_limit,train,9116
+would you remove bread from my shopping list and add bread,shopping_list_update,shopping_list_update,train,2047
+is it possible for you to let me know what health plan i'm on,insurance,insurance,train,4832
+please remove ginger ale from my shopping list and add root beer,shopping_list_update,shopping_list_update,train,2008
+do i have any meetings today between 2 and 3,meeting_schedule,meeting_schedule,train,10120
+what are my insurance rewards,insurance,insurance,train,4895
+"i am going to asia in a bit, i should tell the bank",NONE,travel_notification,train,6386
+read me everything on my shopping list,shopping_list,shopping_list,train,12655
+what did i write down on my shopping list this time,shopping_list,shopping_list,train,12616
+how high is my credit limit for my old navy card,credit_limit,credit_limit,train,9100
+what do i do for new insurance,insurance_change,insurance_change,train,508
+when is my meeting with bob,meeting_schedule,meeting_schedule,train,10116
+did i remember to put milk in the shopping list,shopping_list,shopping_list,train,12681
+can i get a higher limit on my american express card,credit_limit_change,credit_limit_change,train,12308
+i'm having trouble scheduling a meeting,schedule_meeting,schedule_meeting,train,8346
+how long until i should have my tires replaced,NONE,tire_change,train,8640
+how can i schedule a vacation request,pto_request,pto_request,train,825
+can you put detergent on my shopping list cause i'm all out,shopping_list_update,shopping_list_update,train,2085
+can i get a new pet insurance plan,insurance_change,insurance_change,train,552
+can you put carrots on my shopping list,shopping_list_update,shopping_list_update,train,2062
+i would like to alter my insurance plan,insurance_change,insurance_change,train,595
+i wish to request a change in insurance plans,insurance_change,insurance_change,train,594
+tell me what's on my shopping list,shopping_list,shopping_list,train,12613
+i need to schedule a meeting,schedule_meeting,schedule_meeting,train,8328
+schedule a meeting for me,schedule_meeting,schedule_meeting,train,8329
+do i have carrots on my shopping list,shopping_list,shopping_list,train,12611
+what meetings do i have scheduled today,meeting_schedule,meeting_schedule,train,10138
+may i take a pto on february 7 and 8,pto_request,pto_request,train,830
+"can i take a pto for two days, starting on february 7",pto_request,pto_request,train,832
+my insurance policy needs to be adjusted,insurance_change,insurance_change,train,591
+can i increase the credit limit on my target card,credit_limit_change,credit_limit_change,train,12369
+can you schedule a meeting with matt for 3,schedule_meeting,schedule_meeting,train,8370
+i need to hear what's on my shopping list,shopping_list,shopping_list,train,12623
+do i have any meetings today between 5 and 6,meeting_schedule,meeting_schedule,train,10119
+i shall switch to a new insurance plan,insurance_change,insurance_change,train,570
+how do i alter my insurance policy,insurance_change,insurance_change,train,516
+i need a pto request on march 1 to 2,pto_request,pto_request,train,804
+can you put in a pto request for me for july second and third,pto_request,pto_request,train,846
+what is the spending limit on my visa,credit_limit,credit_limit,train,9194
+are bananas on my shopping list can you add them if they aren't,shopping_list_update,shopping_list_update,train,2023
+could you please schedule a meeting with carrie and lisa,schedule_meeting,schedule_meeting,train,8336
+which meetings do i have today,meeting_schedule,meeting_schedule,train,10154
+"how can i get new insurance, please",insurance_change,insurance_change,train,512
+what is the update on my vacation request,pto_request_status,pto_request_status,train,3928
+will you allow more spending on my visa,credit_limit_change,credit_limit_change,train,12325
+take frozen food off my shopping list,shopping_list_update,shopping_list_update,train,2067
+what do i have going on between 9 and 10,meeting_schedule,meeting_schedule,train,10194
+i need to know what the visa card credit limit is,credit_limit,credit_limit,train,9184
+please tell me what's provided in my health benefits,insurance,insurance,train,4856
+please confirm my reservation for april 1st at 9am,NONE,confirm_reservation,train,2686
+tell me what my shopping list consists of,shopping_list,shopping_list,train,12671
+are any justice league movies coming out,NONE,oos,oos_train,63
+what steps do i need to take to switch my insurance plan from an hmo to a high deductible ppo plan,insurance_change,insurance_change,train,529
+tell me how i can schedule a meeting,schedule_meeting,schedule_meeting,train,8338
+what is rhineland,NONE,oos,oos_train,85
+whats on my list for shopping,shopping_list,shopping_list,train,12689
+please put in a pto request for june 5th and 6th,pto_request,pto_request,train,863
+tell me my visa's credit limit,credit_limit,credit_limit,train,9140
+how much can i spend wth my visa,credit_limit,credit_limit,train,9196
+my insurance plan needs to be changed,insurance_change,insurance_change,train,522
+i'd like to pencil in a meeting with seth at 11am,schedule_meeting,schedule_meeting,train,8376
+are there any meetings on my calendar today,meeting_schedule,meeting_schedule,train,10179
+did i get my day off,pto_request_status,pto_request_status,train,3911
+how much mpg does this car get in the city,NONE,mpg,train,4420
+help me change my insurance plan,insurance_change,insurance_change,train,518
+how do increase the credit limit on my visa card,credit_limit_change,credit_limit_change,train,12363
+i would like to switch my insurance plan,insurance_change,insurance_change,train,582
+i need a meeting scheduled with bob for 7:00am on 9/11,schedule_meeting,schedule_meeting,train,8342
+can i increase the credit limit for my american express card,credit_limit_change,credit_limit_change,train,12386
+i need to know what i have on my shopping list,shopping_list,shopping_list,train,12658
+get me dwight howard shooting average,NONE,oos,oos_train,54
+"tell me my scheduled meetings for today only, please",meeting_schedule,meeting_schedule,train,10187
+when was the theory of evolution first considered,NONE,oos,oos_train,40
+what benefits does my health coverage give me,insurance,insurance,train,4860
+am i scheduled for any gatherings today,meeting_schedule,meeting_schedule,train,10180
+is my vacation approved yet,pto_request_status,pto_request_status,train,3904
+please make a pto request from dates september 1 to 15,pto_request,pto_request,train,883
+i need help acquiring new insurance,insurance_change,insurance_change,train,537
+"i haven't heard if my request for time off for vacation has been approved , can you get an update for me",pto_request_status,pto_request_status,train,3999
+i need a newer insurance plan,insurance_change,insurance_change,train,521
+walk me through the process of getting new insurance,insurance_change,insurance_change,train,538
+"do i have bananas on my shopping list, if not please add it",shopping_list_update,shopping_list_update,train,2024
+how many oscars did star wars films win,NONE,oos,oos_train,58
+how can i go about requesting a vacation,pto_request,pto_request,train,887
+has my supervisor approved my vacation,pto_request_status,pto_request_status,train,3924
+what did i put on my shopping list so far,shopping_list,shopping_list,train,12674
+what is the spending limit i have,credit_limit,credit_limit,train,9115
+i want to know my spending limit,credit_limit,credit_limit,train,9178
+what meetings do i have today,meeting_schedule,meeting_schedule,train,10148
+i need to put in a pto request from the 8th to the 17th of january,pto_request,pto_request,train,816
+tell me what i can find on the shopping list,shopping_list,shopping_list,train,12639
+can you schedule a meeting at 10 am tomorrow with john smith,schedule_meeting,schedule_meeting,train,8363
+"is paprika listed on my shopping list, please add it",shopping_list_update,shopping_list_update,train,2016
+did you hear back about my day off request,pto_request_status,pto_request_status,train,3973
+i must switch to a new insurance plan,insurance_change,insurance_change,train,562
+can you tell me my health plan,insurance,insurance,train,4823
+tell me the meeting schdule please,meeting_schedule,meeting_schedule,train,10132
+can you show me my shopping list,shopping_list,shopping_list,train,12652
+where did abraham lincoln live,NONE,oos,oos_train,32
+how do i remove a coffee blemish,NONE,oos,oos_train,17
+add pepsi to my shopping bag,shopping_list_update,shopping_list_update,train,2039
+put spaghetti on my shopping list cause i'm out of it please,shopping_list_update,shopping_list_update,train,2087
+would i be able to put in a pto request for march 21-26,pto_request,pto_request,train,890
+i want to know the status of my day off request,pto_request_status,pto_request_status,train,3957
+do i have any meetings with roger today,meeting_schedule,meeting_schedule,train,10122
+are tomatoes on my shopping list,shopping_list,shopping_list,train,12692
+how do i change my current insurance to a new plan with lower co-pay,insurance_change,insurance_change,train,528
+what is the availability of meeting rooms during the afternoon,schedule_meeting,schedule_meeting,train,8392
+give me the name of the insurance plan that i enrolled in,insurance,insurance,train,4838
+what is the name of the insurance plan that i'm enrolled in,insurance,insurance,train,4841
+do you know if my vacation was approved yet or not,pto_request_status,pto_request_status,train,3990
+does my shopping list have tomato written on it,shopping_list,shopping_list,train,12645
+i would like to get a new insurance plan,insurance_change,insurance_change,train,534
+what is the name of my insurance plan,insurance,insurance,train,4840
+tel me the credit limit for my credit card,credit_limit,credit_limit,train,9154
+did they approve my day off request,pto_request_status,pto_request_status,train,3908
+what can i put on my bank of america card,credit_limit,credit_limit,train,9168
+i would like you to add milk if it is not on my shopping list already,shopping_list_update,shopping_list_update,train,2053
+we no longer need fries on the shopping lisr,shopping_list_update,shopping_list_update,train,2004
+what is my meeting schedule like for the day,meeting_schedule,meeting_schedule,train,10134
+can i increase the credit limit for my navy federal card,credit_limit_change,credit_limit_change,train,12367
+tell me the meeting schedule for the day,meeting_schedule,meeting_schedule,train,10130
+what is the credit limit,credit_limit,credit_limit,train,9177
+add groceries to my shopping list as i am out,shopping_list_update,shopping_list_update,train,2045
+i am out of trash bags and need them to be added to my shopping list,shopping_list_update,shopping_list_update,train,2049
+what years has korea been at war,NONE,oos,oos_train,39
+when is the next nintendo direct,NONE,oos,oos_train,70
+what scheduled meetings do i have today,meeting_schedule,meeting_schedule,train,10178
+i want a meeting to be scheduled,schedule_meeting,schedule_meeting,train,8337
+when was kobe bryant born,NONE,oos,oos_train,33
+put carrots on my shopping list,shopping_list_update,shopping_list_update,train,2074
+"do i have pepper my shopping list, if not add it",shopping_list_update,shopping_list_update,train,2019
+i wanna know when my meeting is with dan,meeting_schedule,meeting_schedule,train,10125
+how would i raise my credit spending by 250 dollars,credit_limit_change,credit_limit_change,train,12347
+can you see if i can get a higher limit on my discovery card,credit_limit_change,credit_limit_change,train,12300
+what year was star trek released,NONE,oos,oos_train,88
+whats going on with my day off request,pto_request_status,pto_request_status,train,3971
+may i know my insurance benefits,insurance,insurance,train,4877
+i need help making a pto request for march 3-10,pto_request,pto_request,train,895
+money transfer request,NONE,transfer,train,178
+i need new insurance but dont know how to get it,insurance_change,insurance_change,train,545
+are my health benefits good,insurance,insurance,train,4809
+"please increase my credit limit to $9,000",credit_limit_change,credit_limit_change,train,12355
+go over my meeting schedule with me please,meeting_schedule,meeting_schedule,train,10139
+please place a pto request for february 18th to the february 25th,pto_request,pto_request,train,867
+do you know if my vacation request is still pending,pto_request_status,pto_request_status,train,3996
+do i have any meetings with michael today,meeting_schedule,meeting_schedule,train,10126
+request pto from march 8th until march 11th,pto_request,pto_request,train,874
+do you have a meeting room open from noon until 2:00 pm,schedule_meeting,schedule_meeting,train,8318
+please let me know what the status of my day off request is,pto_request_status,pto_request_status,train,3980
+let me know every meeting i have scheduled today,meeting_schedule,meeting_schedule,train,10170
+check to see if i have any meetings with peter today,meeting_schedule,meeting_schedule,train,10173
+please make sure oranges are on my shopping list,shopping_list_update,shopping_list_update,train,2078
+"is the milk on the shopping list if not, please add",shopping_list_update,shopping_list_update,train,2054
+who is radiohead,NONE,oos,oos_train,79
+what other personality type is most compatible with infjs,NONE,oos,oos_train,43
+has my vacation time at work been allowed,pto_request_status,pto_request_status,train,3943
+can i increase the credit limit for my visa platinum card,credit_limit_change,credit_limit_change,train,12389
+"on my vacation request, what is the latest information",pto_request_status,pto_request_status,train,3926
+tell me what is on my shopping list,shopping_list,shopping_list,train,12683
+when was the last time my car was in the shop,NONE,last_maintenance,train,10083
+walk me through making changes to my insurance policy,insurance_change,insurance_change,train,544
+what's the name of my medical coverage,insurance,insurance,train,4807
+what are my insurance amenities,insurance,insurance,train,4896
+remind me of which insurance plan i'm currently enrolled in,insurance,insurance,train,4859
+what is the max credit limit for my card,credit_limit,credit_limit,train,9179
+is it worth investing in target,NONE,oos,oos_train,22
+what can you see on my shopping list,shopping_list,shopping_list,train,12634
+i want to change my credit limit,credit_limit_change,credit_limit_change,train,12339
+tell me when my meeting is scheduled with roger,meeting_schedule,meeting_schedule,train,10117
+please see if you can increase my credit limit to one thousand dollars,credit_limit_change,credit_limit_change,train,12383
+please tell me how to submit a vacation request,pto_request,pto_request,train,831
+help me change my credit limit,credit_limit_change,credit_limit_change,train,12336
+what are my options for new insurance plans,insurance_change,insurance_change,train,580
+what are the contents of my shopping list,shopping_list,shopping_list,train,12630
+any word on my healthcare plan,insurance,insurance,train,4846
+how can i increase my aa credit card limit,credit_limit_change,credit_limit_change,train,12344
+help increasing credit on discover card,credit_limit_change,credit_limit_change,train,12399

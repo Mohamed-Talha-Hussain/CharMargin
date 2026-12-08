@@ -1,0 +1,1 @@
+7bbd90384d3deffe4c646ec9643b212802d32d4ce417c90a1ec9282100650062  /data/data/com.termux/files/home/models/lfm.gguf

@@ -1,0 +1,221 @@
+text,label,source_label,source_split,source_index
+how can i make a change to my credit limit,credit_limit_change,credit_limit_change,val,2462
+i'd like to know how changes are made to my insurance policy,insurance_change,insurance_change,val,105
+has my request for vacation time been approved,pto_request_status,pto_request_status,val,798
+how much spending power is on my discover card,credit_limit,credit_limit,val,1832
+what game has the best odds at a casino,NONE,oos,oos_val,55
+i have to know the credit limit,credit_limit,credit_limit,val,1825
+what insurance do i have,insurance,insurance,val,965
+is it possible for you to read the things on my shopping list,shopping_list,shopping_list,val,2524
+can you please request pto for march 2 and 3,pto_request,pto_request,val,162
+can i make a change to my credit limit,credit_limit_change,credit_limit_change,val,2463
+do i have any meetings today between 9:30 and 10:30,meeting_schedule,meeting_schedule,val,2024
+when will my vacation get okayed,pto_request_status,pto_request_status,val,788
+did i get approval yet to take off next week,pto_request_status,pto_request_status,val,782
+how can i make changes for my insurance policy,insurance_change,insurance_change,val,106
+what's the status on my vacation approval,pto_request_status,pto_request_status,val,787
+how high is my spending limit on my wells fargo card,credit_limit,credit_limit,val,1823
+i want you to set a meeting with john at 5 pm,schedule_meeting,schedule_meeting,val,1665
+what is the process for making a vacation request,pto_request,pto_request,val,175
+tell me how to change my insurance policy,insurance_change,insurance_change,val,118
+do i have any meetings on my calendar today,meeting_schedule,meeting_schedule,val,2022
+my credit limit needs to me changed,credit_limit_change,credit_limit_change,val,2472
+which insurance do i have,insurance,insurance,val,963
+could my credit be increased to 5000 dollars,credit_limit_change,credit_limit_change,val,2468
+schedule my meeting with jim at 3pm,schedule_meeting,schedule_meeting,val,1669
+i need to know if i can put a pto request in for march 10 to march 12,pto_request,pto_request,val,173
+how much can i spend on my discover card,credit_limit,credit_limit,val,1834
+can you help me change my credit limit,credit_limit_change,credit_limit_change,val,2471
+could you list my health benefits,insurance,insurance,val,979
+i would like to know if i can put a pto request in for march 19 to march 20,pto_request,pto_request,val,169
+do i have butter on my list,shopping_list,shopping_list,val,2531
+what benefits do i have for insurance,insurance,insurance,val,961
+is it possible to add grapes to my shopping list if they aren't on there already,shopping_list_update,shopping_list_update,val,401
+tell me how to make a vacation request,pto_request,pto_request,val,168
+i was wondering about the vacation time you said you'll approve,pto_request_status,pto_request_status,val,795
+when was electrical engineering created,NONE,oos,oos_val,41
+what kind of insurance do i have,insurance,insurance,val,964
+are over the ear headphones better than in ear headphones,NONE,oos,oos_val,86
+i would like to request pto for march 2 and 3,pto_request,pto_request,val,163
+make sure i get a meeting room for 9am on friday,schedule_meeting,schedule_meeting,val,1674
+please schedule a meeting with kim at 10 am,schedule_meeting,schedule_meeting,val,1667
+can you please set up a meeting for 3:00 on wednesday,schedule_meeting,schedule_meeting,val,1678
+do i have graham crackers on my shopping list if not please add it,shopping_list_update,shopping_list_update,val,414
+is it possible for you to schedule a meeting for 3:00 on wednesday,schedule_meeting,schedule_meeting,val,1675
+give me my credit limit,credit_limit,credit_limit,val,1828
+am i able to put in a pto request for may 6 to may 18,pto_request,pto_request,val,170
+what is my credit limit on my discover card,credit_limit,credit_limit,val,1831
+would you be willing to add bread to my shopping list if i haven't already,shopping_list_update,shopping_list_update,val,404
+how do i switch to a new insurance plan,insurance_change,insurance_change,val,114
+i need my credit limit changed,credit_limit_change,credit_limit_change,val,2469
+if the dollar worth a lot in country b,NONE,exchange_rate,val,1751
+what's my credit limit for my visa card,credit_limit,credit_limit,val,1835
+what plan am i paying for,insurance,insurance,val,976
+is waffles on my list for shopping,shopping_list,shopping_list,val,2532
+how much money a year do i spend in taxes,NONE,taxes,val,2180
+how do i change my credit limit,credit_limit_change,credit_limit_change,val,2460
+did i include butter in my shopping list,shopping_list,shopping_list,val,2528
+check my shopping list,shopping_list,shopping_list,val,2535
+how do i make changes to my insurance policy,insurance_change,insurance_change,val,117
+is android better than iphone,NONE,oos,oos_val,26
+is there a way to increase the limit of my credit to 5000 dollars,credit_limit_change,credit_limit_change,val,2465
+how do i set up a meeting,schedule_meeting,schedule_meeting,val,1660
+"i'm out of apples, add that to my list",shopping_list_update,shopping_list_update,val,407
+how many meetings do i have today,meeting_schedule,meeting_schedule,val,2037
+secure us a meeting room for 9am on friday,schedule_meeting,schedule_meeting,val,1671
+what is the limit on my victoria's secret card,credit_limit,credit_limit,val,1820
+i'm out of toilet paper so will you put that on my shopping list,shopping_list_update,shopping_list_update,val,413
+explain how do i get new insurance,insurance_change,insurance_change,val,100
+what is on my shopping list,shopping_list,shopping_list,val,2521
+do you know my health benefits,insurance,insurance,val,977
+i'd like to know how to make changes for my insurance policy,insurance_change,insurance_change,val,108
+can you tell me whether or not you approved my vacation time,pto_request_status,pto_request_status,val,797
+what time is my meeting with fred scheduled for,meeting_schedule,meeting_schedule,val,2031
+explain to me how do i get new insurance,insurance_change,insurance_change,val,102
+i would like to have my credit increased to 5000 dollars,credit_limit_change,credit_limit_change,val,2466
+what insurance plan do i have,insurance,insurance,val,973
+"i'm out of cleaning supplies, remind me on my list",shopping_list_update,shopping_list_update,val,405
+i'd like to increase my credit limit,credit_limit_change,credit_limit_change,val,2478
+could you tell me the limit on my chase credit card,credit_limit,credit_limit,val,1821
+is my schedule clear with no meetings with dan today,meeting_schedule,meeting_schedule,val,2034
+how much money did i spent on grocery recently,NONE,spending_history,val,771
+tell me how to change my policy,insurance_change,insurance_change,val,110
+what time am i meeting with john,meeting_schedule,meeting_schedule,val,2029
+is dan aware of any meetings with me today,meeting_schedule,meeting_schedule,val,2036
+is there lettuce on my shopping list,shopping_list,shopping_list,val,2527
+what is the process to set up a meeting,schedule_meeting,schedule_meeting,val,1661
+do i have meetings with anyone today,meeting_schedule,meeting_schedule,val,2021
+my insurance plan is what,insurance,insurance,val,975
+do i have cheese on my shopping list if not please add it,shopping_list_update,shopping_list_update,val,418
+do i have any meetings on my schedule today,meeting_schedule,meeting_schedule,val,2023
+are white and brown eggs any different,NONE,oos,oos_val,88
+i am enrolled in what insurance plan,insurance,insurance,val,968
+has my vacation been okayed yet,pto_request_status,pto_request_status,val,783
+i need to know my credit's limit,credit_limit,credit_limit,val,1836
+what time is in over there in pacific standard time,NONE,time,val,292
+get me a meeting room for 9am on friday,schedule_meeting,schedule_meeting,val,1670
+do i have peanuts on my shopping list if not please add it,shopping_list_update,shopping_list_update,val,409
+the credit limit i have needs to be changed,credit_limit_change,credit_limit_change,val,2470
+i would like my credit limit increased to 5000 dollars,credit_limit_change,credit_limit_change,val,2473
+please request pto for march 2 and 3,pto_request,pto_request,val,160
+what exactly is my credit limit,credit_limit,credit_limit,val,1826
+increase my credit limit,credit_limit_change,credit_limit_change,val,2477
+do i have tortillas on my shopping list if not please add it,shopping_list_update,shopping_list_update,val,416
+what if any meetings do i have today,meeting_schedule,meeting_schedule,val,2020
+could you tell me how to make changes to my insurance policy,insurance_change,insurance_change,val,109
+do i have toothpaste on my shopping list,shopping_list,shopping_list,val,2526
+is the pnc bank open,NONE,oos,oos_val,13
+how is my insurance coverage,insurance,insurance,val,974
+i would like to know the limit for my credit,credit_limit,credit_limit,val,1839
+i need to make a vacation request; how,pto_request,pto_request,val,166
+what act score is considered good,NONE,oos,oos_val,62
+i have a vacation request that i need made,pto_request,pto_request,val,179
+i'm out of laundry detergent so will you put that on my shopping list,shopping_list_update,shopping_list_update,val,417
+can i increase my credit limit,credit_limit_change,credit_limit_change,val,2475
+is cnn really fake news,NONE,oos,oos_val,98
+tell me the highest amount i can spend on my discover card,credit_limit,credit_limit,val,1830
+can i put in a pto request for may 1 to may 5,pto_request,pto_request,val,167
+how do i increse my credit limit,credit_limit_change,credit_limit_change,val,2464
+let my bank know that i am going to tokyo,NONE,travel_notification,val,1278
+how can up my credit limit,credit_limit_change,credit_limit_change,val,2461
+what is the status of my vacation time request,pto_request_status,pto_request_status,val,793
+i need to request pto for march 2 and 3,pto_request,pto_request,val,164
+will you please read the things on my shopping list,shopping_list,shopping_list,val,2520
+did i put elbow noodles on the shopping list,shopping_list,shopping_list,val,2529
+i want to increase my credit limit to 5000 dollars,credit_limit_change,credit_limit_change,val,2467
+"what is my schedule like today, any meetings with dan",meeting_schedule,meeting_schedule,val,2035
+i need to know the credit limit,credit_limit,credit_limit,val,1829
+can you read the things on my shopping list,shopping_list,shopping_list,val,2523
+what's the method for requesting a vacation,pto_request,pto_request,val,176
+i'd like you to add oranges to my shopping list,shopping_list_update,shopping_list_update,val,419
+what's the status of my medical leave,pto_request_status,pto_request_status,val,786
+i am requesting pto for march 2 and 3,pto_request,pto_request,val,161
+can you help me switch to a new insurance plan,insurance_change,insurance_change,val,115
+what are my health benefits like,insurance,insurance,val,978
+please tell me if there's been any word on my vacation request,pto_request_status,pto_request_status,val,799
+arrange a meeting room for 9am on friday,schedule_meeting,schedule_meeting,val,1672
+which was my insurance plan again,insurance,insurance,val,972
+"i need to change my insurance policy, how",insurance_change,insurance_change,val,119
+what is covered under my insurance,insurance,insurance,val,960
+which insurance plan do i have,insurance,insurance,val,966
+am kind of busy now,NONE,oos,oos_val,22
+what are the steps required for making a vacation request,pto_request,pto_request,val,177
+please add bananas to my shopping list unless i already did,shopping_list_update,shopping_list_update,val,402
+do i have soda on my shopping list if not please add it,shopping_list_update,shopping_list_update,val,410
+can you add apples to my shopping list if they aren't already on there,shopping_list_update,shopping_list_update,val,403
+let me know how to make a vacation request,pto_request,pto_request,val,165
+please help me make a request for vacation,pto_request,pto_request,val,178
+can you share my location with roger,NONE,share_location,val,2585
+explain what my credit limit is,credit_limit,credit_limit,val,1827
+what is the name of the insurance plan i am enrolled in,insurance,insurance,val,967
+tell me whether i can put a pto request in for may 10 to may 15,pto_request,pto_request,val,174
+"i have no oranges, put them onto my list",shopping_list_update,shopping_list_update,val,408
+i need to switch insurance plans,insurance_change,insurance_change,val,111
+do i have any meetings today between 9 and 10:15,meeting_schedule,meeting_schedule,val,2027
+did my vacation get approved yet,pto_request_status,pto_request_status,val,785
+i would really like to know if i can go on vacation,pto_request_status,pto_request_status,val,794
+i'm out of paper towels so will you put that on my shopping list,shopping_list_update,shopping_list_update,val,412
+i'm out of kleenex so will you put that on my shopping list,shopping_list_update,shopping_list_update,val,411
+what do i need to buy,shopping_list,shopping_list,val,2538
+shopping list,shopping_list,shopping_list,val,2537
+has my request for time off been approved,pto_request_status,pto_request_status,val,791
+what is the process to schedule a meeting,schedule_meeting,schedule_meeting,val,1663
+can you hook up a meeting for 3:00 on wednesday,schedule_meeting,schedule_meeting,val,1679
+what's the limit for my credit,credit_limit,credit_limit,val,1838
+how can i set up a meeting,schedule_meeting,schedule_meeting,val,1662
+raise my credit limit,credit_limit_change,credit_limit_change,val,2476
+can you tell me how do i get new insurance,insurance_change,insurance_change,val,104
+what is my insurance coverage,insurance,insurance,val,962
+has my maternity leave been approved,pto_request_status,pto_request_status,val,784
+what's the status of my vacation days,pto_request_status,pto_request_status,val,781
+is there a way to roll over my 401k,NONE,rollover_401k,val,566
+schedule a monday meeting with sam at 1 pm,schedule_meeting,schedule_meeting,val,1666
+can you tell me what the limit is on my capital one card,credit_limit,credit_limit,val,1824
+read my shopping list,shopping_list,shopping_list,val,2536
+please schedule a meeting room for 9am on friday,schedule_meeting,schedule_meeting,val,1673
+check if my vacation time has been approved,pto_request_status,pto_request_status,val,790
+don't talk anymore,NONE,cancel,val,2256
+can you arrange a meeting for 3:00 on wednesday,schedule_meeting,schedule_meeting,val,1677
+what was the date when my car was in the shop,NONE,last_maintenance,val,2003
+"hey, have you approved my vacation time yet",pto_request_status,pto_request_status,val,796
+please tell me my meeting schedule,meeting_schedule,meeting_schedule,val,2039
+can you create a meeting for 3:00 on wednesday,schedule_meeting,schedule_meeting,val,1676
+i'm out of clorox wipes so will you put that on my shopping list,shopping_list_update,shopping_list_update,val,415
+tell me how to make changes to my insurance policy,insurance_change,insurance_change,val,113
+am i cleared to miss work for vacation,pto_request_status,pto_request_status,val,789
+tell me how to get new insurance,insurance_change,insurance_change,val,101
+do i have any meetings coming up with dan,meeting_schedule,meeting_schedule,val,2032
+do i have any meetings today between 9 and 10:30,meeting_schedule,meeting_schedule,val,2025
+will i be permitted to take my vacation,pto_request_status,pto_request_status,val,780
+i need to know what my limit is on my american express card,credit_limit,credit_limit,val,1822
+read me my meeting schedule,meeting_schedule,meeting_schedule,val,2038
+"i don't have any more steak, please put that on my grocery list",shopping_list_update,shopping_list_update,val,406
+do i already have cereal on my shopping list,shopping_list,shopping_list,val,2533
+i need to know how to make a vacation request,pto_request,pto_request,val,172
+what do i do to schedule a meeting,schedule_meeting,schedule_meeting,val,1664
+how can i change information on my insurance policy,insurance_change,insurance_change,val,116
+do i have any meetings today between 9 and 10,meeting_schedule,meeting_schedule,val,2028
+what's my credit limit,credit_limit,credit_limit,val,1837
+how much can i buy on my discover card,credit_limit,credit_limit,val,1833
+i am enrolled in an insurance plan and need to know what it is,insurance,insurance,val,970
+can you tell me how changes on my insurance policy can be made,insurance_change,insurance_change,val,107
+i enjoyed speaking with you,NONE,goodbye,val,1925
+did i remember to put eggs on my shopping list,shopping_list,shopping_list,val,2539
+when was the last time the president visited floridau,NONE,oos,oos_val,15
+i would like to change my credit limit,credit_limit_change,credit_limit_change,val,2474
+please set a meeting with nancy at 4 pm,schedule_meeting,schedule_meeting,val,1668
+do i have any meetings today between 9:20 and 10:30,meeting_schedule,meeting_schedule,val,2026
+can you help me switch insurance plans,insurance_change,insurance_change,val,112
+"i'm not sure if watermelon is on my shopping list, but if it isn't can you put it on there",shopping_list_update,shopping_list_update,val,400
+did i remember to add milk to my shopping list,shopping_list,shopping_list,val,2534
+i want to get new insurance,insurance_change,insurance_change,val,103
+"i think dan scheduled a meeting today with me, can you double check please",meeting_schedule,meeting_schedule,val,2033
+what time am i meeting john,meeting_schedule,meeting_schedule,val,2030
+"i enrolled in an insurance plan, what one was it",insurance,insurance,val,971
+can you read the things to me that are on my shopping list,shopping_list,shopping_list,val,2522
+did i forget to put protein shakes on my shopping list,shopping_list,shopping_list,val,2530
+did i add salt to my shopping list,shopping_list,shopping_list,val,2525
+what is the insurance plan i am enrolled in,insurance,insurance,val,969
+provide assistance on what to do to make a vacation request,pto_request,pto_request,val,171
+look up the status of my time off request,pto_request_status,pto_request_status,val,792
+can you help me increase my credit limit,credit_limit_change,credit_limit_change,val,2479

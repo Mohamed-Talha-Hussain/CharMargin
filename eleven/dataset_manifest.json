@@ -1,0 +1,30 @@
+{
+  "version": "CharMargin-CLINC-11class",
+  "source_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "selection_seed": 20261209,
+  "splits": {
+    "test": "f675216a4c516752a993fe3b1325994b8d3058f78ef77f3a89ecf16aece4ed63",
+    "val": "16e76d8cc64e9e4c1a5c140b4955c0604e56a8ad1badee931a0b0a81ff9d20a7",
+    "train": "59a0d240a71cc78651d17e7155d6036875096418b946c36fa86f7afffa6f85a1"
+  },
+  "labels": [
+    "credit_limit",
+    "credit_limit_change",
+    "insurance",
+    "insurance_change",
+    "shopping_list",
+    "shopping_list_update",
+    "pto_request",
+    "pto_request_status",
+    "meeting_schedule",
+    "schedule_meeting",
+    "NONE"
+  ],
+  "selection_rule": "Five predefined related intent pairs: credit limit query/change, insurance query/change, shopping list query/update, PTO request/status, meeting schedule/scheduling. None is half source OOS, half uniformly sampled other supported intents. No model scores used. Earlier 3-class splits and candidate review texts excluded by normalized exact match from all splits. Original splits retained; test selected before validation and train.",
+  "excluded_prior_sha256": "89da56e2b294344b6ae02245c8209206208c6a8d642cfff9176c70fd1520aff2",
+  "excluded_prior_count": 524,
+  "license": "CC BY 3.0 Unported (supplied file)",
+  "routing_budget": 0.25,
+  "threshold_grid_step": 0.01,
+  "selection_objective": "minimize number of errors plus false activations; ties by fewer neural calls then smaller threshold"
+}
