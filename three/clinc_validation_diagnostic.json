@@ -1,0 +1,2068 @@
+{
+  "validation_count": 60,
+  "CHAR": {
+    "correct": 59,
+    "false_activations": 0,
+    "weighted_errors": 1
+  },
+  "LFM": {
+    "correct": 56,
+    "false_activations": 2,
+    "weighted_errors": 6
+  },
+  "selected_replay": {
+    "weighted_errors": 1,
+    "calls": 0,
+    "threshold": 0.0
+  },
+  "recorded_selection": {
+    "weighted_errors": 1,
+    "calls": 0,
+    "threshold": 0.0,
+    "grid_step": 0.01,
+    "routing_budget": 0.25
+  },
+  "selection_matches": true,
+  "grid": [
+    {
+      "threshold": 0.0,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.01,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.02,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.03,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.04,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.05,
+      "calls": 0,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.06,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.07,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.08,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.09,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.1,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.11,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.12,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.13,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.14,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.15,
+      "calls": 1,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 0,
+      "weighted_errors": 1,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 0
+    },
+    {
+      "threshold": 0.16,
+      "calls": 3,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 1,
+      "weighted_errors": 3,
+      "corrected_char_errors": 0,
+      "introduced_char_errors": 1
+    },
+    {
+      "threshold": 0.17,
+      "calls": 5,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 1,
+      "weighted_errors": 2,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 1
+    },
+    {
+      "threshold": 0.18,
+      "calls": 6,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 1,
+      "weighted_errors": 2,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 1
+    },
+    {
+      "threshold": 0.19,
+      "calls": 6,
+      "eligible": true,
+      "correct": 59,
+      "false_activations": 1,
+      "weighted_errors": 2,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 1
+    },
+    {
+      "threshold": 0.2,
+      "calls": 8,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.21,
+      "calls": 8,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.22,
+      "calls": 8,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.23,
+      "calls": 9,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.24,
+      "calls": 9,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.25,
+      "calls": 9,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.26,
+      "calls": 10,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.27,
+      "calls": 11,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.28,
+      "calls": 11,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.29,
+      "calls": 11,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.3,
+      "calls": 13,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.31,
+      "calls": 13,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.32,
+      "calls": 14,
+      "eligible": true,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.33,
+      "calls": 16,
+      "eligible": false,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.34,
+      "calls": 17,
+      "eligible": false,
+      "correct": 58,
+      "false_activations": 2,
+      "weighted_errors": 4,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 2
+    },
+    {
+      "threshold": 0.35,
+      "calls": 18,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.36,
+      "calls": 19,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.37,
+      "calls": 22,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.38,
+      "calls": 22,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.39,
+      "calls": 22,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.4,
+      "calls": 23,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.41,
+      "calls": 25,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.42,
+      "calls": 25,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.43,
+      "calls": 28,
+      "eligible": false,
+      "correct": 57,
+      "false_activations": 2,
+      "weighted_errors": 5,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 3
+    },
+    {
+      "threshold": 0.44,
+      "calls": 30,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.45,
+      "calls": 33,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.46,
+      "calls": 36,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.47,
+      "calls": 36,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.48,
+      "calls": 37,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.49,
+      "calls": 39,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.5,
+      "calls": 40,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.51,
+      "calls": 44,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.52,
+      "calls": 44,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.53,
+      "calls": 48,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.54,
+      "calls": 49,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.55,
+      "calls": 49,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.56,
+      "calls": 51,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.57,
+      "calls": 51,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.58,
+      "calls": 53,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.59,
+      "calls": 55,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.6,
+      "calls": 56,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.61,
+      "calls": 57,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.62,
+      "calls": 57,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.63,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.64,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.65,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.66,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.67,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.68,
+      "calls": 58,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.69,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.7,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.71,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.72,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.73,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.74,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.75,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.76,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.77,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.78,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.79,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.8,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.81,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.82,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.83,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.84,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.85,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.86,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.87,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.88,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.89,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.9,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.91,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.92,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.93,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.94,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.95,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.96,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.97,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.98,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 0.99,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    },
+    {
+      "threshold": 1.0,
+      "calls": 60,
+      "eligible": false,
+      "correct": 56,
+      "false_activations": 2,
+      "weighted_errors": 6,
+      "corrected_char_errors": 1,
+      "introduced_char_errors": 4
+    }
+  ],
+  "validation_predictions": [
+    {
+      "text": "what is the purpose or benefit of a cash advance",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4528796155531982,
+      "char_scores": {
+        "NONE": 0.7302452236710689,
+        "TASK": 0.2773656081178707,
+        "ALARM": 0.274690960198499
+      },
+      "lfm_scores": {
+        "NONE": 0.7285503495179101,
+        "TASK": 0.4296432100710198,
+        "ALARM": 0.19997692055757688
+      }
+    },
+    {
+      "text": "i'd like alarms set for 11am and 132pm",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.33235716246469316,
+      "char_scores": {
+        "ALARM": 0.69152888418229,
+        "NONE": 0.3591717217175968,
+        "TASK": 0.21589407082926093
+      },
+      "lfm_scores": {
+        "ALARM": 0.7456956472684134,
+        "TASK": 0.2884690163803605,
+        "NONE": 0.2825018157026471
+      }
+    },
+    {
+      "text": "set a reminder to pay my taxes",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.5942077199416912,
+      "char_scores": {
+        "TASK": 0.8367794526269038,
+        "NONE": 0.2425717326852126,
+        "ALARM": 0.1695913608631121
+      },
+      "lfm_scores": {
+        "TASK": 0.6743154573071628,
+        "NONE": 0.43316804846865514,
+        "ALARM": 0.2507553481013189
+      }
+    },
+    {
+      "text": "i need to make a reminder",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.6245767712873199,
+      "char_scores": {
+        "TASK": 0.8410812399391739,
+        "NONE": 0.21650446865185402,
+        "ALARM": 0.1867964298669585
+      },
+      "lfm_scores": {
+        "TASK": 0.6861763436407194,
+        "ALARM": 0.3880313675665119,
+        "NONE": 0.2797792069194579
+      }
+    },
+    {
+      "text": "please set me an alarm",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.587637307676226,
+      "char_scores": {
+        "ALARM": 0.8217413127458609,
+        "NONE": 0.2341040050696349,
+        "TASK": 0.18301885847890512
+      },
+      "lfm_scores": {
+        "ALARM": 0.7049191011905146,
+        "TASK": 0.3919314453673756,
+        "NONE": 0.24382436535845556
+      }
+    },
+    {
+      "text": "set my alarm for quarter after six tomorrow",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.4029751781273573,
+      "char_scores": {
+        "ALARM": 0.7143720478954854,
+        "NONE": 0.3113968697681281,
+        "TASK": 0.23263049929467
+      },
+      "lfm_scores": {
+        "ALARM": 0.5133595290782603,
+        "TASK": 0.48808313103611833,
+        "NONE": 0.34505642497238553
+      }
+    },
+    {
+      "text": "set my alarm for eight tomorrow, please",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5206967668198688,
+      "char_scores": {
+        "ALARM": 0.780438817259584,
+        "NONE": 0.25974205043971516,
+        "TASK": 0.21260113520890803
+      },
+      "lfm_scores": {
+        "ALARM": 0.607892152916463,
+        "TASK": 0.4950728025902043,
+        "NONE": 0.26217071701629335
+      }
+    },
+    {
+      "text": "why do we dream",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.32980890940289964,
+      "char_scores": {
+        "NONE": 0.6573800025693777,
+        "ALARM": 0.32757109316647803,
+        "TASK": 0.29798623150940884
+      },
+      "lfm_scores": {
+        "NONE": 0.5656966466195892,
+        "TASK": 0.490678958692682,
+        "ALARM": 0.29640796495431365
+      }
+    },
+    {
+      "text": "what transactions do i have on my visa from the last 4 weeks",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.571020407354035,
+      "char_scores": {
+        "NONE": 0.8069206849414705,
+        "ALARM": 0.23590027758743548,
+        "TASK": 0.23587891676813397
+      },
+      "lfm_scores": {
+        "NONE": 0.7490863194119737,
+        "TASK": 0.3136721390722218,
+        "ALARM": 0.26827759994978934
+      }
+    },
+    {
+      "text": "please get me my wheelchair",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.2207276086745707,
+      "char_scores": {
+        "NONE": 0.5785729083484612,
+        "ALARM": 0.3578452996738905,
+        "TASK": 0.3396547875789652
+      },
+      "lfm_scores": {
+        "NONE": 0.5382527618382662,
+        "TASK": 0.5249242768665938,
+        "ALARM": 0.28922528992629953
+      }
+    },
+    {
+      "text": "please add alarms at 430am and 1030am",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.16297799183202305,
+      "char_scores": {
+        "ALARM": 0.5992431167321112,
+        "NONE": 0.4362651249000881,
+        "TASK": 0.23960016832333617
+      },
+      "lfm_scores": {
+        "ALARM": 0.7781471018127618,
+        "NONE": 0.28179655953615523,
+        "TASK": 0.2529514834949701
+      }
+    },
+    {
+      "text": "please set an alarm for me",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.686917611760304,
+      "char_scores": {
+        "ALARM": 0.8695182073025152,
+        "NONE": 0.18260059554221114,
+        "TASK": 0.16590157368298994
+      },
+      "lfm_scores": {
+        "ALARM": 0.6217646157876804,
+        "TASK": 0.479005166440617,
+        "NONE": 0.24998808221724914
+      }
+    },
+    {
+      "text": "how much have i spent on eating out recently",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4522482557325547,
+      "char_scores": {
+        "NONE": 0.7335562462006577,
+        "TASK": 0.281307990468103,
+        "ALARM": 0.2690814961876485
+      },
+      "lfm_scores": {
+        "NONE": 0.7317586270814416,
+        "TASK": 0.39583601051800377,
+        "ALARM": 0.21609876959216845
+      }
+    },
+    {
+      "text": "i need a reminder to order cookies",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.5087134167619041,
+      "char_scores": {
+        "TASK": 0.794004335632337,
+        "NONE": 0.28529091887043295,
+        "ALARM": 0.18308271715848456
+      },
+      "lfm_scores": {
+        "TASK": 0.6326119960118696,
+        "NONE": 0.45044024397445287,
+        "ALARM": 0.2664240121261952
+      }
+    },
+    {
+      "text": "i need to set up a reminder for myself",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.45810188598502355,
+      "char_scores": {
+        "TASK": 0.7526424094807654,
+        "ALARM": 0.2945405234957419,
+        "NONE": 0.2114402080102231
+      },
+      "lfm_scores": {
+        "TASK": 0.6105756640093151,
+        "ALARM": 0.45278570055819234,
+        "NONE": 0.28800551096144
+      }
+    },
+    {
+      "text": "what is on my to do list",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.5278048349558531,
+      "char_scores": {
+        "NONE": 0.792646955363492,
+        "TASK": 0.2648421204076389,
+        "ALARM": 0.2224805631017191
+      },
+      "lfm_scores": {
+        "NONE": 0.74761878997442,
+        "TASK": 0.37912603823657215,
+        "ALARM": 0.21618400892052544
+      }
+    },
+    {
+      "text": "remind me to get an oil change",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.3501682905643621,
+      "char_scores": {
+        "TASK": 0.7021837504262605,
+        "NONE": 0.35201545986189836,
+        "ALARM": 0.21991852545042823
+      },
+      "lfm_scores": {
+        "TASK": 0.6841083913301322,
+        "NONE": 0.44919266137436803,
+        "ALARM": 0.2296453621342191
+      }
+    },
+    {
+      "text": "set a reminder to check the steak",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.5383249168348958,
+      "char_scores": {
+        "TASK": 0.8108010876732102,
+        "NONE": 0.2724761708383145,
+        "ALARM": 0.17506479342580206
+      },
+      "lfm_scores": {
+        "TASK": 0.6772771670132253,
+        "NONE": 0.4179610608583204,
+        "ALARM": 0.26127596277842313
+      }
+    },
+    {
+      "text": "how can i root an android phone",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.15210177545971576,
+      "char_scores": {
+        "NONE": 0.5940545611031598,
+        "ALARM": 0.44195278564344403,
+        "TASK": 0.24799989194787153
+      },
+      "lfm_scores": {
+        "NONE": 0.6536190265049086,
+        "TASK": 0.41657576430806337,
+        "ALARM": 0.27567291294333784
+      }
+    },
+    {
+      "text": "i need to be reminded",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.4211796621523187,
+      "char_scores": {
+        "TASK": 0.7416048354005811,
+        "NONE": 0.32042517324826236,
+        "ALARM": 0.21226133565980548
+      },
+      "lfm_scores": {
+        "TASK": 0.6167843758871331,
+        "ALARM": 0.37441559340499864,
+        "NONE": 0.353507619658933
+      }
+    },
+    {
+      "text": "can you set a reminder for me",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.5023776554590607,
+      "char_scores": {
+        "TASK": 0.7638900154739912,
+        "ALARM": 0.26151236001493056,
+        "NONE": 0.22582672777698426
+      },
+      "lfm_scores": {
+        "TASK": 0.5697140141081433,
+        "ALARM": 0.5194076402981538,
+        "NONE": 0.26584698442559446
+      }
+    },
+    {
+      "text": "what's the time",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.5573508280315623,
+      "char_scores": {
+        "NONE": 0.8080330238287093,
+        "TASK": 0.250682195797147,
+        "ALARM": 0.22090702531988635
+      },
+      "lfm_scores": {
+        "NONE": 0.6880226032522861,
+        "TASK": 0.38192402509510004,
+        "ALARM": 0.2775116004284348
+      }
+    },
+    {
+      "text": "how much did i spend on shcool due last year",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4307553644466826,
+      "char_scores": {
+        "NONE": 0.7239374320629368,
+        "ALARM": 0.2931820676162542,
+        "TASK": 0.2677358900925242
+      },
+      "lfm_scores": {
+        "NONE": 0.7356105284179071,
+        "TASK": 0.39480568087414647,
+        "ALARM": 0.21647497019438547
+      }
+    },
+    {
+      "text": "you need to remind me to do something",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.36242455024654524,
+      "char_scores": {
+        "TASK": 0.7339301466408886,
+        "NONE": 0.3715055963943434,
+        "ALARM": 0.18645807753064547
+      },
+      "lfm_scores": {
+        "TASK": 0.7185824373640355,
+        "NONE": 0.34820675077206026,
+        "ALARM": 0.2841651008577262
+      }
+    },
+    {
+      "text": "i want you to set alarms for 2pm and 3pm",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.2942843375623267,
+      "char_scores": {
+        "ALARM": 0.66166337988037,
+        "NONE": 0.36737904231804336,
+        "TASK": 0.23624571027212138
+      },
+      "lfm_scores": {
+        "ALARM": 0.7770498971273284,
+        "TASK": 0.2985601202554788,
+        "NONE": 0.24057544117074844
+      }
+    },
+    {
+      "text": "set a reminder for me to request time off",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.5096083257010233,
+      "char_scores": {
+        "TASK": 0.77357772891392,
+        "NONE": 0.2639694032128967,
+        "ALARM": 0.21816324470809853
+      },
+      "lfm_scores": {
+        "TASK": 0.6611226307138048,
+        "NONE": 0.44014186363665936,
+        "ALARM": 0.26240693960901523
+      }
+    },
+    {
+      "text": "set my alarm for six tomorrow morning",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5000773315632981,
+      "char_scores": {
+        "ALARM": 0.7774632208974872,
+        "NONE": 0.27738588933418906,
+        "TASK": 0.20388555763882202
+      },
+      "lfm_scores": {
+        "ALARM": 0.6450601012699024,
+        "TASK": 0.41268120276620845,
+        "NONE": 0.28199874947963455
+      }
+    },
+    {
+      "text": "recite my to do list",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.2665467482427003,
+      "char_scores": {
+        "NONE": 0.6378335519802509,
+        "TASK": 0.37128680373755063,
+        "ALARM": 0.275395150956065
+      },
+      "lfm_scores": {
+        "NONE": 0.5899224528220774,
+        "TASK": 0.5055722973416183,
+        "ALARM": 0.26202123607862887
+      }
+    },
+    {
+      "text": "set an alarm for four thirty tomorrow, please",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.589601877155161,
+      "char_scores": {
+        "ALARM": 0.8151667040567673,
+        "NONE": 0.2255648269016063,
+        "TASK": 0.20065977608987606
+      },
+      "lfm_scores": {
+        "ALARM": 0.6579500361836131,
+        "TASK": 0.46090200249324237,
+        "NONE": 0.2450228583752493
+      }
+    },
+    {
+      "text": "i just put steaks on the grill remind me to check them at the right time",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.05470513993564585,
+      "char_scores": {
+        "TASK": 0.5735481371346358,
+        "NONE": 0.51884299719899,
+        "ALARM": 0.2102536279577353
+      },
+      "lfm_scores": {
+        "TASK": 0.5406980925386158,
+        "NONE": 0.4188242832930016,
+        "ALARM": 0.3794829445523377
+      }
+    },
+    {
+      "text": "remind me to call my mom",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.44674404359917363,
+      "char_scores": {
+        "TASK": 0.7916508514755934,
+        "NONE": 0.3449068078764198,
+        "ALARM": 0.15522115926647614
+      },
+      "lfm_scores": {
+        "TASK": 0.6800181052617635,
+        "ALARM": 0.3672326046803355,
+        "NONE": 0.2998307401238069
+      }
+    },
+    {
+      "text": "i need an alarm set for ten pm and midnight",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5243883716943614,
+      "char_scores": {
+        "ALARM": 0.7920320600388893,
+        "NONE": 0.26764368834452784,
+        "TASK": 0.18750003046804525
+      },
+      "lfm_scores": {
+        "ALARM": 0.6837322309515677,
+        "NONE": 0.33324240976011327,
+        "TASK": 0.30735465537013607
+      }
+    },
+    {
+      "text": "how many onions do i have on hand",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4450174939270496,
+      "char_scores": {
+        "NONE": 0.7348520190516262,
+        "ALARM": 0.28983452512457664,
+        "TASK": 0.26055243529125993
+      },
+      "lfm_scores": {
+        "NONE": 0.6282595267120725,
+        "TASK": 0.4903034889010565,
+        "ALARM": 0.23700522723648287
+      }
+    },
+    {
+      "text": "can i have a reminder set up",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.43189690964784383,
+      "char_scores": {
+        "TASK": 0.7440618855774384,
+        "NONE": 0.3121649759295945,
+        "ALARM": 0.2078291225954884
+      },
+      "lfm_scores": {
+        "ALARM": 0.45547648080726405,
+        "TASK": 0.438316955551276,
+        "NONE": 0.4369193918638463
+      }
+    },
+    {
+      "text": "create a reminder",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.6028799520259936,
+      "char_scores": {
+        "TASK": 0.8479089540098336,
+        "NONE": 0.2450290019838399,
+        "ALARM": 0.15527589175018516
+      },
+      "lfm_scores": {
+        "TASK": 0.6220729217301046,
+        "ALARM": 0.42044672558530255,
+        "NONE": 0.3088745270454224
+      }
+    },
+    {
+      "text": "create alarms for 8 pm and 9 pm",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.31136587736235993,
+      "char_scores": {
+        "ALARM": 0.68965090878795,
+        "NONE": 0.37828503142559006,
+        "TASK": 0.20491356308549408
+      },
+      "lfm_scores": {
+        "ALARM": 0.7727913826083768,
+        "TASK": 0.2720280063980697,
+        "NONE": 0.2686871155380526
+      }
+    },
+    {
+      "text": "set me an alarm now",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5740684794845466,
+      "char_scores": {
+        "ALARM": 0.8238209603011576,
+        "NONE": 0.24975248081661097,
+        "TASK": 0.1680106738746219
+      },
+      "lfm_scores": {
+        "ALARM": 0.7160211209784225,
+        "TASK": 0.33294455136248835,
+        "NONE": 0.2834564486371166
+      }
+    },
+    {
+      "text": "set an alarm for me please",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.6848952676772355,
+      "char_scores": {
+        "ALARM": 0.86587922224988,
+        "NONE": 0.18098395457264455,
+        "TASK": 0.1713664140990121
+      },
+      "lfm_scores": {
+        "ALARM": 0.6435004797194529,
+        "TASK": 0.4781040866572132,
+        "NONE": 0.2417172396084078
+      }
+    },
+    {
+      "text": "what are my recent purchases",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.49528907386575666,
+      "char_scores": {
+        "NONE": 0.7575663463546699,
+        "TASK": 0.26227727248891325,
+        "ALARM": 0.26166877423530227
+      },
+      "lfm_scores": {
+        "NONE": 0.8132917743673934,
+        "TASK": 0.38784592266298695,
+        "ALARM": 0.1516802541771789
+      }
+    },
+    {
+      "text": "set an alarm for 05:00 and one for 16:00",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5523765198053275,
+      "char_scores": {
+        "ALARM": 0.8197219718773068,
+        "NONE": 0.26734545207197924,
+        "TASK": 0.15912865302024043
+      },
+      "lfm_scores": {
+        "ALARM": 0.7827106221111597,
+        "TASK": 0.2784391363161484,
+        "NONE": 0.25608505525723857
+      }
+    },
+    {
+      "text": "is it bad to not remember your dreams",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.1941028394734874,
+      "char_scores": {
+        "NONE": 0.5984929175445739,
+        "TASK": 0.4043900780710865,
+        "ALARM": 0.2815232980457163
+      },
+      "lfm_scores": {
+        "NONE": 0.6114645251073922,
+        "TASK": 0.44343615603322295,
+        "ALARM": 0.2899050871533713
+      }
+    },
+    {
+      "text": "remind me to check the steak",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.3688057362847777,
+      "char_scores": {
+        "TASK": 0.7518292887862217,
+        "NONE": 0.383023552501444,
+        "ALARM": 0.16482340315190264
+      },
+      "lfm_scores": {
+        "TASK": 0.6154328170039691,
+        "NONE": 0.5457112118161959,
+        "ALARM": 0.21870409374611113
+      }
+    },
+    {
+      "text": "set my alarm for five tomorrow morning, please",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.4804019908213196,
+      "char_scores": {
+        "ALARM": 0.7539150057125905,
+        "NONE": 0.2735130148912709,
+        "TASK": 0.22982537697842914
+      },
+      "lfm_scores": {
+        "ALARM": 0.5899008736872094,
+        "TASK": 0.500840777599081,
+        "NONE": 0.2726718556593631
+      }
+    },
+    {
+      "text": "does my todo list have vacuuming on it",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.3940902743899013,
+      "char_scores": {
+        "NONE": 0.6989997718844775,
+        "TASK": 0.3049094974945762,
+        "ALARM": 0.28189232287230115
+      },
+      "lfm_scores": {
+        "NONE": 0.5816849387751374,
+        "TASK": 0.42585536936527096,
+        "ALARM": 0.33054369561400615
+      }
+    },
+    {
+      "text": "can you set up alarms for one in the afternoon and ten at night",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.17440507997285143,
+      "char_scores": {
+        "ALARM": 0.6193745012755982,
+        "NONE": 0.4449694213027468,
+        "TASK": 0.2196079519521634
+      },
+      "lfm_scores": {
+        "ALARM": 0.6414451966091219,
+        "NONE": 0.37978679927579473,
+        "TASK": 0.3060249727289145
+      }
+    },
+    {
+      "text": "can you set a reminder for the current time tommorow",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.3479666911743018,
+      "char_scores": {
+        "TASK": 0.6850719585102865,
+        "NONE": 0.33710526733598467,
+        "ALARM": 0.2423346592690089
+      },
+      "lfm_scores": {
+        "NONE": 0.5700115357381176,
+        "TASK": 0.4103476065376241,
+        "ALARM": 0.36987676394886543
+      }
+    },
+    {
+      "text": "i need alarm for both 4am and 7am",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.4499964265411024,
+      "char_scores": {
+        "ALARM": 0.7622430142706621,
+        "NONE": 0.3122465877295597,
+        "TASK": 0.18394370783267744
+      },
+      "lfm_scores": {
+        "ALARM": 0.7849658562608598,
+        "NONE": 0.2698982400690302,
+        "TASK": 0.25776863895637253
+      }
+    },
+    {
+      "text": "i need you to create a timer",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.1581016529427382,
+      "char_scores": {
+        "NONE": 0.5281904607145685,
+        "TASK": 0.37008880777183034,
+        "ALARM": 0.3668546716600101
+      },
+      "lfm_scores": {
+        "ALARM": 0.45712871339431926,
+        "TASK": 0.4430491774299348,
+        "NONE": 0.43955177651392213
+      }
+    },
+    {
+      "text": "how many firewalls should i have and what type",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4258152063870643,
+      "char_scores": {
+        "NONE": 0.7337405633426622,
+        "ALARM": 0.3079253569555979,
+        "TASK": 0.24263204854118167
+      },
+      "lfm_scores": {
+        "NONE": 0.7299308655236996,
+        "TASK": 0.3334509587015035,
+        "ALARM": 0.2744814520925866
+      }
+    },
+    {
+      "text": "remind me to do something",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.40526344942153825,
+      "char_scores": {
+        "TASK": 0.7748100730065499,
+        "NONE": 0.36954662358501167,
+        "ALARM": 0.1555994021379606
+      },
+      "lfm_scores": {
+        "TASK": 0.6614375868957584,
+        "NONE": 0.40172272713765006,
+        "ALARM": 0.29281634516394206
+      }
+    },
+    {
+      "text": "stop please",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.19241458852802107,
+      "char_scores": {
+        "NONE": 0.5726805456647226,
+        "ALARM": 0.3802659571367015,
+        "TASK": 0.32298552999955105
+      },
+      "lfm_scores": {
+        "TASK": 0.4641687458591603,
+        "NONE": 0.45744698148000507,
+        "ALARM": 0.424898838394525
+      }
+    },
+    {
+      "text": "set me an alarm right now",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.4831249723523905,
+      "char_scores": {
+        "ALARM": 0.7771698435986415,
+        "NONE": 0.294044871246251,
+        "TASK": 0.18282664921357444
+      },
+      "lfm_scores": {
+        "ALARM": 0.6543103851973192,
+        "TASK": 0.3637213690334953,
+        "NONE": 0.3142612917573435
+      }
+    },
+    {
+      "text": "what was the final vote count in the brexit referendum",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.4299199403631191,
+      "char_scores": {
+        "NONE": 0.7202304960234228,
+        "TASK": 0.2903105556603037,
+        "ALARM": 0.27545136879627413
+      },
+      "lfm_scores": {
+        "NONE": 0.7254490144383691,
+        "TASK": 0.3956437432019998,
+        "ALARM": 0.22833737068775423
+      }
+    },
+    {
+      "text": "set a reminder for me to request time off work around the holidays",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.36202948195176815,
+      "char_scores": {
+        "TASK": 0.6986394738478219,
+        "NONE": 0.33660999189605373,
+        "ALARM": 0.23100995475404024
+      },
+      "lfm_scores": {
+        "TASK": 0.5907086765286746,
+        "NONE": 0.4340914506428567,
+        "ALARM": 0.3201551998087154
+      }
+    },
+    {
+      "text": "how do i compute the median of a set of numbers",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.29947120582604897,
+      "char_scores": {
+        "NONE": 0.6317608890331773,
+        "ALARM": 0.3322896832071283,
+        "TASK": 0.31456631230593074
+      },
+      "lfm_scores": {
+        "NONE": 0.7599116646080232,
+        "TASK": 0.3375483710476927,
+        "ALARM": 0.23882692990317445
+      }
+    },
+    {
+      "text": "set an alarm for 235pm and another an hour later",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.5254032123566315,
+      "char_scores": {
+        "ALARM": 0.7945581374424493,
+        "NONE": 0.2691549250858179,
+        "TASK": 0.1816622009653209
+      },
+      "lfm_scores": {
+        "ALARM": 0.7241447723459441,
+        "TASK": 0.37990349125293255,
+        "NONE": 0.23505013178091938
+      }
+    },
+    {
+      "text": "is it possible to survive in a black hole",
+      "expected": "NONE",
+      "char_prediction": "NONE",
+      "lfm_prediction": "NONE",
+      "char_margin": 0.2520110626077712,
+      "char_scores": {
+        "NONE": 0.6125642629478073,
+        "TASK": 0.36055320034003613,
+        "ALARM": 0.3071745888824759
+      },
+      "lfm_scores": {
+        "NONE": 0.6867741459034618,
+        "TASK": 0.3947804295517125,
+        "ALARM": 0.2668084975676233
+      }
+    },
+    {
+      "text": "don't let me forget to check the steak",
+      "expected": "TASK",
+      "char_prediction": "NONE",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.16245904583025544,
+      "char_scores": {
+        "NONE": 0.5557476574183184,
+        "TASK": 0.393288611588063,
+        "ALARM": 0.327387468703144
+      },
+      "lfm_scores": {
+        "TASK": 0.6422699055819922,
+        "NONE": 0.5116845358409359,
+        "ALARM": 0.22160239170080756
+      }
+    },
+    {
+      "text": "make an alarm for one and two in the morning",
+      "expected": "ALARM",
+      "char_prediction": "ALARM",
+      "lfm_prediction": "ALARM",
+      "char_margin": 0.471584321364905,
+      "char_scores": {
+        "ALARM": 0.7780041310540645,
+        "NONE": 0.3064198096891595,
+        "TASK": 0.17690158975343528
+      },
+      "lfm_scores": {
+        "ALARM": 0.7122097146628946,
+        "TASK": 0.3762092122769413,
+        "NONE": 0.24690722509558474
+      }
+    },
+    {
+      "text": "remind me to write that letter",
+      "expected": "TASK",
+      "char_prediction": "TASK",
+      "lfm_prediction": "TASK",
+      "char_margin": 0.32530181027620086,
+      "char_scores": {
+        "TASK": 0.7298293935867843,
+        "NONE": 0.40452758331058347,
+        "ALARM": 0.16914317087519037
+      },
+      "lfm_scores": {
+        "TASK": 0.6868982129838906,
+        "NONE": 0.4658008108946462,
+        "ALARM": 0.21912875008338814
+      }
+    }
+  ],
+  "notes": "Post-test diagnostic, validation only; no frozen threshold changes; no test evaluation. Grid outside original budget is descriptive only.",
+  "snapshot_sha256": "d4ad495b80276d9850404838fb55909d85dc7396fbbc63b7083086d40bb72388",
+  "validation_sha256": "58a5d660d0d18223379ca5c6144c08a7fc9329fcde27714ac8790ea83007c2eb",
+  "environment": {
+    "python": "3.14.10",
+    "platform": "Android-16-aarch64-64bit",
+    "embedding_url": "http://127.0.0.1:8081/v1/embeddings"
+  }
+}

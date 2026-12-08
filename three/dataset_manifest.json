@@ -1,0 +1,24 @@
+{
+  "source_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "selection_seed": 20261208,
+  "splits": {
+    "test": "753dc8bf0055b9cc68b95e69c2b7d9691ce6284112e6743aa9dc559f56786a14",
+    "val": "58a5d660d0d18223379ca5c6144c08a7fc9329fcde27714ac8790ea83007c2eb",
+    "train": "c8650568eb5bdf6dd49cb5065b733eb36f5c64e29a1f0c2952bfff36dbaabb7a"
+  },
+  "labels": {
+    "ALARM": "CLINC150 alarm: set an alarm, not exclusively wake-up",
+    "TASK": "CLINC150 reminder_update: create or update a reminder, not all pending tasks",
+    "NONE": "sampled other intents and original out-of-scope"
+  },
+  "negative_source_labels": [
+    "calendar",
+    "cancel",
+    "reminder",
+    "spending_history",
+    "time",
+    "timer",
+    "todo_list",
+    "transactions"
+  ]
+}

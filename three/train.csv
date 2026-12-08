@@ -1,0 +1,301 @@
+text,label,source_label,source_split,source_index
+i want an alarm to go off at 9 am,ALARM,alarm,train,7386
+create an alarm for 9 am and another one for 11 am,ALARM,alarm,train,7329
+i need you to set alarm for me,ALARM,alarm,train,7306
+i need an alarm set for 9 am and another for 11 am,ALARM,alarm,train,7387
+when do classes start,NONE,oos,oos_train,93
+how much have i spent lately on eating out,NONE,spending_history,train,3801
+wake me up at 6 am,ALARM,alarm,train,7367
+i need you to remind me to get something done,TASK,reminder_update,train,6941
+i'd like a new alarm set for 6am,ALARM,alarm,train,7315
+let me know the list of transaction on my first hawaiian bank,NONE,transactions,train,3439
+i have what to do on wednesday,NONE,calendar,train,5679
+what is the formula for the circumference of a circle,NONE,oos,oos_train,10
+i want to get reminded to clean my room,TASK,reminder_update,train,6997
+set a reminder for later,TASK,reminder_update,train,6928
+please create one alarm for 330 pm and one for 8 pm,ALARM,alarm,train,7392
+i need an alarm for 6am,ALARM,alarm,train,7313
+i need a reminder set for signing up for the conference,TASK,reminder_update,train,6906
+set a reminder to bring a book to work tomorrow,TASK,reminder_update,train,6967
+how about a reminder,TASK,reminder_update,train,6910
+what do i have going on may 4th,NONE,calendar,train,5632
+set an alarm for lunch and another for dinner,ALARM,alarm,train,7380
+when do the utah jazz play next,NONE,oos,oos_train,37
+i need an alarm set please,ALARM,alarm,train,7384
+set me an alarm for 4pm and another for 5pm,ALARM,alarm,train,7327
+i need to be notified to clean the room,TASK,reminder_update,train,6985
+do people prefer summer over fall,NONE,oos,oos_train,28
+set up two alarms one for 10am and another for 2pm,ALARM,alarm,train,7332
+can you list all recent transactions,NONE,transactions,train,3496
+where was john denver born,NONE,oos,oos_train,31
+who are some notable alumni of ucsd,NONE,oos,oos_train,90
+i want an alarm set up,ALARM,alarm,train,7383
+i need a reminder to remind me to do something,TASK,reminder_update,train,6939
+i need you to set an alarm for 8am tomorrow,ALARM,alarm,train,7352
+set up an alarm to remind me to give my cat her flea medicine,TASK,reminder_update,train,6978
+what is the amount i have spent on food recently,NONE,spending_history,train,3862
+stop,NONE,cancel,train,11210
+what have i got planned for the date of april 23,NONE,calendar,train,5673
+could you make me a reminder to do the floors,TASK,reminder_update,train,6905
+please set an alarm for 2 pm for me,ALARM,alarm,train,7370
+what do i have on my list of reminders,NONE,reminder,train,5061
+remind me to take the chicken out in a hour,TASK,reminder_update,train,6963
+please remind me at a later time,TASK,reminder_update,train,6932
+remind me to use the bathroom,TASK,reminder_update,train,6982
+please remind me to take out the trash,TASK,reminder_update,train,6995
+go through all the reminders on my list and state what they are,NONE,reminder,train,5021
+set a reminder to pick up the kids,TASK,reminder_update,train,6961
+how many sides are in a hexagon,NONE,oos,oos_train,20
+dont forget to set a reminder to pay the bills,TASK,reminder_update,train,6955
+how much have i spent on books recently,NONE,spending_history,train,3849
+can you tell me the reminders i have set up,NONE,reminder,train,5029
+what does it mean to be an alpha male,NONE,oos,oos_train,96
+set up a reminder that i need to pay my car ins the 23rd,TASK,reminder_update,train,6989
+please show me what transactions i made on the first of this month,NONE,transactions,train,3427
+can you remind me what i was trying to remember,NONE,reminder,train,5032
+can you tell me something about the nfl,NONE,oos,oos_train,64
+make a reminder to work out at the gym,TASK,reminder_update,train,6960
+set a reminder for me to call my brother at 8 pm,TASK,reminder_update,train,6907
+please show me my recent transaction,NONE,transactions,train,3443
+make a reminder to change the cat litter,TASK,reminder_update,train,6953
+set reminder pay taxes on monday,TASK,reminder_update,train,6976
+i would like to be reminded,TASK,reminder_update,train,6937
+set up a reminder to give the cat her flea medicine,TASK,reminder_update,train,6973
+add a reminder to check how the body is decomposing,TASK,reminder_update,train,6917
+how do i start my own marketing firm,NONE,oos,oos_train,81
+set an alarm for me for 10:00 and another one set for 4:00,ALARM,alarm,train,7357
+you need to set alarm for me,ALARM,alarm,train,7305
+i want you to quit the action,NONE,cancel,train,11225
+"set an alarm for 6am, please",ALARM,alarm,train,7316
+who formulated the theory of relativity,NONE,oos,oos_train,41
+set the alarm to go off at 9 tomorrow,ALARM,alarm,train,7330
+set a reminder to go grocery shopping,TASK,reminder_update,train,6950
+i need an alarm set for 6 in the morning,ALARM,alarm,train,7355
+set a reminder for me to do this in a bit,TASK,reminder_update,train,6943
+i need an alarm at 8 pm,ALARM,alarm,train,7374
+set a timer for two minutes,NONE,timer,train,231
+set an alarm for my meeting and another for my phone call,ALARM,alarm,train,7382
+what team does eli mannign play for,NONE,oos,oos_train,53
+what time does the louvre open,NONE,oos,oos_train,12
+i need you to schedule an alarm,ALARM,alarm,train,7389
+what are some ways to reduce spending,NONE,oos,oos_train,11
+set a reminder to call my mom,TASK,reminder_update,train,6962
+set my alarm for 6am tomorrow,ALARM,alarm,train,7338
+i want you to remind me of something,TASK,reminder_update,train,6940
+what did i want to remember again,NONE,reminder,train,5027
+can you set an alarm for seven fifteen for tomorrow,ALARM,alarm,train,7326
+please set an alarm for 5 am,ALARM,alarm,train,7353
+set reminder to prepare for my meeting at 10 am,TASK,reminder_update,train,6964
+ring my phone at 12 pm,ALARM,alarm,train,7368
+please create an alarm for 5:45 am and an alarm for 6:15 am,ALARM,alarm,train,7390
+make an alarm for tomorrow at twilight,ALARM,alarm,train,7331
+set an alarm to work out and another to go home,ALARM,alarm,train,7378
+"at 9 tomorrow, set off the alarm",ALARM,alarm,train,7362
+how much is an overdraft fee for bank,NONE,oos,oos_train,0
+create a reminder to pay taxes on monday,TASK,reminder_update,train,6981
+what is on my reminder list,NONE,reminder,train,5052
+will you add a reminder for me,TASK,reminder_update,train,6920
+set a 5 am alarm please,ALARM,alarm,train,7373
+what stage of evolution am i,NONE,oos,oos_train,42
+can i set a reminder,TASK,reminder_update,train,6915
+now what is the time,NONE,time,train,1459
+add a reminder to pick milk up at the store,TASK,reminder_update,train,6921
+"please set two alarms, one at 12 pm and the next at 1 pm",ALARM,alarm,train,7395
+set one alarm for 215pm and another for 7pm,ALARM,alarm,train,7328
+please create a new alarm for me,ALARM,alarm,train,7393
+set reminder for 2 pm,ALARM,alarm,train,7366
+set a reminder to go check the mail,TASK,reminder_update,train,6952
+please remind me of something,TASK,reminder_update,train,6935
+could you set one alarm for 8am saturday and one for 9am sunday,ALARM,alarm,train,7334
+what is the largest state in the us,NONE,oos,oos_train,7
+how do i set the alarm,ALARM,alarm,train,7336
+i would like an alarm set,ALARM,alarm,train,7321
+please find the capital of pakistan and its population,NONE,oos,oos_train,72
+tomorrow i need the alarm to go off at 5,ALARM,alarm,train,7364
+create a reminder for me to exercise this week,TASK,reminder_update,train,6919
+what do you call someone who was born in segovia,NONE,oos,oos_train,84
+would you mind telling me the time,NONE,time,train,1430
+can you help me study for a history exam,NONE,oos,oos_train,51
+which piano is best for classical,NONE,oos,oos_train,47
+set an alarm to go to sleep and another to wake up,ALARM,alarm,train,7376
+help me get up at eight thirty in the morning tomorrow,ALARM,alarm,train,7398
+please turn on the alarm,ALARM,alarm,train,7337
+remind me to call the vet tomorrow,TASK,reminder_update,train,6942
+set reminder for tomorrow to eat,TASK,reminder_update,train,6965
+what is the most popular airline,NONE,oos,oos_train,9
+tell me what i had wanted to remember earlier,NONE,reminder,train,5094
+i would like a reminder,TASK,reminder_update,train,6911
+what percentage of species display cold blooded traits,NONE,oos,oos_train,95
+can you look to see whether feeding the fish is on my to do list,NONE,todo_list,train,7481
+set a reminder for tomorrows meeting,TASK,reminder_update,train,6948
+i would like to see the transactions i made last week,NONE,transactions,train,3484
+remind me of what i asked you to remember,NONE,reminder,train,5034
+set a new reminder for tomorrow at 4am,TASK,reminder_update,train,6968
+tomorrow i need an alarm at 7 tomorrow,ALARM,alarm,train,7361
+tell me to take out the trash in an hour,TASK,reminder_update,train,6993
+what trees change color in autumn,NONE,oos,oos_train,27
+what are some of picasso's most famous works,NONE,oos,oos_train,74
+make me a reminder that tommorow is trash day,TASK,reminder_update,train,6988
+i would like you to set the timer to go off in ten minutes,NONE,timer,train,207
+any headlines from my area,NONE,oos,oos_train,6
+what year was shawshank redemption released,NONE,oos,oos_train,59
+remind me,TASK,reminder_update,train,6934
+what is the highest earning game on atari,NONE,oos,oos_train,69
+create a reminder for me to send flowers to my mom for mother's day,TASK,reminder_update,train,6926
+please reminder for car meet,TASK,reminder_update,train,6983
+how many people live in taiwan,NONE,oos,oos_train,73
+set a reminder for me,TASK,reminder_update,train,6938
+make a reminder for me to do my resume,TASK,reminder_update,train,6902
+please set up an alarm to go off tomorrow at daybreak,ALARM,alarm,train,7333
+set alarm for 5 am,ALARM,alarm,train,7369
+how is glue made,NONE,oos,oos_train,5
+who's toledo's starting point guard for the next game,NONE,oos,oos_train,34
+"before i pay my capital one, what are the most recent transactions i've made",NONE,transactions,train,3407
+how do i open an online line of credit,NONE,oos,oos_train,16
+i need an alarm set for 5:30 pm,ALARM,alarm,train,7388
+set a reminder to feed the dogs,TASK,reminder_update,train,6951
+set my alarm for getting up,ALARM,alarm,train,7301
+i need one alarm to go off at 6:30 am and a second alarm set for 8:00 am,ALARM,alarm,train,7397
+"open up a reminder, pay taxes on monday",TASK,reminder_update,train,6970
+remember to remind me of this later,TASK,reminder_update,train,6946
+remind me friday to call my mother,TASK,reminder_update,train,6987
+make a reminder to do my taxes,TASK,reminder_update,train,6922
+make me a reminder about booking it,TASK,reminder_update,train,6908
+"new reminder, please",TASK,reminder_update,train,6971
+create alarm 6am,ALARM,alarm,train,7341
+where can i see art,NONE,oos,oos_train,76
+i need an alarm set,ALARM,alarm,train,7323
+can you create a reminder,TASK,reminder_update,train,6925
+please set an alarm for mid day,ALARM,alarm,train,7303
+remind me to do this in awhile,TASK,reminder_update,train,6957
+when was nintendo created,NONE,oos,oos_train,71
+i need a reminder,TASK,reminder_update,train,6936
+"make a reminder, pay taxes on monday",TASK,reminder_update,train,6975
+have an alarm set for three in the morning,ALARM,alarm,train,7304
+can you set alarm for me,ALARM,alarm,train,7308
+is k-12 education required outside of the united states,NONE,oos,oos_train,48
+i need an alarm set for 10:00 and another set for 3:00,ALARM,alarm,train,7356
+what's the best price on super smash bros ultimate right now,NONE,oos,oos_train,68
+please remind me to do this later,TASK,reminder_update,train,6956
+show me yesterday's last transaction,NONE,transactions,train,3464
+create an alarm,ALARM,alarm,train,7312
+can you play an alarm at 5pm,ALARM,alarm,train,7340
+can you list me tiger wood's stats,NONE,oos,oos_train,55
+"the next time it rains, remind me to close the windows",TASK,reminder_update,train,6904
+set a reminder for the movie,TASK,reminder_update,train,6949
+create an alarm for me,ALARM,alarm,train,7379
+set an alarm for 5 pm,ALARM,alarm,train,7371
+assist me by setting my alarm for 9:00 and another for 11:00,ALARM,alarm,train,7360
+please set a reminder for me,ALARM,alarm,train,7377
+what time is my haircut on wednesday,NONE,calendar,train,5653
+don't do this process,NONE,cancel,train,11273
+how much money does radiohead earn a year,NONE,oos,oos_train,78
+make an alarm for me,ALARM,alarm,train,7381
+i need you to make a reminder for me to give the cat her flea medicine,TASK,reminder_update,train,6974
+what was the amount that i spent on fidelity visa last month,NONE,transactions,train,3479
+please set a 4 minute timer,NONE,timer,train,200
+"in tokyo, what's the time",NONE,time,train,1471
+do i have get an oil change on my todo list,NONE,todo_list,train,7435
+what did i spend at target on my barclays card last month,NONE,transactions,train,3480
+i want to make an alarm,ALARM,alarm,train,7320
+create an alarm for 6am,ALARM,alarm,train,7344
+wake me up at noon tomorrow,ALARM,alarm,train,7300
+make sure my alarm is set for three thirty in the morning,ALARM,alarm,train,7302
+i need to make a reminder please,TASK,reminder_update,train,6912
+can you make an alarm for 7 am,ALARM,alarm,train,7372
+set reminder to feed cat tonight at 6pm,TASK,reminder_update,train,6979
+remind me tommorow at 3pm i have a doctors appointment,TASK,reminder_update,train,6986
+remind me again please,TASK,reminder_update,train,6930
+create a reminder to give the cat her flea medicine,TASK,reminder_update,train,6972
+please set alarm for me,ALARM,alarm,train,7309
+remind me later,TASK,reminder_update,train,6931
+make a new alarm for 6 in the morning,ALARM,alarm,train,7310
+what were some of ben franklin's notable accomplishments,NONE,oos,oos_train,30
+give me a reminder for calling bill,TASK,reminder_update,train,6999
+i need an alarm to wake me up at 8 tomorrow morning,ALARM,alarm,train,7351
+create alarm,ALARM,alarm,train,7349
+remind me to take out the garbage in the morning,TASK,reminder_update,train,6903
+please make a reminder,TASK,reminder_update,train,6916
+have i scheduled anything on march 2nd on my calendar,NONE,calendar,train,5627
+set a reminder to take out the trash,TASK,reminder_update,train,6992
+remind me to take out the trash,TASK,reminder_update,train,6994
+set an alarm for 9pm please,ALARM,alarm,train,7354
+remind me to call bob,TASK,reminder_update,train,6998
+set alarm for 6am,ALARM,alarm,train,7339
+set a 10 minute timer,NONE,timer,train,223
+would you set up an alarm for me,ALARM,alarm,train,7391
+set the alarm for me,ALARM,alarm,train,7307
+i want an alarm at 5pm,ALARM,alarm,train,7346
+remind me to set the meat out to defrost,TASK,reminder_update,train,6918
+i need to set a reminder to go to the post office,TASK,reminder_update,train,6947
+provide assistance by setting an alarm at 8:00 and another for 11:00,ALARM,alarm,train,7359
+i want to be woken up at 9 tomorrow,ALARM,alarm,train,7399
+i'd like to have a reminder made,TASK,reminder_update,train,6927
+please tell me all the transactions i've made recently,NONE,transactions,train,3405
+can you set me a reminder,TASK,reminder_update,train,6914
+make a new alarm,ALARM,alarm,train,7311
+set my alarm for 5pm,ALARM,alarm,train,7347
+i need to take out the trash please remind me,TASK,reminder_update,train,6991
+i need to be reminded to pray,TASK,reminder_update,train,6996
+can i turn on the alarm now,ALARM,alarm,train,7335
+please remind me later,TASK,reminder_update,train,6929
+set a reminder to go dress shopping,TASK,reminder_update,train,6945
+what did i spend on groceries this month,NONE,spending_history,train,3872
+please give me a reminder,TASK,reminder_update,train,6913
+initiate a new alarm please,ALARM,alarm,train,7317
+set a reminder for my doctors appointment,TASK,reminder_update,train,6954
+set a reminder,TASK,reminder_update,train,6933
+remind me to clean room,TASK,reminder_update,train,6984
+make reminder to pay rent on the 30th of every month,TASK,reminder_update,train,6969
+why are exponents preformed before multiplication in the order of operations,NONE,oos,oos_train,1
+set alarm for 5pm,ALARM,alarm,train,7342
+please create an alarm for 12 noon,ALARM,alarm,train,7396
+tomorrow i would like an alarm for 9 tomorrow,ALARM,alarm,train,7363
+"at 4 tomorrow afternoon, remind me to start the oven",TASK,reminder_update,train,6909
+have an alarm wake me at 10:30 am,ALARM,alarm,train,7385
+what is the current time in mexico city,NONE,time,train,1465
+remind me to call my mother saturday morning,TASK,reminder_update,train,6900
+can you tell me what reminders i've set,NONE,reminder,train,5014
+dont let me forget to do that thing later,TASK,reminder_update,train,6959
+i need an alarm to go off tomorrow at five fifteen,ALARM,alarm,train,7325
+what are some deals on amazon,NONE,oos,oos_train,25
+are you able to answer algebra equations,NONE,oos,oos_train,50
+set a reminder for monday pay taxes,TASK,reminder_update,train,6980
+remind me to bring a jacket in tomorrow,TASK,reminder_update,train,6966
+set up a reminder to mail a check tommorow,TASK,reminder_update,train,6990
+how fast does an airplane travel,NONE,oos,oos_train,21
+can you alert me at 6 in the morning,ALARM,alarm,train,7314
+put in an alarm for 5pm,ALARM,alarm,train,7345
+please set up a reminder i need to remember to ask about work,TASK,reminder_update,train,6901
+how expensive is an apple share,NONE,oos,oos_train,18
+make an alarm 6am,ALARM,alarm,train,7343
+terminate current process,NONE,cancel,train,11255
+show me the transactions made on my business card for supplies last quarter,NONE,transactions,train,3423
+i need an alarm to go off at 6 am,ALARM,alarm,train,7394
+tell me the most recent charges on my chase credit card before i pay the bill,NONE,transactions,train,3408
+how long is winter,NONE,oos,oos_train,29
+sound the alarm at 6 am tomorrow,ALARM,alarm,train,7365
+set an alarm to start work and another to stop,ALARM,alarm,train,7375
+can you set a reminder for the meeting,TASK,reminder_update,train,6944
+start a timer for 10 minutes,NONE,timer,train,265
+how much did i spend at restaurants last week,NONE,spending_history,train,3800
+set up an alarm,ALARM,alarm,train,7318
+help me set a reminder to work out,TASK,reminder_update,train,6958
+do you know what things i wanted to remember,NONE,reminder,train,5069
+make up a new alarm,ALARM,alarm,train,7319
+make a reminder to give the cat her flea medicine,TASK,reminder_update,train,6977
+do i have any birthdays on my todo list,NONE,todo_list,train,7440
+what city is the super bowl,NONE,oos,oos_train,26
+set a reminder to remind me to check when my car payment is,TASK,reminder_update,train,6923
+i need alarms set for 6am and 615am,ALARM,alarm,train,7324
+set an alarm,ALARM,alarm,train,7348
+what are van gogh's best pieces,NONE,oos,oos_train,75
+what's the biggest saas marketing company in the united states,NONE,oos,oos_train,80
+schedule an alarm,ALARM,alarm,train,7322
+how do i change my billing address,NONE,oos,oos_train,15
+cancel action,NONE,cancel,train,11243
+when did camus die,NONE,oos,oos_train,77
+set alarm,ALARM,alarm,train,7350
+would you set my alarm for 10:00 and another for 3:00,ALARM,alarm,train,7358
+set a reminder for me to take my meds,TASK,reminder_update,train,6924
+speak back to me what's on my reminder list,NONE,reminder,train,5023

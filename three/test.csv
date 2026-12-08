@@ -1,0 +1,91 @@
+text,label,source_label,source_split,source_index
+create a reminder to change my oil,TASK,reminder_update,test,2076
+i want to be reminded to pay the electric bill,TASK,reminder_update,test,2070
+i need to set a reminder to call lisa for her birthday,TASK,reminder_update,test,2096
+i need to set an alarm,ALARM,alarm,test,2197
+tell me what's on my calendar for march 22nd,NONE,calendar,test,1700
+i need an alarm set now,ALARM,alarm,test,2203
+set an alarm to wake me up at 5:30am,ALARM,alarm,test,2212
+check what is on my to-do list,NONE,todo_list,test,2234
+i need a reminder to wash dishes,TASK,reminder_update,test,2081
+how can i use make up to cover a cut on my cheek,NONE,oos,oos_test,391
+show me how many community centers are located within 5 miles of my location,NONE,oos,oos_test,693
+look up a good broker for mutual funds,NONE,oos,oos_test,265
+set an alarm for 5am,ALARM,alarm,test,2213
+how much have i spent on my bank card sine i last paid my bill,NONE,transactions,test,1039
+i would like you to remind me to do something,TASK,reminder_update,test,2089
+hush,NONE,cancel,test,3382
+set the alarm now,ALARM,alarm,test,2217
+please set the alarm,ALARM,alarm,test,2214
+tell me the time in california,NONE,time,test,439
+can you set an alarm,ALARM,alarm,test,2218
+set a reminder for me to let the plumber in tomorrow,TASK,reminder_update,test,2095
+make a reminder to pay the mortgage,TASK,reminder_update,test,2074
+who won the patriots game last nightu,NONE,oos,oos_test,38
+set an alarm for ten tomorrow,ALARM,alarm,test,2198
+i need a reminder to take dinner out of the oven,TASK,reminder_update,test,2090
+set a reminder for when the turkey is finished cooking,TASK,reminder_update,test,2077
+i want an alarm for 6 am,ALARM,alarm,test,2200
+set an alarm for 9 tomorrow,ALARM,alarm,test,2204
+i don't want to forget to call mom,TASK,reminder_update,test,2080
+i wanna have an alarm,ALARM,alarm,test,2202
+"has there ever been total world peace, where no nations in the world are at war",NONE,oos,oos_test,953
+can you set a reminder alarm for me to workout,TASK,reminder_update,test,2098
+what's the highest building in the world,NONE,oos,oos_test,358
+i would like to set a reminder to bring the plants in tonight,TASK,reminder_update,test,2097
+don't forget to tell me to call my mother,TASK,reminder_update,test,2071
+did i mark the mechanic's appointment on my calendar,NONE,calendar,test,1685
+set alarm for noon,ALARM,alarm,test,2209
+make a reminder to pay my cable bill today,TASK,reminder_update,test,2078
+create a new reminder to study for my final exams,TASK,reminder_update,test,2091
+help me wake up with an alarm at 5:30am,ALARM,alarm,test,2211
+what is the best way for dealing with the airport,NONE,oos,oos_test,202
+is my meeting with frank on my calendar,NONE,calendar,test,1690
+set an alarm for 11 tomorrow,ALARM,alarm,test,2199
+put words on the paper about what you want,NONE,oos,oos_test,683
+wake me up with an alarm at 6am,ALARM,alarm,test,2210
+set a reminder to buy bread,TASK,reminder_update,test,2073
+please set up a reminder for me,TASK,reminder_update,test,2088
+remind me to exercise,TASK,reminder_update,test,2082
+what are the requirements of a lab technician,NONE,oos,oos_test,730
+remind me to put gas in my car,TASK,reminder_update,test,2072
+i need an alarm,ALARM,alarm,test,2219
+i need a reminder to give the dog his medicine at ten tonight,TASK,reminder_update,test,2079
+i want to set an alarm,ALARM,alarm,test,2190
+set up a new reminder to alert me when it's time to put the trash out,TASK,reminder_update,test,2086
+can you set the alarm for noon,ALARM,alarm,test,2206
+i need a laptop with 16gb of ram,NONE,oos,oos_test,216
+show what i have spent things on,NONE,transactions,test,1037
+compare prices of malt-o-meal to kelloggs,NONE,oos,oos_test,713
+what's it like to have parents who actually love you,NONE,oos,oos_test,610
+do i overspend when it comes to fast food,NONE,spending_history,test,1158
+please make sure the alarm is set,ALARM,alarm,test,2215
+tell me the best way to freshen the smell in my car,NONE,oos,oos_test,820
+don't forget to set an alarm for noon,ALARM,alarm,test,2205
+i need to up by noon,ALARM,alarm,test,2207
+i want an alarm set,ALARM,alarm,test,2196
+stop speaking,NONE,cancel,test,3389
+set up a reminder so i don't forget the baby shower this weekend,TASK,reminder_update,test,2094
+is it after noon,NONE,time,test,422
+what is the largest transaction i have made on video games this month,NONE,transactions,test,1048
+set an alarm for 6 am tomorrow,ALARM,alarm,test,2191
+how many star wars movies are there,NONE,oos,oos_test,895
+tell me later to call bill,TASK,reminder_update,test,2084
+state recent transaction,NONE,transactions,test,1032
+i would like to have an alarm set for me,ALARM,alarm,test,2195
+what time did i get the last text message i received,NONE,oos,oos_test,721
+please set a reminder for me to put the clothes in the dryer,TASK,reminder_update,test,2099
+i need to be reminded to do something,TASK,reminder_update,test,2085
+could you set the alarm,ALARM,alarm,test,2216
+i need a reminder to alert me to wish my mom a happy birthday,TASK,reminder_update,test,2092
+can you wake me up at noon,ALARM,alarm,test,2208
+are you able to remind me about something,TASK,reminder_update,test,2093
+set an alarm for 8 tomorrow,ALARM,alarm,test,2192
+please set an alarm,ALARM,alarm,test,2193
+check on my to-do list items,NONE,todo_list,test,2233
+set an alarm for me,ALARM,alarm,test,2201
+help me to remember to pick up stan later,TASK,reminder_update,test,2083
+can you remind me to finish a task,TASK,reminder_update,test,2087
+create a reminder to wash the dishes,TASK,reminder_update,test,2075
+"can you cancel that, please",NONE,cancel,test,3381
+i'd love to set an alarm,ALARM,alarm,test,2194

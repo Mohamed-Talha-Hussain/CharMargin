@@ -1,0 +1,61 @@
+text,label,source_label,source_split,source_index
+what is the purpose or benefit of a cash advance,NONE,oos,oos_val,24
+i'd like alarms set for 11am and 132pm,ALARM,alarm,val,1460
+set a reminder to pay my taxes,TASK,reminder_update,val,1385
+i need to make a reminder,TASK,reminder_update,val,1389
+please set me an alarm,ALARM,alarm,val,1473
+set my alarm for quarter after six tomorrow,ALARM,alarm,val,1465
+"set my alarm for eight tomorrow, please",ALARM,alarm,val,1466
+why do we dream,NONE,oos,oos_val,81
+what transactions do i have on my visa from the last 4 weeks,NONE,transactions,val,696
+please get me my wheelchair,NONE,oos,oos_val,74
+please add alarms at 430am and 1030am,ALARM,alarm,val,1464
+please set an alarm for me,ALARM,alarm,val,1472
+how much have i spent on eating out recently,NONE,spending_history,val,778
+i need a reminder to order cookies,TASK,reminder_update,val,1383
+i need to set up a reminder for myself,TASK,reminder_update,val,1391
+what is on my to do list,NONE,reminder,val,1011
+remind me to get an oil change,TASK,reminder_update,val,1382
+set a reminder to check the steak,TASK,reminder_update,val,1396
+how can i root an android phone,NONE,oos,oos_val,25
+i need to be reminded,TASK,reminder_update,val,1388
+can you set a reminder for me,TASK,reminder_update,val,1390
+what's the time,NONE,time,val,283
+how much did i spend on shcool due last year,NONE,spending_history,val,764
+you need to remind me to do something,TASK,reminder_update,val,1387
+i want you to set alarms for 2pm and 3pm,ALARM,alarm,val,1461
+set a reminder for me to request time off,TASK,reminder_update,val,1398
+set my alarm for six tomorrow morning,ALARM,alarm,val,1467
+recite my to do list,NONE,todo_list,val,1483
+"set an alarm for four thirty tomorrow, please",ALARM,alarm,val,1469
+i just put steaks on the grill remind me to check them at the right time,TASK,reminder_update,val,1394
+remind me to call my mom,TASK,reminder_update,val,1380
+i need an alarm set for ten pm and midnight,ALARM,alarm,val,1476
+how many onions do i have on hand,NONE,oos,oos_val,4
+can i have a reminder set up,TASK,reminder_update,val,1399
+create a reminder,TASK,reminder_update,val,1392
+create alarms for 8 pm and 9 pm,ALARM,alarm,val,1475
+set me an alarm now,ALARM,alarm,val,1474
+set an alarm for me please,ALARM,alarm,val,1471
+what are my recent purchases,NONE,transactions,val,688
+set an alarm for 05:00 and one for 16:00,ALARM,alarm,val,1479
+is it bad to not remember your dreams,NONE,oos,oos_val,80
+remind me to check the steak,TASK,reminder_update,val,1393
+"set my alarm for five tomorrow morning, please",ALARM,alarm,val,1468
+does my todo list have vacuuming on it,NONE,todo_list,val,1498
+can you set up alarms for one in the afternoon and ten at night,ALARM,alarm,val,1478
+can you set a reminder for the current time tommorow,TASK,reminder_update,val,1397
+i need alarm for both 4am and 7am,ALARM,alarm,val,1462
+i need you to create a timer,NONE,timer,val,50
+how many firewalls should i have and what type,NONE,oos,oos_val,67
+remind me to do something,TASK,reminder_update,val,1386
+stop please,NONE,cancel,val,2241
+set me an alarm right now,ALARM,alarm,val,1470
+what was the final vote count in the brexit referendum,NONE,oos,oos_val,46
+set a reminder for me to request time off work around the holidays,TASK,reminder_update,val,1381
+how do i compute the median of a set of numbers,NONE,oos,oos_val,17
+set an alarm for 235pm and another an hour later,ALARM,alarm,val,1463
+is it possible to survive in a black hole,NONE,oos,oos_val,43
+don't let me forget to check the steak,TASK,reminder_update,val,1395
+make an alarm for one and two in the morning,ALARM,alarm,val,1477
+remind me to write that letter,TASK,reminder_update,val,1384

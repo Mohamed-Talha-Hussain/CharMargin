@@ -1,0 +1,12 @@
+CharMargin — three-class CLINC150 replication (not original v0.1)
+
+Data: Larson et al. (2019), An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction, https://aclanthology.org/D19-1131/ ; UCI CLINC150, https://doi.org/10.24432/C5MP58 ; original repository https://github.com/clinc/oos-eval . Retain supplied CC BY 3.0 Unported license; UCI listing says CC BY 4.0. Text unchanged; selected subsets and new labels added. Source index zero-based. ALARM=original alarm intent (not restricted to wake-up), TASK=reminder_update (not every pending task), NONE=sampled other intents and OOS. This is a custom 3-class subset, not official full CLINC150 evaluation. Source splits maintained; no normalized exact duplicates; semantic overlap and annotation ambiguity possible. No model predictions used in selection. Original test labels should be reviewed before running; any corrections must be documented and hashed before training and testing. No claim of independent human annotation. Earlier candidate pool not used. Only the supplied CLINC data is used in this new experiment, no original synthetic training rows or weights. This does not retroactively resolve rights for original v0.1. New task and results not directly comparable to original four-class task.
+
+Run on Android Termux, with original LFM GGUF model and compatible local llama-server installed. Verify model hash, save server version and launch config. Use existing server at 8081 if already running with correct configuration; otherwise start in separate session:
+llama-server -m ~/models/lfm.gguf --host 127.0.0.1 --port 8081 --embedding --pooling last -c 512
+Then in package directory:
+sha256sum ~/models/lfm.gguf > model_sha256.txt
+llama-server --version > engine_version.txt 2>&1
+python run_clinc.py train
+python run_clinc.py test
+Return clinc_snapshot.json, clinc_results.json, model_sha256.txt, engine_version.txt and server configuration/device details. Do not overwrite results or change threshold after test. Training retains original character features, balanced logistic loss, 130 updates, LR .8 and L2 .01; threshold selected using validation weighted errors and 25% routing budget, ties by calls then threshold. Timing independently executes each method with rotated order; no application embedding caching. No generative comparisons in this new study unless separately designed and rerun. No energy or RAM measures. Code syntax checked; real neural inference not run here.

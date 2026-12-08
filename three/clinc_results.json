@@ -1,0 +1,1908 @@
+{
+  "version": "CharMargin-CLINC-3class",
+  "threshold": 0.0,
+  "snapshot_sha256": "d4ad495b80276d9850404838fb55909d85dc7396fbbc63b7083086d40bb72388",
+  "manifest": {
+    "source_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "selection_seed": 20261208,
+    "splits": {
+      "test": "753dc8bf0055b9cc68b95e69c2b7d9691ce6284112e6743aa9dc559f56786a14",
+      "val": "58a5d660d0d18223379ca5c6144c08a7fc9329fcde27714ac8790ea83007c2eb",
+      "train": "c8650568eb5bdf6dd49cb5065b733eb36f5c64e29a1f0c2952bfff36dbaabb7a"
+    },
+    "labels": {
+      "ALARM": "CLINC150 alarm: set an alarm, not exclusively wake-up",
+      "TASK": "CLINC150 reminder_update: create or update a reminder, not all pending tasks",
+      "NONE": "sampled other intents and original out-of-scope"
+    },
+    "negative_source_labels": [
+      "calendar",
+      "cancel",
+      "reminder",
+      "spending_history",
+      "time",
+      "timer",
+      "todo_list",
+      "transactions"
+    ]
+  },
+  "results": {
+    "CHAR": {
+      "correct": 85,
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.9453208618362884,
+      "false_activations": 0,
+      "none_count": 30,
+      "false_activation_rate": 0.0,
+      "mean_ms": 0.9851712914597657,
+      "median_ms": 0.9137688903138041,
+      "p95_ms": 1.8957310821861029,
+      "embedding_calls": 0,
+      "per_class": {
+        "ALARM": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "TASK": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923
+        }
+      },
+      "confusion_matrix": {
+        "ALARM": {
+          "ALARM": 28,
+          "TASK": 0,
+          "NONE": 2
+        },
+        "TASK": {
+          "ALARM": 0,
+          "TASK": 27,
+          "NONE": 3
+        },
+        "NONE": {
+          "ALARM": 0,
+          "TASK": 0,
+          "NONE": 30
+        }
+      }
+    },
+    "LFM": {
+      "correct": 87,
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.9662389713045173,
+      "false_activations": 3,
+      "none_count": 30,
+      "false_activation_rate": 0.1,
+      "mean_ms": 156.96142465910978,
+      "median_ms": 134.98494250234216,
+      "p95_ms": 247.0108070410788,
+      "embedding_calls": 90,
+      "per_class": {
+        "ALARM": {
+          "support": 30,
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492
+        },
+        "TASK": {
+          "support": 30,
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316
+        }
+      },
+      "confusion_matrix": {
+        "ALARM": {
+          "ALARM": 30,
+          "TASK": 0,
+          "NONE": 0
+        },
+        "TASK": {
+          "ALARM": 0,
+          "TASK": 30,
+          "NONE": 0
+        },
+        "NONE": {
+          "ALARM": 1,
+          "TASK": 2,
+          "NONE": 27
+        }
+      }
+    },
+    "CharMargin": {
+      "correct": 85,
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.9453208618362884,
+      "false_activations": 0,
+      "none_count": 30,
+      "false_activation_rate": 0.0,
+      "mean_ms": 1.1876790447988443,
+      "median_ms": 1.0907880496233702,
+      "p95_ms": 2.0848840940743685,
+      "embedding_calls": 0,
+      "per_class": {
+        "ALARM": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "TASK": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316
+        },
+        "NONE": {
+          "support": 30,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923
+        }
+      },
+      "confusion_matrix": {
+        "ALARM": {
+          "ALARM": 28,
+          "TASK": 0,
+          "NONE": 2
+        },
+        "TASK": {
+          "ALARM": 0,
+          "TASK": 27,
+          "NONE": 3
+        },
+        "NONE": {
+          "ALARM": 0,
+          "TASK": 0,
+          "NONE": 30
+        }
+      }
+    }
+  },
+  "paired": {
+    "CHAR": {
+      "charmargin_only_correct": 0,
+      "baseline_only_correct": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "LFM": {
+      "charmargin_only_correct": 3,
+      "baseline_only_correct": 5,
+      "mcnemar_exact_p": 0.7265625
+    }
+  },
+  "test": [
+    {
+      "text": "i need a laptop with 16gb of ram",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.7730389479547739,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 1075.6318459752947,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.1597690172493458,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i want to set an alarm",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 103.56261604465544,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.4378850571811199,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.2938471734523773,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need an alarm",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.22734585218131542,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.18092291429638863,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 89.51553795486689,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "could you set the alarm",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.4340391606092453,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 85.79330798238516,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.44857687316834927,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "are you able to remind me about something",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 123.98592312820256,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.4438461512327194,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.9883458260446787,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to set an alarm",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6975389551371336,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5597691051661968,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 105.12369289062917,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "put words on the paper about what you want",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.4275768771767616,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 140.17307595349848,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.3012310955673456,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to up by noon",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 122.34307709150016,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.7757700514048338,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.5236158613115549,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm to wake me up at 5:30am",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.0995380580425262,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.9334229398518801,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 208.36569205857813,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "help me wake up with an alarm at 5:30am",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 1.2815380468964577,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 183.5475000552833,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.3521539513021708,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what's it like to have parents who actually love you",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 177.5209999177605,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.6412308905273676,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.2844998855143785,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "look up a good broker for mutual funds",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.0890772100538015,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.8653071708977222,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 131.55196188017726,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please set the alarm",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7874621078372002,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 114.96769194491208,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.767385121434927,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to set a reminder to call lisa for her birthday",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 270.6518080085516,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.6956930048763752,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.3439618051052094,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what are the requirements of a lab technician",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.279423013329506,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.2041160371154547,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 131.60723098553717,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you set the alarm for noon",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 1.0909619741141796,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 128.88830807060003,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.0912299621850252,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "state recent transaction",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 72.50257697887719,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.8819620124995708,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.5984609015285969,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set a reminder for me to let the plumber in tomorrow",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.5515000559389591,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.1673839762806892,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 173.28546196222305,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "make a reminder to pay my cable bill today",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.5868849586695433,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 144.26700002513826,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.4296541921794415,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check on my to-do list items",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 114.96026907116175,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.9968080557882786,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.6924229674041271,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set a reminder to buy bread",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.8292309939861298,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.7639620453119278,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 124.57553786225617,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need a reminder to alert me to wish my mom a happy birthday",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.8574229907244444,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 200.3858459647745,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.876884140074253,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need a reminder to wash dishes",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 115.98923010751605,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.1268460657447577,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.8383458480238914,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for 11 tomorrow",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.8585390169173479,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6686151027679443,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 132.24946102127433,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what is the largest transaction i have made on video games this month",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.219883957877755,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 180.97249884158373,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.168806968256831,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i'd love to set an alarm",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 114.34519221074879,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.94850012101233,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6011920049786568,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for 8 tomorrow",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.9365379810333252,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6850389763712883,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 113.24607697315514,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what time did i get the last text message i received",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.6044999938458204,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 162.44876896962523,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.6594231128692627,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i would like to set a reminder to bring the plants in tonight",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 178.6200380884111,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.9703840371221304,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.4572700019925833,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me the best way to freshen the smell in my car",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.3251160271465778,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.5568840317428112,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 195.6030000001192,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "set an alarm for me",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 1.6435771249234676,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 111.76600004546344,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7530769798904657,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "check what is on my to-do list",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 124.34669188223779,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.1353848967701197,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.73792296461761,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you set a reminder alarm for me to workout",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.7066539730876684,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.3336918782442808,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 205.69434599019587,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you remind me to finish a task",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.1150380596518517,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 332.88726885803044,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.9982308149337769,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "remind me to put gas in my car",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 164.39915308728814,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.5366539116948843,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.35169185139238834,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for 9 tomorrow",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.3632309380918741,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.3244229592382908,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 107.9246539156884,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "wake me up with an alarm at 6am",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5378071218729019,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 157.228731084615,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.081614987924695,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "create a new reminder to study for my final exams",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 140.5627690255642,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.9006159380078316,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.5429999437183142,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for ten tomorrow",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.3904229961335659,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.3019229043275118,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 94.39050010405481,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "set up a reminder so i don't forget the baby shower this weekend",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.9355000220239162,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 185.6463081203401,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.9479611180722713,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you set an alarm",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 100.03492305986583,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.4214998334646225,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.23888400755822659,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for 6 am tomorrow",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.3826920874416828,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.30926894396543503,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 120.82876893691719,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is my meeting with frank on my calendar",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.6269228179007769,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 124.37626905739307,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.3955389149487019,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how can i use make up to cover a cut on my cheek",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 190.01023098826408,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.586308004334569,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.1476159561425447,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i wanna have an alarm",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6524999625980854,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5294620059430599,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 104.73126894794405,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "is it after noon",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.7849610410630703,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 82.92484609410167,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.3663462121039629,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me the time in california",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 119.80288499034941,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.5079610273241997,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.6310769822448492,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "don't forget to tell me to call my mother",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.5266161169856787,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.40888506919145584,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 146.82153798639774,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "did i mark the mechanic's appointment on my calendar",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.6921930946409702,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 151.82084613479674,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.6923071816563606,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need an alarm set now",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 111.60115385428071,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.9488069918006659,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6303850095719099,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "make a reminder to pay the mortgage",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.965154031291604,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.9438460692763329,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 123.87323100119829,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please set up a reminder for me",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.036076806485653,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 132.9552310053259,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.0075769387185574,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me what's on my calendar for march 22nd",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 180.46146188862622,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.477729994803667,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.1545380111783743,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "create a reminder to wash the dishes",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.0354609694331884,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.8503070566803217,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 113.88588394038379,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "what's the highest building in the world",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.2779999524354935,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 136.63696101866663,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.3806149363517761,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "remind me to exercise",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 92.15957694686949,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 0.8360769134014845,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.5466151051223278,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need a reminder to take dinner out of the oven",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.3621537946164608,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.4563838485628366,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 178.09657705947757,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i need a reminder to give the dog his medicine at ten tonight",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 2.024075947701931,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 179.05788403004408,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 2.0848840940743685,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please make sure the alarm is set",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 128.62873100675642,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.12292286939919,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.8931539487093687,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "do i overspend when it comes to fast food",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.1579617857933044,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.9513460099697113,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 149.74569203332067,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "who won the patriots game last nightu",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 2.3432301823049784,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 159.34873092919588,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.2916931882500648,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set the alarm now",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 79.39457590691745,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7378458976745605,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5593840032815933,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set a reminder for when the turkey is finished cooking",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.5790769830346107,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.2704229447990656,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 143.60830700024962,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want an alarm for 6 am",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.4454620648175478,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 132.44200008921325,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.9753070771694183,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "can you cancel that, please",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 102.95319301076233,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.0903461370617151,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.6691149901598692,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "help me to remember to pick up stan later",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.2320380192250013,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.9450768120586872,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 490.8479228615761,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want to be reminded to pay the electric bill",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.549846027046442,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 148.09557585977018,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.508000073954463,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "compare prices of malt-o-meal to kelloggs",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 172.0725770574063,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.363770104944706,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.0620770044624805,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set an alarm for 5am",
+      "expected": "ALARM",
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.6645380053669214,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5175771657377481,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 133.40973109006882,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "set alarm for noon",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7760769221931696,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 88.67534599266946,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.40261587128043175,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i would like you to remind me to do something",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 161.8962688371539,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.4730771072208881,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.0913838632404804,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "show me how many community centers are located within 5 miles of my location",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.04257620498538,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.6361919697374105,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 217.92830806225538,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "create a reminder to change my oil",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.2220770586282015,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 115.20526884123683,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.1541920248419046,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "has there ever been total world peace, where no nations in the world are at war",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 247.0108070410788,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 2.258614869788289,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.7703080084174871,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "show what i have spent things on",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.9725000709295273,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.7646540179848671,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 137.95138499699533,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "please set a reminder for me to put the clothes in the dryer",
+      "expected": "TASK",
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 1.8705769907683134,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 222.16519201174378,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.8970000091940165,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "don't forget to set an alarm for noon",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 138.988422928378,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 1.285729929804802,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.9498461149632931,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "how many star wars movies are there",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.0619619861245155,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.839616172015667,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 116.57923110760748,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i would like to have an alarm set for me",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.8941148407757282,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 139.30857693776488,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.790538964793086,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "set up a new reminder to alert me when it's time to put the trash out",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 228.6202299874276,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 2.2752308286726475,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 2.2346919868141413,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "tell me later to call bill",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 5.835960851982236,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.9464230388402939,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 136.5601539146155,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "can you wake me up at noon",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.9993070270866156,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 114.02280698530376,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.0258459951728582,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i need to be reminded to do something",
+      "expected": "TASK",
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 136.88749889843166,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "TASK",
+        "latency_ms": 1.2724229600280523,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "TASK",
+        "latency_ms": 0.9987310040742159,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "i don't want to forget to call mom",
+      "expected": "TASK",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.9922687895596027,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.7745758630335331,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 138.4831159375608,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "how much have i spent on my bank card sine i last paid my bill",
+      "expected": "NONE",
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.8957310821861029,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "TASK",
+        "latency_ms": 208.04853783920407,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.92334596067667,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "please set an alarm",
+      "expected": "ALARM",
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 94.06842291355133,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7786918431520462,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.5889609456062317,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "stop speaking",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.5174998659640551,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.3880381118506193,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 66.03850005194545,
+        "embedding_calls": 1
+      }
+    },
+    {
+      "text": "i want an alarm set",
+      "expected": "ALARM",
+      "CHAR": {
+        "prediction": "ALARM",
+        "latency_ms": 0.8354999590665102,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "ALARM",
+        "latency_ms": 97.78892318718135,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "ALARM",
+        "latency_ms": 0.7663851138204336,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "what is the best way for dealing with the airport",
+      "expected": "NONE",
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 176.77430692128837,
+        "embedding_calls": 1
+      },
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 1.6663081478327513,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 1.379115041345358,
+        "embedding_calls": 0
+      }
+    },
+    {
+      "text": "hush",
+      "expected": "NONE",
+      "CharMargin": {
+        "prediction": "NONE",
+        "latency_ms": 0.26288488879799843,
+        "embedding_calls": 0
+      },
+      "CHAR": {
+        "prediction": "NONE",
+        "latency_ms": 0.2180389128625393,
+        "embedding_calls": 0
+      },
+      "LFM": {
+        "prediction": "NONE",
+        "latency_ms": 71.37269200757146,
+        "embedding_calls": 1
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.14.10",
+    "platform": "Android-16-aarch64-64bit",
+    "embedding_url": "http://127.0.0.1:8081/v1/embeddings"
+  },
+  "notes": "No test tuning or retraining. Client latency includes local HTTP. One run. Server model identity must be recorded separately."
+}
