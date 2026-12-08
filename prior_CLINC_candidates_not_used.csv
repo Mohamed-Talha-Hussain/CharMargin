@@ -1,0 +1,226 @@
+text,proposed_label,source_label,source_split,source_row_index,review_status,review_note
+i need an alarm set now,ALARM,alarm,test,2203,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 5am,ALARM,alarm,test,2213,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 8 tomorrow,ALARM,alarm,test,2192,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i wanna have an alarm,ALARM,alarm,test,2202,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please set the alarm,ALARM,alarm,test,2214,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+don't forget to set an alarm for noon,ALARM,alarm,test,2205,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i'd love to set an alarm,ALARM,alarm,test,2194,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i want to set an alarm,ALARM,alarm,test,2190,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+could you set the alarm,ALARM,alarm,test,2216,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+can you set an alarm,ALARM,alarm,test,2218,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i want an alarm set,ALARM,alarm,test,2196,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm to wake me up at 5:30am,ALARM,alarm,test,2212,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+wake me up with an alarm at 6am,ALARM,alarm,test,2210,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+can you wake me up at noon,ALARM,alarm,test,2208,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 11 tomorrow,ALARM,alarm,test,2199,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for ten tomorrow,ALARM,alarm,test,2198,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please make sure the alarm is set,ALARM,alarm,test,2215,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need an alarm,ALARM,alarm,test,2219,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need to set an alarm,ALARM,alarm,test,2197,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 9 tomorrow,ALARM,alarm,test,2204,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set alarm for noon,ALARM,alarm,test,2209,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please set an alarm,ALARM,alarm,test,2193,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i want an alarm for 6 am,ALARM,alarm,test,2200,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for me,ALARM,alarm,test,2201,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set the alarm now,ALARM,alarm,test,2217,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need to up by noon,ALARM,alarm,test,2207,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 6 am tomorrow,ALARM,alarm,test,2191,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+help me wake up with an alarm at 5:30am,ALARM,alarm,test,2211,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i would like to have an alarm set for me,ALARM,alarm,test,2195,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+can you set the alarm for noon,ALARM,alarm,test,2206,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+"set my alarm for five tomorrow morning, please",ALARM,alarm,val,1468,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+create alarms for 8 pm and 9 pm,ALARM,alarm,val,1475,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need an alarm set for ten pm and midnight,ALARM,alarm,val,1476,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set my alarm for six tomorrow morning,ALARM,alarm,val,1467,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+"set my alarm for eight tomorrow, please",ALARM,alarm,val,1466,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i want you to set alarms for 2pm and 3pm,ALARM,alarm,val,1461,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please set an alarm for me,ALARM,alarm,val,1472,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+"set an alarm for four thirty tomorrow, please",ALARM,alarm,val,1469,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for me please,ALARM,alarm,val,1471,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 235pm and another an hour later,ALARM,alarm,val,1463,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set my alarm for quarter after six tomorrow,ALARM,alarm,val,1465,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please set me an alarm,ALARM,alarm,val,1473,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+make an alarm for one and two in the morning,ALARM,alarm,val,1477,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+can you set up alarms for one in the afternoon and ten at night,ALARM,alarm,val,1478,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i'd like alarms set for 11am and 132pm,ALARM,alarm,val,1460,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please add alarms at 430am and 1030am,ALARM,alarm,val,1464,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set me an alarm right now,ALARM,alarm,val,1470,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set me an alarm now,ALARM,alarm,val,1474,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm for 05:00 and one for 16:00,ALARM,alarm,val,1479,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need alarm for both 4am and 7am,ALARM,alarm,val,1462,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please create a new alarm for me,ALARM,alarm,train,7393,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+create an alarm for 9 am and another one for 11 am,ALARM,alarm,train,7329,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set my alarm for 5pm,ALARM,alarm,train,7347,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm to go to sleep and another to wake up,ALARM,alarm,train,7376,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+schedule an alarm,ALARM,alarm,train,7322,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i'd like a new alarm set for 6am,ALARM,alarm,train,7315,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set alarm for 6am,ALARM,alarm,train,7339,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+can you make an alarm for 7 am,ALARM,alarm,train,7372,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need an alarm for 6am,ALARM,alarm,train,7313,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+initiate a new alarm please,ALARM,alarm,train,7317,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please create one alarm for 330 pm and one for 8 pm,ALARM,alarm,train,7392,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+make an alarm for me,ALARM,alarm,train,7381,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+please set a reminder for me,ALARM,alarm,train,7377,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+put in an alarm for 5pm,ALARM,alarm,train,7345,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need an alarm to go off tomorrow at five fifteen,ALARM,alarm,train,7325,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+wake me up at 6 am,ALARM,alarm,train,7367,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need one alarm to go off at 6:30 am and a second alarm set for 8:00 am,ALARM,alarm,train,7397,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+assist me by setting my alarm for 9:00 and another for 11:00,ALARM,alarm,train,7360,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+make an alarm for tomorrow at twilight,ALARM,alarm,train,7331,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set alarm,ALARM,alarm,train,7350,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+set an alarm to start work and another to stop,ALARM,alarm,train,7375,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i want an alarm to go off at 9 am,ALARM,alarm,train,7386,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+make up a new alarm,ALARM,alarm,train,7319,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need an alarm set for 9 am and another for 11 am,ALARM,alarm,train,7387,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+i need you to set alarm for me,ALARM,alarm,train,7306,PENDING,Confirm wake-up alarm; generic or non-wake alarms may not qualify.
+don't forget to tell me to call my mother,TASK,reminder_update,test,2071,PENDING,Confirm pending task or reminder.
+please set up a reminder for me,TASK,reminder_update,test,2088,PENDING,Confirm pending task or reminder.
+i need a reminder to give the dog his medicine at ten tonight,TASK,reminder_update,test,2079,PENDING,Confirm pending task or reminder.
+create a new reminder to study for my final exams,TASK,reminder_update,test,2091,PENDING,Confirm pending task or reminder.
+remind me to exercise,TASK,reminder_update,test,2082,PENDING,Confirm pending task or reminder.
+i would like you to remind me to do something,TASK,reminder_update,test,2089,PENDING,Confirm pending task or reminder.
+i need a reminder to alert me to wish my mom a happy birthday,TASK,reminder_update,test,2092,PENDING,Confirm pending task or reminder.
+remind me to put gas in my car,TASK,reminder_update,test,2072,PENDING,Confirm pending task or reminder.
+i need to set a reminder to call lisa for her birthday,TASK,reminder_update,test,2096,PENDING,Confirm pending task or reminder.
+please set a reminder for me to put the clothes in the dryer,TASK,reminder_update,test,2099,PENDING,Confirm pending task or reminder.
+set up a new reminder to alert me when it's time to put the trash out,TASK,reminder_update,test,2086,PENDING,Confirm pending task or reminder.
+can you remind me to finish a task,TASK,reminder_update,test,2087,PENDING,Confirm pending task or reminder.
+help me to remember to pick up stan later,TASK,reminder_update,test,2083,PENDING,Confirm pending task or reminder.
+i need a reminder to take dinner out of the oven,TASK,reminder_update,test,2090,PENDING,Confirm pending task or reminder.
+i need to be reminded to do something,TASK,reminder_update,test,2085,PENDING,Confirm pending task or reminder.
+i don't want to forget to call mom,TASK,reminder_update,test,2080,PENDING,Confirm pending task or reminder.
+make a reminder to pay my cable bill today,TASK,reminder_update,test,2078,PENDING,Confirm pending task or reminder.
+create a reminder to wash the dishes,TASK,reminder_update,test,2075,PENDING,Confirm pending task or reminder.
+can you set a reminder alarm for me to workout,TASK,reminder_update,test,2098,PENDING,Confirm pending task or reminder.
+tell me later to call bill,TASK,reminder_update,test,2084,PENDING,Confirm pending task or reminder.
+i would like to set a reminder to bring the plants in tonight,TASK,reminder_update,test,2097,PENDING,Confirm pending task or reminder.
+make a reminder to pay the mortgage,TASK,reminder_update,test,2074,PENDING,Confirm pending task or reminder.
+set a reminder for when the turkey is finished cooking,TASK,reminder_update,test,2077,PENDING,Confirm pending task or reminder.
+set a reminder to buy bread,TASK,reminder_update,test,2073,PENDING,Confirm pending task or reminder.
+set a reminder for me to let the plumber in tomorrow,TASK,reminder_update,test,2095,PENDING,Confirm pending task or reminder.
+i need a reminder to wash dishes,TASK,reminder_update,test,2081,PENDING,Confirm pending task or reminder.
+are you able to remind me about something,TASK,reminder_update,test,2093,PENDING,Confirm pending task or reminder.
+set up a reminder so i don't forget the baby shower this weekend,TASK,reminder_update,test,2094,PENDING,Confirm pending task or reminder.
+i want to be reminded to pay the electric bill,TASK,reminder_update,test,2070,PENDING,Confirm pending task or reminder.
+create a reminder to change my oil,TASK,reminder_update,test,2076,PENDING,Confirm pending task or reminder.
+set a reminder to check the steak,TASK,reminder_update,val,1396,PENDING,Confirm pending task or reminder.
+set a reminder for me to request time off,TASK,reminder_update,val,1398,PENDING,Confirm pending task or reminder.
+create a reminder,TASK,reminder_update,val,1392,PENDING,Confirm pending task or reminder.
+set a reminder for me to request time off work around the holidays,TASK,reminder_update,val,1381,PENDING,Confirm pending task or reminder.
+remind me to check the steak,TASK,reminder_update,val,1393,PENDING,Confirm pending task or reminder.
+i need a reminder to order cookies,TASK,reminder_update,val,1383,PENDING,Confirm pending task or reminder.
+i need to set up a reminder for myself,TASK,reminder_update,val,1391,PENDING,Confirm pending task or reminder.
+don't let me forget to check the steak,TASK,reminder_update,val,1395,PENDING,Confirm pending task or reminder.
+can i have a reminder set up,TASK,reminder_update,val,1399,PENDING,Confirm pending task or reminder.
+i need to be reminded,TASK,reminder_update,val,1388,PENDING,Confirm pending task or reminder.
+can you set a reminder for the current time tommorow,TASK,reminder_update,val,1397,PENDING,Confirm pending task or reminder.
+remind me to get an oil change,TASK,reminder_update,val,1382,PENDING,Confirm pending task or reminder.
+can you set a reminder for me,TASK,reminder_update,val,1390,PENDING,Confirm pending task or reminder.
+set a reminder to pay my taxes,TASK,reminder_update,val,1385,PENDING,Confirm pending task or reminder.
+i need to make a reminder,TASK,reminder_update,val,1389,PENDING,Confirm pending task or reminder.
+you need to remind me to do something,TASK,reminder_update,val,1387,PENDING,Confirm pending task or reminder.
+i just put steaks on the grill remind me to check them at the right time,TASK,reminder_update,val,1394,PENDING,Confirm pending task or reminder.
+remind me to write that letter,TASK,reminder_update,val,1384,PENDING,Confirm pending task or reminder.
+remind me to do something,TASK,reminder_update,val,1386,PENDING,Confirm pending task or reminder.
+remind me to call my mom,TASK,reminder_update,val,1380,PENDING,Confirm pending task or reminder.
+give me a reminder for calling bill,TASK,reminder_update,train,6999,PENDING,Confirm pending task or reminder.
+set up an alarm to remind me to give my cat her flea medicine,TASK,reminder_update,train,6978,PENDING,Confirm pending task or reminder.
+make me a reminder about booking it,TASK,reminder_update,train,6908,PENDING,Confirm pending task or reminder.
+i need you to make a reminder for me to give the cat her flea medicine,TASK,reminder_update,train,6974,PENDING,Confirm pending task or reminder.
+set a reminder for me,TASK,reminder_update,train,6938,PENDING,Confirm pending task or reminder.
+set a reminder to call my mom,TASK,reminder_update,train,6962,PENDING,Confirm pending task or reminder.
+set a reminder to bring a book to work tomorrow,TASK,reminder_update,train,6967,PENDING,Confirm pending task or reminder.
+set reminder to feed cat tonight at 6pm,TASK,reminder_update,train,6979,PENDING,Confirm pending task or reminder.
+remind me to take the chicken out in a hour,TASK,reminder_update,train,6963,PENDING,Confirm pending task or reminder.
+set a reminder to go grocery shopping,TASK,reminder_update,train,6950,PENDING,Confirm pending task or reminder.
+remind me to call my mother saturday morning,TASK,reminder_update,train,6900,PENDING,Confirm pending task or reminder.
+how about a reminder,TASK,reminder_update,train,6910,PENDING,Confirm pending task or reminder.
+can you set a reminder for the meeting,TASK,reminder_update,train,6944,PENDING,Confirm pending task or reminder.
+remind me to use the bathroom,TASK,reminder_update,train,6982,PENDING,Confirm pending task or reminder.
+set a reminder to pick up the kids,TASK,reminder_update,train,6961,PENDING,Confirm pending task or reminder.
+please remind me at a later time,TASK,reminder_update,train,6932,PENDING,Confirm pending task or reminder.
+create a reminder for me to send flowers to my mom for mother's day,TASK,reminder_update,train,6926,PENDING,Confirm pending task or reminder.
+make a reminder to change the cat litter,TASK,reminder_update,train,6953,PENDING,Confirm pending task or reminder.
+set a reminder for later,TASK,reminder_update,train,6928,PENDING,Confirm pending task or reminder.
+remind me to call the vet tomorrow,TASK,reminder_update,train,6942,PENDING,Confirm pending task or reminder.
+set a reminder to go check the mail,TASK,reminder_update,train,6952,PENDING,Confirm pending task or reminder.
+remind me again please,TASK,reminder_update,train,6930,PENDING,Confirm pending task or reminder.
+set reminder pay taxes on monday,TASK,reminder_update,train,6976,PENDING,Confirm pending task or reminder.
+i need to be notified to clean the room,TASK,reminder_update,train,6985,PENDING,Confirm pending task or reminder.
+set a reminder for me to call my brother at 8 pm,TASK,reminder_update,train,6907,PENDING,Confirm pending task or reminder.
+what have i spent on fast food recently,NONE,spending_history,test,1145,PENDING,Confirm outside all three supported intents.
+how much fast food have i bought recently,NONE,spending_history,test,1147,PENDING,Confirm outside all three supported intents.
+how many dollars have i spent on coffee this month,NONE,spending_history,test,1141,PENDING,Confirm outside all three supported intents.
+how much have i spent on video games recently,NONE,spending_history,test,1166,PENDING,Confirm outside all three supported intents.
+what've i spent on gas this month,NONE,spending_history,test,1154,PENDING,Confirm outside all three supported intents.
+do i spend too much on beer,NONE,spending_history,test,1167,PENDING,Confirm outside all three supported intents.
+"looking at the past month, what did i spend total",NONE,spending_history,test,1159,PENDING,Confirm outside all three supported intents.
+"looking at this week only, have i overspent on hoagies",NONE,spending_history,test,1157,PENDING,Confirm outside all three supported intents.
+how much money have i spent recently,NONE,spending_history,test,1169,PENDING,Confirm outside all three supported intents.
+have i gone over my chocolate budget lately,NONE,spending_history,test,1160,PENDING,Confirm outside all three supported intents.
+check how much i spent this week,NONE,spending_history,test,1148,PENDING,Confirm outside all three supported intents.
+what's the total i've spent on shoes this month,NONE,spending_history,test,1140,PENDING,Confirm outside all three supported intents.
+did i stick to my dinner budget,NONE,spending_history,test,1165,PENDING,Confirm outside all three supported intents.
+do i overspend when it comes to fast food,NONE,spending_history,test,1158,PENDING,Confirm outside all three supported intents.
+how much have i been spending on booze this month,NONE,spending_history,test,1144,PENDING,Confirm outside all three supported intents.
+what did i spend on beer last month,NONE,spending_history,test,1164,PENDING,Confirm outside all three supported intents.
+what are my finances like lately,NONE,spending_history,test,1168,PENDING,Confirm outside all three supported intents.
+tell me how much i have been buying as of late,NONE,spending_history,test,1163,PENDING,Confirm outside all three supported intents.
+how much money did i spend this weekend,NONE,spending_history,test,1151,PENDING,Confirm outside all three supported intents.
+how much have i spent this week,NONE,spending_history,test,1161,PENDING,Confirm outside all three supported intents.
+how much have i spent on tires this month,NONE,spending_history,test,1143,PENDING,Confirm outside all three supported intents.
+what is the total amount i spent last week,NONE,spending_history,test,1153,PENDING,Confirm outside all three supported intents.
+what have i spent on food this month,NONE,spending_history,test,1142,PENDING,Confirm outside all three supported intents.
+tell me how much money i've spent on fast food in the past week,NONE,spending_history,test,1152,PENDING,Confirm outside all three supported intents.
+how much money have a spent in the last week,NONE,spending_history,test,1150,PENDING,Confirm outside all three supported intents.
+would you say i've spent too much money on chips as of late,NONE,spending_history,test,1156,PENDING,Confirm outside all three supported intents.
+how much money have i spent on fast food lately,NONE,spending_history,test,1149,PENDING,Confirm outside all three supported intents.
+have i gone over my entertainment budget,NONE,spending_history,test,1155,PENDING,Confirm outside all three supported intents.
+about how much did i spend recently,NONE,spending_history,test,1162,PENDING,Confirm outside all three supported intents.
+how much total have i spent on fast food lately,NONE,spending_history,test,1146,PENDING,Confirm outside all three supported intents.
+tell me more about bill gates,NONE,oos,oos_test,516,PENDING,Confirm outside all three supported intents.
+what oil is best for chicken,NONE,oos,oos_test,19,PENDING,Confirm outside all three supported intents.
+look up the most requested famous person for quotes,NONE,oos,oos_test,794,PENDING,Confirm outside all three supported intents.
+when should you use a dry cleaner,NONE,oos,oos_test,788,PENDING,Confirm outside all three supported intents.
+find articles about the protests in parisi,NONE,oos,oos_test,109,PENDING,Confirm outside all three supported intents.
+create a pamphlet on albert einsteins childhood,NONE,oos,oos_test,508,PENDING,Confirm outside all three supported intents.
+find schematics for ikea desk assembly,NONE,oos,oos_test,980,PENDING,Confirm outside all three supported intents.
+how many pokemon have i caught in my pokemon go app,NONE,oos,oos_test,415,PENDING,Confirm outside all three supported intents.
+who created the world in greek mythology,NONE,oos,oos_test,302,PENDING,Confirm outside all three supported intents.
+what is happening in politicsu,NONE,oos,oos_test,14,PENDING,Confirm outside all three supported intents.
+look up articles on squealing brakes for ford f-150's,NONE,oos,oos_test,876,PENDING,Confirm outside all three supported intents.
+i would like to know how long a charge is suppose to last on my phone,NONE,oos,oos_test,206,PENDING,Confirm outside all three supported intents.
+what brush can i use to wash my car that won't scratch it,NONE,oos,oos_test,780,PENDING,Confirm outside all three supported intents.
+park the car,NONE,oos,oos_test,50,PENDING,Confirm outside all three supported intents.
+what is the official language of romania,NONE,oos,oos_test,245,PENDING,Confirm outside all three supported intents.
+are there any messages,NONE,oos,oos_test,870,PENDING,Confirm outside all three supported intents.
+"according to my fitness tracker, how many push ups have i done today",NONE,oos,oos_test,968,PENDING,Confirm outside all three supported intents.
+how many calories does jumping up and down burn,NONE,oos,oos_test,853,PENDING,Confirm outside all three supported intents.
+look up the conversion rate for the euro to dollar exchange,NONE,oos,oos_test,638,PENDING,Confirm outside all three supported intents.
+where are most the servicemen right now,NONE,oos,oos_test,429,PENDING,Confirm outside all three supported intents.
+where is the colosseum,NONE,oos,oos_test,531,PENDING,Confirm outside all three supported intents.
+what is the golden ratio's number,NONE,oos,oos_test,82,PENDING,Confirm outside all three supported intents.
+find out which museum houses the most post modern art in new york state,NONE,oos,oos_test,577,PENDING,Confirm outside all three supported intents.
+where is te lawrence,NONE,oos,oos_test,323,PENDING,Confirm outside all three supported intents.
+how to plan for weddings,NONE,oos,oos_test,605,PENDING,Confirm outside all three supported intents.
+what casino game has the best odds,NONE,oos,oos_test,983,PENDING,Confirm outside all three supported intents.
+can you check my voicemail,NONE,oos,oos_test,204,PENDING,Confirm outside all three supported intents.
+what is the price to buy more data on my phone,NONE,oos,oos_test,164,PENDING,Confirm outside all three supported intents.
+is there a better bus route i should be taking,NONE,oos,oos_test,151,PENDING,Confirm outside all three supported intents.
+would you let me know who won the gold metal in gymnastics at the olympics,NONE,oos,oos_test,440,PENDING,Confirm outside all three supported intents.
+when was albert einstein born,NONE,oos,oos_test,510,PENDING,Confirm outside all three supported intents.
+give me a list of grocery stores that sell japanese sweet potatoes,NONE,oos,oos_test,689,PENDING,Confirm outside all three supported intents.
+what kind of traits do vampires have,NONE,oos,oos_test,341,PENDING,Confirm outside all three supported intents.
+how do you unclog a toilet,NONE,oos,oos_test,277,PENDING,Confirm outside all three supported intents.
+does cutting down the rain forest really add to global warming,NONE,oos,oos_test,582,PENDING,Confirm outside all three supported intents.
+show video of hair styling tips,NONE,oos,oos_test,552,PENDING,Confirm outside all three supported intents.
+what are some good resources to learn about mental illness,NONE,oos,oos_test,334,PENDING,Confirm outside all three supported intents.
+the bus moves with tyre,NONE,oos,oos_test,332,PENDING,Confirm outside all three supported intents.
+scan my photos and tell me which hair style is most suiting for my face,NONE,oos,oos_test,549,PENDING,Confirm outside all three supported intents.
+how fast am i going,NONE,oos,oos_test,131,PENDING,Confirm outside all three supported intents.
+what's the best reviewed local roof repair place,NONE,oos,oos_test,348,PENDING,Confirm outside all three supported intents.
+can you group my photos by location,NONE,oos,oos_test,764,PENDING,Confirm outside all three supported intents.
+what should i do if i saw a cockroach in my house,NONE,oos,oos_test,875,PENDING,Confirm outside all three supported intents.
+how old is jennifer aniston,NONE,oos,oos_test,316,PENDING,Confirm outside all three supported intents.
+i need you to order a new pair of eyeglasses for me,NONE,oos,oos_test,640,PENDING,Confirm outside all three supported intents.
